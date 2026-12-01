@@ -5,27 +5,82 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:58:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:13:01 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 11月30日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月01日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-11-30</guid>
-        <pubDate>Mon, 30 Nov 2026 02:58:33 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-01</guid>
+        <pubDate>Tue, 01 Dec 2026 10:13:01 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 11月30日 02:58 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月01日 10:13 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-11-30</guid>
-        <pubDate>Mon, 30 Nov 2026 02:58:33 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 17 items</p><p><b>🎮 生活分享流 (life):</b> 20 items</p><p><b>🆕 本次新增:</b> 3 items</p><p><b>📦 数据库总量:</b> 3587 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-01</guid>
+        <pubDate>Tue, 01 Dec 2026 10:13:01 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 17 items</p><p><b>🎮 生活分享流 (life):</b> 23 items</p><p><b>🆕 本次新增:</b> 11 items</p><p><b>📦 数据库总量:</b> 3598 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小王Albert：一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】]]></title>
+        <link>https://www.bilibili.com/video/BV1181vzBEPD</link>
+        <guid isPermaLink="false">bilibili-117710272861690</guid>
+        <pubDate>Tue, 01 Dec 2026 09:23:57 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小王Albert</p>
+<p>一键三连推荐给更多朋友！</p><p><a href="https://www.bilibili.com/video/BV1181vzBEPD">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小王Albert]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 阿周的Eureka：从零开始的经济学①：钱从哪来？｜【经济学模拟器 · 理论篇】]]></title>
+        <link>https://www.bilibili.com/video/BV1xk1RzwE4h</link>
+        <guid isPermaLink="false">bilibili-117706195993693</guid>
+        <pubDate>Mon, 30 Nov 2026 16:06:03 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：阿周的Eureka</p>
+<p>在现代纸币和中央银行出现之前，一个经济体想让「钱」变多，钱能从哪来？
+这期开启新支线《从零开始的经济学》（也是「经济学模拟器」的理论推演篇）：
+从一个只有农夫、工匠小村子开始，推演宏观经济系统的运转与经济思想的演变，作为经济学模拟器的理论参考。
+
+本期推演主线：
+- 最小经济体：农夫、工匠与公共税收如何形成稳态闭环？
+- 重商主义（托马斯·孟，1664）：如何靠出口补贴抢占市场，用 [贸易顺差] </p><p><a href="https://www.bilibili.com/video/BV1xk1RzwE4h">查看原文 →</a></p>]]></description>
+        <author><![CDATA[阿周的Eureka]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 新西兰三妹：黄仁勋聘菁英律师团队！备战国会"谋杀式盘问"！沈逸 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV19r1QzNE1h</link>
+        <guid isPermaLink="false">bilibili-117703679410997</guid>
+        <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV19r1QzNE1h">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 历史调研室：宋庆龄和宋美龄是代表宋家两头下注吗?宋庆龄的一生【历史调研室111】]]></title>
+        <link>https://www.bilibili.com/video/BV1ER1XzLELL</link>
+        <guid isPermaLink="false">bilibili-117705021588318</guid>
+        <pubDate>Mon, 30 Nov 2026 11:14:57 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：历史调研室</p>
+<p>求关注求三连～
+参考资料、视频素材、BGM在视频结尾</p><p><a href="https://www.bilibili.com/video/BV1ER1XzLELL">查看原文 →</a></p>]]></description>
+        <author><![CDATA[历史调研室]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -37,6 +92,32 @@
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1rc1DzCEDE">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：独家对话亚马逊CTO Werner Vogels：全球最大云计算巨头，如何建造下一个AI时代？【101视频播客】]]></title>
+        <link>https://www.bilibili.com/video/BV1We12zvEKc</link>
+        <guid isPermaLink="false">bilibili-117700860843458</guid>
+        <pubDate>Sun, 29 Nov 2026 23:30:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>过去几年，全球科技巨头投入数千亿美元，争夺AI时代的算力主导权。亚马逊预计2026年全年的资本开支将达到2200亿美元，并与Anthropic进一步深化算力合作。然而，巨额投入能否换来长期的商业回报？当所有人都在追逐更强的模型、更快的芯片，全球最大的云计算巨头，又有着怎样的战略考量？
+
+二十多年前，被称为“云计算教父”的亚马逊首席技术官Werner Vogels，在接到亚马逊的邀请时，以为那不过是</p><p><a href="https://www.bilibili.com/video/BV1We12zvEKc">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1137】电池配维C  国产AI审“鸟屎论文”]]></title>
+        <link>https://www.bilibili.com/video/BV1eS1yz2Eut</link>
+        <guid isPermaLink="false">bilibili-117699585841514</guid>
+        <pubDate>Sun, 29 Nov 2026 12:21:05 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>上海书生AI发现维生素C可提升电池性能。</p><p><a href="https://www.bilibili.com/video/BV1eS1yz2Eut">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
         <category>B站</category>
     </item>
     
@@ -103,6 +184,22 @@
 <li><a href="https://www.bilibili.com/video/BV1EM1tz6Es5">【中英字幕】彭博财经简报26.11.27完整版</a></li>
 </ul>]]></description>
         <author><![CDATA[Mr-Pot]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：个人智能体，究竟是一门好生意吗？｜对话Grokbot、Harvey、Creao AI及Pokee AI【Alignment 2026】]]></title>
+        <link>https://www.bilibili.com/video/BV18114zxE3o</link>
+        <guid isPermaLink="false">bilibili-117689586556522</guid>
+        <pubDate>Sat, 28 Nov 2026 04:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>个人智能体，究竟是一门好生意吗？
+
+几周前，马斯克坦言，Grok Bot的运行成本相对于收入而言，已经高得难以持续。一边是快速增长的用户，一边是不断攀升的算力成本。个人智能体（Personal Agent）正在迎来商业模式的第一次大考。
+
+如果未来每个人都拥有一个24小时待命、能够自主执行任务的AI智能体，究竟谁来为持续消耗的算力买单？从面向个人用户到面向企业客户，从通用智能体到垂直领域的专业智能</p><p><a href="https://www.bilibili.com/video/BV18114zxE3o">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
         <category>B站</category>
     </item>
     
@@ -203,6 +300,18 @@ Instagram: iamhenryhsu
 
 该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1621tzyEkc">查看原文 →</a></p>]]></description>
         <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1136】文艺无产阶级搞斗争  资深技术官僚加工资]]></title>
+        <link>https://www.bilibili.com/video/BV1wB1xzGEQH</link>
+        <guid isPermaLink="false">bilibili-117688177270618</guid>
+        <pubDate>Fri, 27 Nov 2026 11:53:58 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>美国演员工会近期斗争回顾</p><p><a href="https://www.bilibili.com/video/BV1wB1xzGEQH">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
         <category>B站</category>
     </item>
     
@@ -342,6 +451,20 @@ https://youtu.be/zqzk43bSdDI
     </item>
     
     <item>
+        <title><![CDATA[[B站] 硅谷101：黄仁勋的“光”：详解AI算力背后的光通信产业链、英伟达赌注与技术博弈【硅谷101】]]></title>
+        <link>https://www.bilibili.com/video/BV1x2yzzEEUo</link>
+        <guid isPermaLink="false">bilibili-117676483810650</guid>
+        <pubDate>Wed, 25 Nov 2026 10:03:25 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>黄仁勋从辞职到回归，只用了11天。在这11天里，整个AI产业链经历了一场过山车式的震荡，其中就包括黄仁勋过去一年投入数十亿美元、亲手推上风口浪尖的光通信产业。随着GPU算力不断增长，连接GPU的网络正在成为AI系统的瓶颈，光互连也逐渐成为决定算力上限的关键。
+
+这场产业变革，牵动着一条高度专业化的全球供应链。从磷化铟、激光器、硅光芯片，到DSP、光电封装与光模块制造，不同环节有着截然不同的技术壁垒</p><p><a href="https://www.bilibili.com/video/BV1x2yzzEEUo">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 量化投资邢不行啊：人类对豆包的开发不足1%?几句话就能让AI自动炒股?量化机构的天塌了?复刻网络热门AI量化工具,真大师还是真骗子? | 量化投资邢不行啊]]></title>
         <link>https://www.bilibili.com/video/BV1UKyrzxExH</link>
         <guid isPermaLink="false">bilibili-117675879700152</guid>
@@ -360,6 +483,18 @@ https://youtu.be/zqzk43bSdDI
 跌停板战法2.0：BV1bx3C6eE12
 量比指标战法：BV1G6Mv6GERx</p><p><a href="https://www.bilibili.com/video/BV1UKyrzxExH">查看原文 →</a></p>]]></description>
         <author><![CDATA[量化投资邢不行啊]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 巫师财经：【巫师】全球最大电诈集团的背后，陈志的资本博弈]]></title>
+        <link>https://www.bilibili.com/video/BV1nqyBzqEgd</link>
+        <guid isPermaLink="false">bilibili-117675158149073</guid>
+        <pubDate>Wed, 25 Nov 2026 04:27:18 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：巫师财经</p>
+<p><a href="https://www.bilibili.com/video/BV1nqyBzqEgd">查看原文 →</a></p>]]></description>
+        <author><![CDATA[巫师财经]]></author>
         <category>B站</category>
     </item>
     
@@ -438,102 +573,14 @@ https://youtu.be/zqzk43bSdDI
     </item>
     
     <item>
-        <title><![CDATA[[B站] 橘鸦juya：智谱发布 GLM-5.4；GPT-6.2 Sol 上线 ChatGPT；Antigravity 重置并开放模型使用限制【AI 早报 2026-11-24】]]></title>
-        <link>https://www.bilibili.com/video/BV1NRyRzcEZL</link>
-        <guid isPermaLink="false">bilibili-117668699047952</guid>
-        <pubDate>Tue, 24 Nov 2026 01:00:27 GMT</pubDate>
+        <title><![CDATA[[B站] 马督工：【睡前消息1135】每年300亿美元 日本动漫做对了什么]]></title>
+        <link>https://www.bilibili.com/video/BV11syfzKELD</link>
+        <guid isPermaLink="false">bilibili-117670963844684</guid>
+        <pubDate>Tue, 24 Nov 2026 10:50:11 GMT</pubDate>
         <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1NRyRzcEZL">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【生肉】  KKU PLAY  #8 《皮克敏》(中字待更) | 宫脇咲良游戏直播 261123]]></title>
-        <link>https://www.bilibili.com/video/BV1CjyXz7EBy</link>
-        <guid isPermaLink="false">bilibili-117666400441958</guid>
-        <pubDate>Mon, 23 Nov 2026 15:17:33 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>wvs
-资源:大癫
-翻译:
-时间轴/合轴/压制:</p><p><a href="https://www.bilibili.com/video/BV1CjyXz7EBy">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客：高盛看好安克创新,开直营店,品牌换打法]]></title>
-        <link>https://www.bilibili.com/video/BV1zpyXzVEPR</link>
-        <guid isPermaLink="false">bilibili-117666064894118</guid>
-        <pubDate>Mon, 23 Nov 2026 13:50:52 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：华尔街播客</p>
-<p>高盛这次深圳调研纪要的主线有三条。一是品牌从拼产品转向拼情感，直营零售门店加速铺开。二是自研芯片在耳机和助听器之间复用，平台化让新品扩张更稳。三是能源赛道转向软件竞争，管理层则在研发加码的同时，对短期节奏保持克制。</p><p><a href="https://www.bilibili.com/video/BV1zpyXzVEPR">查看原文 →</a></p>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小黛晨读：【参考信息第677期】超高分学霸作弊；灾害警报查手机]]></title>
-        <link>https://www.bilibili.com/video/BV1CuyDz5EoC</link>
-        <guid isPermaLink="false">bilibili-117665712571763</guid>
-        <pubDate>Mon, 23 Nov 2026 12:25:56 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小黛晨读</p>
-<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1CuyDz5EoC">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小黛晨读]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 新西兰三妹：后劲太大! 川普回国猛夸深圳: 城市甚至没有修补痕迹！沈逸 三妹]]></title>
-        <link>https://www.bilibili.com/video/BV1MWyJzeE6V</link>
-        <guid isPermaLink="false">bilibili-117663766416096</guid>
-        <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：新西兰三妹</p>
-<p><a href="https://www.bilibili.com/video/BV1MWyJzeE6V">查看原文 →</a></p>]]></description>
-        <author><![CDATA[新西兰三妹]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 新西兰三妹：馆长手把手教你看台湾选举! 看懂“水滴宝剑”了？馆长 三妹]]></title>
-        <link>https://www.bilibili.com/video/BV14SynzvEmb</link>
-        <guid isPermaLink="false">bilibili-117664705938971</guid>
-        <pubDate>Mon, 23 Nov 2026 10:36:24 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：新西兰三妹</p>
-<p>-</p><p><a href="https://www.bilibili.com/video/BV14SynzvEmb">查看原文 →</a></p>]]></description>
-        <author><![CDATA[新西兰三妹]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：Anthropic上市之际，深聊AI末日论、失控风险与中美合作｜对话《造神之后》作家Robert Wright【101视频播客】]]></title>
-        <link>https://www.bilibili.com/video/BV1jgyJzVE9a</link>
-        <guid isPermaLink="false">bilibili-117663581868468</guid>
-        <pubDate>Mon, 23 Nov 2026 03:32:07 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>11月19日，Anthropic在纳斯达克上市。三年前，公司CEO Dario Amodei和“AI教父”Geoffrey Hinton在一份只有一句话的声明上签了名，呼吁全世界像防范核战争一样，认真对待AI可能导致人类灭绝的风险。为什么在这场竞赛里，真心担心AI失控的人，也有理由相信自己应该跑在最前面？
-本期视频播客，我们对话《造神之后》作者Robert Wright。1983年，Wright采</p><p><a href="https://www.bilibili.com/video/BV1jgyJzVE9a">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：OpenAI 首次公开内部指标 Perplexity，呼吁建立行业共同开发门槛【AI 早报 2026-11-23】]]></title>
-        <link>https://www.bilibili.com/video/BV1DwynzqETy</link>
-        <guid isPermaLink="false">bilibili-117663078549374</guid>
-        <pubDate>Mon, 23 Nov 2026 01:16:44 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1DwynzqETy">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
+<p>✍️ 作者：马督工</p>
+<p>日本动漫走向世界的原因</p><p><a href="https://www.bilibili.com/video/BV11syfzKELD">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
         <category>B站</category>
     </item>
     
