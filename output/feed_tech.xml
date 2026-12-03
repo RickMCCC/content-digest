@@ -5,25 +5,25 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:02:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:11:56 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月02日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月03日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-02</guid>
-        <pubDate>Wed, 02 Dec 2026 17:02:31 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-03</guid>
+        <pubDate>Thu, 03 Dec 2026 21:11:56 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月02日 17:02 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月03日 21:11 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-02</guid>
-        <pubDate>Wed, 02 Dec 2026 17:02:31 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 13 items</p><p><b>🎮 生活分享流 (life):</b> 20 items</p><p><b>🆕 本次新增:</b> 2 items</p><p><b>📦 数据库总量:</b> 3600 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-03</guid>
+        <pubDate>Thu, 03 Dec 2026 21:11:56 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 9 items</p><p><b>🎮 生活分享流 (life):</b> 17 items</p><p><b>🆕 本次新增:</b> 0 items</p><p><b>📦 数据库总量:</b> 3600 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
@@ -148,56 +148,6 @@ https://youtu.be/zqzk43bSdDI
 校正：畏狐之狐  
 感谢观众的支持: http</p><p><a href="https://www.bilibili.com/video/BV1uV1JzNEEH">查看原文 →</a></p>]]></description>
         <author><![CDATA[3Blue1Brown]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客：摩根聚焦中国人形机器人,供应链加七删三]]></title>
-        <link>https://www.bilibili.com/video/BV1gP17zYEva</link>
-        <guid isPermaLink="false">bilibili-117682724668608</guid>
-        <pubDate>Thu, 26 Nov 2026 12:28:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：华尔街播客</p>
-<p>这份报告聊了三条线。一是大脑交给前沿大模型，本体公司转向动作模型、系统集成和自有数据，分层架构成了商用的现实路径。二是商用还没铺开，数据采集和训练机队先把灵巧手、减速器、传感器的需求带起来。三是产能扩张跑在出货前面，供应链名单加七删三，格局远未收敛。2027年真正的分水岭，是复购和有效工时。</p><p><a href="https://www.bilibili.com/video/BV1gP17zYEva">查看原文 →</a></p>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Antigravity 称再度提升 Neon 缓存命中率，额度内任务增 28%【AI 早报 2026-11-26】]]></title>
-        <link>https://www.bilibili.com/video/BV1wtymzvEK4</link>
-        <guid isPermaLink="false">bilibili-117680023538405</guid>
-        <pubDate>Thu, 26 Nov 2026 01:02:54 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1wtymzvEK4">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客：摩根看好宏发股份,AIDC降温它为啥稳]]></title>
-        <link>https://www.bilibili.com/video/BV1UyyrzbEAb</link>
-        <guid isPermaLink="false">bilibili-117677339184109</guid>
-        <pubDate>Wed, 25 Nov 2026 13:39:09 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：华尔街播客</p>
-<p>这次摩根亚洲TIG会议上，宏发讲清了三条线。第一，HVDC、AIDC、新能源和工业继电器同步放量，增长不押单一赛道。第二，800V架构从试点走向小批量订单，AIDC占比小反而成了缓冲。第三，小对手退出、门槛抬高，新工厂投产，份额和产能一起往上走。</p><p><a href="https://www.bilibili.com/video/BV1UyyrzbEAb">查看原文 →</a></p>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：黄仁勋的“光”：详解AI算力背后的光通信产业链、英伟达赌注与技术博弈【硅谷101】]]></title>
-        <link>https://www.bilibili.com/video/BV1x2yzzEEUo</link>
-        <guid isPermaLink="false">bilibili-117676483810650</guid>
-        <pubDate>Wed, 25 Nov 2026 10:03:25 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>黄仁勋从辞职到回归，只用了11天。在这11天里，整个AI产业链经历了一场过山车式的震荡，其中就包括黄仁勋过去一年投入数十亿美元、亲手推上风口浪尖的光通信产业。随着GPU算力不断增长，连接GPU的网络正在成为AI系统的瓶颈，光互连也逐渐成为决定算力上限的关键。
-
-这场产业变革，牵动着一条高度专业化的全球供应链。从磷化铟、激光器、硅光芯片，到DSP、光电封装与光模块制造，不同环节有着截然不同的技术壁垒</p><p><a href="https://www.bilibili.com/video/BV1x2yzzEEUo">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
         <category>B站</category>
     </item>
     
