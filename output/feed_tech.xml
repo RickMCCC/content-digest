@@ -5,27 +5,167 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:11:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:51:32 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月03日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月04日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-03</guid>
-        <pubDate>Thu, 03 Dec 2026 21:11:56 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-04</guid>
+        <pubDate>Fri, 04 Dec 2026 10:51:32 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月03日 21:11 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月04日 10:51 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-03</guid>
-        <pubDate>Thu, 03 Dec 2026 21:11:56 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 9 items</p><p><b>🎮 生活分享流 (life):</b> 17 items</p><p><b>🆕 本次新增:</b> 0 items</p><p><b>📦 数据库总量:</b> 3600 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-04</guid>
+        <pubDate>Fri, 04 Dec 2026 10:51:32 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 17 items</p><p><b>🎮 生活分享流 (life):</b> 27 items</p><p><b>🆕 本次新增:</b> 21 items</p><p><b>📦 数据库总量:</b> 3621 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101视频播客】]]></title>
+        <link>https://www.bilibili.com/video/BV1HhkWztEWv</link>
+        <guid isPermaLink="false">bilibili-117726127332063</guid>
+        <pubDate>Fri, 04 Dec 2026 04:33:51 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>成立仅4个月，种子轮融资12亿美元。美国时间12月2日，谷歌前首席科学家Jeff Dean创办的AI实验室Discovery Loop，宣布完成新一轮融资。不久前，由Menlo Ventures投资的扩散语言模型公司Inception，也传出了英伟达拟以超过5亿美元收购的消息。
+
+过去两年，硅谷涌现出了一批被称为NeoLabs的新型AI实验室。顶尖的AI研究员、巨额的早期融资、尚未被攻克的科学问题</p><p><a href="https://www.bilibili.com/video/BV1HhkWztEWv">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：MiniMax 发布旗舰模型 M4【AI 早报 2026-12-04】]]></title>
+        <link>https://www.bilibili.com/video/BV15zkHz5ESU</link>
+        <guid isPermaLink="false">bilibili-117725473014828</guid>
+        <pubDate>Fri, 04 Dec 2026 01:42:31 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV15zkHz5ESU">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：黄仁勋夸过的阿里Qwen，海外按字扣美金，国内装进千问App直接用?]]></title>
+        <link>https://www.bilibili.com/video/BV1mbkrzXExm</link>
+        <guid isPermaLink="false">bilibili-117721698272403</guid>
+        <pubDate>Thu, 03 Dec 2026 10:32:24 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1mbkrzXExm">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：OpenAI 正式向 ChatGPT Plus 及欧洲用户开放 Dots【AI 早报 2026-12-03】]]></title>
+        <link>https://www.bilibili.com/video/BV14Sk6zJE5D</link>
+        <guid isPermaLink="false">bilibili-117719785538886</guid>
+        <pubDate>Thu, 03 Dec 2026 01:35:48 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV14Sk6zJE5D">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 3Blue1Brown：【官方双语】压缩即智能 part3 ：这个算法改变了我对压缩的认知]]></title>
+        <link>https://www.bilibili.com/video/BV1wvkqzAEAr</link>
+        <guid isPermaLink="false">bilibili-117717554175405</guid>
+        <pubDate>Thu, 03 Dec 2026 01:05:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：3Blue1Brown</p>
+<p>承接上一期，这一期我们来看一下如何利用算术编码、符号概率来实现无损压缩  
+How to compress text to 1 bit per character | Compression is Intelligence Part 3  
+https://youtu.be/qbsb9DpdZ6s  
+翻译 Carbon & Kimi   时间轴 & 后期 Astra   校正 Opus & 字幕</p><p><a href="https://www.bilibili.com/video/BV1wvkqzAEAr">查看原文 →</a></p>]]></description>
+        <author><![CDATA[3Blue1Brown]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 量化投资邢不行啊：为什么散户打板死路一条?买涨停板收益来自何方?python量化几千万条交易数据,拆解涨停/烂板,揭开集合竞价最后一跳的秘密 | 量化投资邢不行啊]]></title>
+        <link>https://www.bilibili.com/video/BV12k1CzaEVF</link>
+        <guid isPermaLink="false">bilibili-117715624794165</guid>
+        <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：量化投资邢不行啊</p>
+<p>散户打板，死路一条？
+为何我不建议追涨停？
+涨停板的收益来源是什么？
+怎么我们一买就开始亏钱？
+拆解了上几千万条交易数据，
+发现涨停股集合竞价的秘密。
+
+喜欢视频记得三连，并点个关注～
+
+往期视频精选：
+涨停板策略：BV1Qj411c7r8
+烂板策略：BV1Cz4y1x7Jj
+AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12k1CzaEVF">查看原文 →</a></p>]]></description>
+        <author><![CDATA[量化投资邢不行啊]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会]]></title>
+        <link>https://www.bilibili.com/video/BV1AA1rzHEZH</link>
+        <guid isPermaLink="false">bilibili-117714953705842</guid>
+        <pubDate>Wed, 02 Dec 2026 05:06:13 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>让机器人替代人类劳动，是具身智能最令人期待的商业故事。但如果运行机器人的算力成本比雇佣一个人还要高，这个故事该如何成立？
+
+在硅谷101 Alignment 2026大会，Skild AI的研究员直言，他并不看好当下热门的世界动作模型（World Action Model）。PrismaX的联合创始人也表达了类似的观点，但两人给出的理由却截然不同，一个关乎模型的泛化能力，一个关乎商业化的经济账。
+</p><p><a href="https://www.bilibili.com/video/BV1AA1rzHEZH">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Amazon 发布其首款自研开放权重模型 Ergo【AI 早报 2026-12-02】]]></title>
+        <link>https://www.bilibili.com/video/BV15L1zzvE83</link>
+        <guid isPermaLink="false">bilibili-117714182015310</guid>
+        <pubDate>Wed, 02 Dec 2026 01:50:37 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV15L1zzvE83">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Anthropic CEO 宣布推迟下一代模型预训练，提出 5 项 AI 立法原则【AI 早报 2026-12-01】]]></title>
+        <link>https://www.bilibili.com/video/BV11E1hz8EqH</link>
+        <guid isPermaLink="false">bilibili-117708460917774</guid>
+        <pubDate>Tue, 01 Dec 2026 01:32:19 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV11E1hz8EqH">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：AI 编程毕业出装？多Agent神器herdr与程序员专用显示器明基RD280UG]]></title>
+        <link>https://www.bilibili.com/video/BV1Lo1DzKEKP</link>
+        <guid isPermaLink="false">bilibili-117704165950887</guid>
+        <pubDate>Mon, 30 Nov 2026 09:30:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1Lo1DzKEKP">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -119,35 +259,6 @@ GitHub 链接：https://github.com/elementalsouls/Claude-BugHunter
 <p>✍️ 作者：华尔街播客</p>
 <p>伯恩斯坦这份三季度点评，可以拆成三条线。短期看存储，DRAM涨价要到2028年上半年前后才可能缓和，小米走势跟存储情绪反着走。中期看汽车，SkyNomad首月锁单超7万辆且多为新客，全年45万辆目标不变。长线看出海和AI，2027年下半年整车进欧洲，AI研发占比已升到三成以上。</p><p><a href="https://www.bilibili.com/video/BV13w1bzeEZU">查看原文 →</a></p>]]></description>
         <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：DeepSeek 网页端显示对话价格和额度消耗【AI 早报 2026-11-27】]]></title>
-        <link>https://www.bilibili.com/video/BV1Rx1pzXE7s</link>
-        <guid isPermaLink="false">bilibili-117685711078517</guid>
-        <pubDate>Fri, 27 Nov 2026 01:10:10 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1Rx1pzXE7s">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 3Blue1Brown：【官方双语】数学家访谈：“如果AI解决了黎曼猜想会怎么样？”]]></title>
-        <link>https://www.bilibili.com/video/BV1uV1JzNEEH</link>
-        <guid isPermaLink="false">bilibili-117683462871358</guid>
-        <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：3Blue1Brown</p>
-<p>这一期视频我们邀请了七位数学家，探讨"如果AI解决了黎曼猜想会怎么样”  
-Since last year, we asked: "What if AI solved the Riemann Hypothesis?"  
-https://youtu.be/zqzk43bSdDI  
-翻译&时间轴&后期：GPT6.2Sol  Gemini4Neon  
-校正：畏狐之狐  
-感谢观众的支持: http</p><p><a href="https://www.bilibili.com/video/BV1uV1JzNEEH">查看原文 →</a></p>]]></description>
-        <author><![CDATA[3Blue1Brown]]></author>
         <category>B站</category>
     </item>
     
