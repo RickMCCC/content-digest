@@ -5,27 +5,125 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:51:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:05:57 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月04日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月05日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-04</guid>
-        <pubDate>Fri, 04 Dec 2026 10:51:32 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-05</guid>
+        <pubDate>Sat, 05 Dec 2026 03:05:57 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月04日 10:51 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月05日 03:05 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-04</guid>
-        <pubDate>Fri, 04 Dec 2026 10:51:32 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 17 items</p><p><b>🎮 生活分享流 (life):</b> 27 items</p><p><b>🆕 本次新增:</b> 21 items</p><p><b>📦 数据库总量:</b> 3621 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-05</guid>
+        <pubDate>Sat, 05 Dec 2026 03:05:57 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 17 items</p><p><b>🎮 生活分享流 (life):</b> 34 items</p><p><b>🆕 本次新增:</b> 20 items</p><p><b>📦 数据库总量:</b> 3641 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] torazyz：上海vlog✨AP, GUCCI, B&O｜torazyz]]></title>
+        <link>https://www.bilibili.com/video/BV1vakbzAEb2</link>
+        <guid isPermaLink="false">bilibili-117729550011310</guid>
+        <pubDate>Sat, 05 Dec 2026 02:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：torazyz</p>
+<p>感谢观看
+
+更多内容 欢迎关注 Find me on：
+RED: torazyz
+Instagram: torazyz
+YouTube: Tora Zhang
+Bili: @torazyz    
+
+Henry’s
+RED: HenryHsu
+YouTube: Henry Hsu
+Bili: @iamHenryHsu  
+Instagram: iamhenryhsu
+
+联系我们: contact.</p><p><a href="https://www.bilibili.com/video/BV1vakbzAEb2">查看原文 →</a></p>]]></description>
+        <author><![CDATA[torazyz]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Anthropic 公开 pretraining loss，含两款未发布模型【AI 早报 2026-12-05】]]></title>
+        <link>https://www.bilibili.com/video/BV1t4k8zsE64</link>
+        <guid isPermaLink="false">bilibili-117731093384103</guid>
+        <pubDate>Sat, 05 Dec 2026 01:31:23 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1t4k8zsE64">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Mr-Pot：【中英字幕】26.12.04川普参加台积电美国工厂奠基仪式并发表演讲完整版]]></title>
+        <link>https://www.bilibili.com/video/BV1xek8zSEVR</link>
+        <guid isPermaLink="false">bilibili-117730808175168</guid>
+        <pubDate>Sat, 05 Dec 2026 00:34:43 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Mr-Pot</p>
+<p>本期视频标题：特朗普出席台积电奠基仪式，宣布追加千亿投资
+
+本期视频要点：
+1、巨额投资承诺：台积电CEO魏哲家宣布在原有基础上再追加1000亿美元投资，使台积电在亚利桑那州的总投资额达到惊人的3650亿美元。
+2、历史级工业项目：特朗普称这是美国历史上单笔最大规模的工业投资，其规模相当于曼哈顿计划、巴拿马运河等五大传奇工程总和的五倍。
+3、关税政策驱动回流：商务部长卢特尼克指出，特朗普的贸易政策</p><p><a href="https://www.bilibili.com/video/BV1xek8zSEVR">查看原文 →</a></p>]]></description>
+        <author><![CDATA[Mr-Pot]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【生肉】"kkuradio" 宮脇咲良wvs语音直播(中字待更) 261204]]></title>
+        <link>https://www.bilibili.com/video/BV1Xvk4zHEG5</link>
+        <guid isPermaLink="false">bilibili-117728677468417</guid>
+        <pubDate>Fri, 04 Dec 2026 15:16:10 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>wvs
+资源：末末</p><p><a href="https://www.bilibili.com/video/BV1Xvk4zHEG5">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】从成员羁绊到艺术探索, LE SSERAFIM分享她们的音乐与人生哲学 | LE SSERAFIM专访 260711(补档)]]></title>
+        <link>https://www.bilibili.com/video/BV1kok4zTEsY</link>
+        <guid isPermaLink="false">bilibili-117728509695367</guid>
+        <pubDate>Fri, 04 Dec 2026 14:32:02 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>ytb
+(挂档重补)
+资源：末末
+翻译：Lsv
+时间轴/压制：大癫
+
+该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1kok4zTEsY">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【圣诞版🎄】LE SSERAFIM Made My Night (Holiday Remix)  Official Visualizer]]></title>
+        <link>https://www.bilibili.com/video/BV1CykpzfEqJ</link>
+        <guid isPermaLink="false">bilibili-117726697758048</guid>
+        <pubDate>Fri, 04 Dec 2026 06:51:53 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>https://youtu.be/fCdz1ffgzWw?si=N4GxwOgNDDYAYWpj</p><p><a href="https://www.bilibili.com/video/BV1CykpzfEqJ">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -67,6 +165,23 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] Mr-Pot：【中英字幕】26.12.03川普签署《美国可负担性与就业法案》并发表演讲完整版]]></title>
+        <link>https://www.bilibili.com/video/BV19Tk2zGEww</link>
+        <guid isPermaLink="false">bilibili-117724902589357</guid>
+        <pubDate>Thu, 03 Dec 2026 23:54:45 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Mr-Pot</p>
+<p>本期视频标题：特朗普签署两党法案终结美国基建审批噩梦
+
+本期视频要点：
+1、历史性立法突破：特朗普在内政部大楼签署《美国可负担性与就业法案》，强调这是50年来首次成功打破繁文缛节，实现罕见的两党合作，61名民主党议员跨党派支持。
+2、重塑美国建设能力：回顾胡佛大坝等历史工程，对比当前审批困境，指出美国近50年未建新炼油厂，而中国四年开11座核电站，旨在恢复美国作为世界顶级建设者的地位。
+3、大幅压</p><p><a href="https://www.bilibili.com/video/BV19Tk2zGEww">查看原文 →</a></p>]]></description>
+        <author><![CDATA[Mr-Pot]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 小黛晨读：【参考信息第681期】纸质短剧进小学；初中考高一竞赛]]></title>
         <link>https://www.bilibili.com/video/BV1fDkCzLEo3</link>
         <guid isPermaLink="false">bilibili-117722302120886</guid>
@@ -87,6 +202,20 @@
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1mbkrzXExm">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Mr-Pot (2026-12-03): 3 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1gGkvzgEC9</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-03-a1c5d27b</guid>
+        <pubDate>Thu, 03 Dec 2026 04:10:15 GMT</pubDate>
+        <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1gGkvzgEC9">【中英字幕】彭博财经简报26.12.02</a></li>
+<li><a href="https://www.bilibili.com/video/BV13RkqzJE6u">【中英字幕】26.12.02川普参观白宫博物馆完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV1AukizwEti">【中英字幕】26.12.02鲁比奥在北约外长会议回答记者提问完整版</a></li>
+</ul>]]></description>
+        <author><![CDATA[Mr-Pot]]></author>
         <category>B站</category>
     </item>
     
@@ -142,6 +271,34 @@ https://youtu.be/qbsb9DpdZ6s
 <p>✍️ 作者：马督工</p>
 <p>-</p><p><a href="https://www.bilibili.com/video/BV1EZkezSEVs">查看原文 →</a></p>]]></description>
         <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Mr-Pot (2026-12-02): 5 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1ZikvzXEqj</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-02-a1c5d27b</guid>
+        <pubDate>Wed, 02 Dec 2026 14:12:41 GMT</pubDate>
+        <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1ZikvzXEqj">【中英字幕】26.12.01马斯克最新专访完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV16y1zzyEzw">【中英字幕】26.12.01鲁比奥前往北约外长会议前在机场回答记者提问</a></li>
+<li><a href="https://www.bilibili.com/video/BV1za1hzDED2">【中英字幕】彭博财经观察26.11.30</a></li>
+<li><a href="https://www.bilibili.com/video/BV1Ui1CziEoZ">【中英字幕】26.12.01英伟达华盛顿GTC开幕视频：联手SpaceX太空AI算力初露锋芒</a></li>
+<li><a href="https://www.bilibili.com/video/BV1ef1zzNEMv">【中英字幕】26.12.01万斯在阿拉巴马州伯明翰发表演讲完整版</a></li>
+</ul>]]></description>
+        <author><![CDATA[Mr-Pot]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 新西兰三妹：干得漂亮! 轰-6K突现菲律宾外海! 疑似模拟发射导弹！吕礼诗 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV1FS18znEqq</link>
+        <guid isPermaLink="false">bilibili-117708779684183</guid>
+        <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV1FS18znEqq">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
         <category>B站</category>
     </item>
     
@@ -222,6 +379,19 @@ AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12
     </item>
     
     <item>
+        <title><![CDATA[[B站] 全员i人字幕组：（生肉）有没有人想跟ZUHA一起学关西腔  (中字待更) 261201wvs直播]]></title>
+        <link>https://www.bilibili.com/video/BV1J71ezZE6K</link>
+        <guid isPermaLink="false">bilibili-117711061391907</guid>
+        <pubDate>Tue, 01 Dec 2026 12:33:12 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>wvs
+资源:大癫</p><p><a href="https://www.bilibili.com/video/BV1J71ezZE6K">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 马督工：【睡前消息1138】美帝国撤退  1岁婴儿硬扛埃博拉]]></title>
         <link>https://www.bilibili.com/video/BV1iW1ez9EX8</link>
         <guid isPermaLink="false">bilibili-117710994349340</guid>
@@ -230,6 +400,18 @@ AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12
 <p>✍️ 作者：马督工</p>
 <p>刚果盆地埃博拉疫情分析</p><p><a href="https://www.bilibili.com/video/BV1iW1ez9EX8">查看原文 →</a></p>]]></description>
         <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 新西兰三妹：突破党际外交? 金正恩访华 中方首次定性为"国事访问"！郭正亮 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV1Mj1Yz6ERD</link>
+        <guid isPermaLink="false">bilibili-117709316622000</guid>
+        <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV1Mj1Yz6ERD">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
         <category>B站</category>
     </item>
     
@@ -284,6 +466,28 @@ AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12
 - 最小经济体：农夫、工匠与公共税收如何形成稳态闭环？
 - 重商主义（托马斯·孟，1664）：如何靠出口补贴抢占市场，用 [贸易顺差] </p><p><a href="https://www.bilibili.com/video/BV1xk1RzwE4h">查看原文 →</a></p>]]></description>
         <author><![CDATA[阿周的Eureka]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】怎么能只选一种追求美呢? | #HMM EP.7 261130]]></title>
+        <link>https://www.bilibili.com/video/BV1Yt1RzrEzx</link>
+        <guid isPermaLink="false">bilibili-117706078559902</guid>
+        <pubDate>Mon, 30 Nov 2026 15:28:19 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>ytb
+🏷️ 第七页
+自己所向往的模样，以及希望有一天能够成为的那种人，允真聊了她心目中“自己所追求的理想模样”。
+在舞台上大胆无畏，在日常生活中随性洒脱。时而刚毅坚韧，时而柔软灵活。这是允真关于希望欣然接纳自己不同面貌，并带着这些多样的特质生活下去的故事。
+你想成为怎样的人呢？尽情描绘那些尚未被定义的、属于自己的“追求美”吧💞
+
+资源：大癫
+翻译：saki
+时间轴/压制：末末
+
+该视频仅供交流学</p><p><a href="https://www.bilibili.com/video/BV1Yt1RzrEzx">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
         <category>B站</category>
     </item>
     
@@ -371,6 +575,21 @@ AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12
 <p>✍️ 作者：马督工</p>
 <p>上海书生AI发现维生素C可提升电池性能。</p><p><a href="https://www.bilibili.com/video/BV1eS1yz2Eut">查看原文 →</a></p>]]></description>
         <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】京瓷巨蛋! 卡加! | LE SSERAFIM 26巡演 'PUREFLOW' 大阪京瓷巨蛋场申请通知 261129]]></title>
+        <link>https://www.bilibili.com/video/BV1d411znE7K</link>
+        <guid isPermaLink="false">bilibili-117699451559779</guid>
+        <pubDate>Sun, 29 Nov 2026 11:20:35 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>推
+制作：末末
+
+该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1d411znE7K">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
         <category>B站</category>
     </item>
     
@@ -534,107 +753,6 @@ GitHub 链接：https://github.com/SandAI-org/MAGI-2-preview
 GitHub 链接：https://github.com/elementalsouls/Claude-BugHunter
 </p><p><a href="https://www.bilibili.com/video/BV1pz1tzJE2p">查看原文 →</a></p>]]></description>
         <author><![CDATA[IT咖啡馆]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】从出道时的"无畏"到如今接纳恐惧与不完美, LE SSERAFIM讲述世巡背后的成长心路 | Rolling Stone采访 261125]]></title>
-        <link>https://www.bilibili.com/video/BV1mQ14zHEq5</link>
-        <guid isPermaLink="false">bilibili-117689519509901</guid>
-        <pubDate>Fri, 27 Nov 2026 17:17:13 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>ytb
-资源: yorkie
-翻译: chooiaa 极叶
-时间轴: 魔法糖冰棍 末末
-校对/压制: 末末
-
-该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1mQ14zHEq5">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客：伯恩斯坦看好小米集团,存储之外还有暗线]]></title>
-        <link>https://www.bilibili.com/video/BV13w1bzeEZU</link>
-        <guid isPermaLink="false">bilibili-117688680645864</guid>
-        <pubDate>Fri, 27 Nov 2026 13:43:21 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：华尔街播客</p>
-<p>伯恩斯坦这份三季度点评，可以拆成三条线。短期看存储，DRAM涨价要到2028年上半年前后才可能缓和，小米走势跟存储情绪反着走。中期看汽车，SkyNomad首月锁单超7万辆且多为新客，全年45万辆目标不变。长线看出海和AI，2027年下半年整车进欧洲，AI研发占比已升到三成以上。</p><p><a href="https://www.bilibili.com/video/BV13w1bzeEZU">查看原文 →</a></p>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【直播生肉】"Summerz Boom Up" 采源&一叶 wvs直播(生肉) 261127]]></title>
-        <link>https://www.bilibili.com/video/BV1621tzyEkc</link>
-        <guid isPermaLink="false">bilibili-117688647162612</guid>
-        <pubDate>Fri, 27 Nov 2026 13:37:09 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>资源：末末
-翻译：
-时间轴：
-压制：
-
-该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1621tzyEkc">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：【睡前消息1136】文艺无产阶级搞斗争  资深技术官僚加工资]]></title>
-        <link>https://www.bilibili.com/video/BV1wB1xzGEQH</link>
-        <guid isPermaLink="false">bilibili-117688177270618</guid>
-        <pubDate>Fri, 27 Nov 2026 11:53:58 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>美国演员工会近期斗争回顾</p><p><a href="https://www.bilibili.com/video/BV1wB1xzGEQH">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 温竣岩：【文海激流】中国卡车司机——五年调研、161万字的《中国卡车司机调查报告》，讲述了什么？]]></title>
-        <link>https://www.bilibili.com/video/BV1Fx14zgEPn</link>
-        <guid isPermaLink="false">bilibili-117687657242503</guid>
-        <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：温竣岩</p>
-<p>2020年7月，歌手张茜发布歌曲《用力活着》，这首普通的歌因其节奏和歌词，被网民们借用改编，演变成一个网络模因，在各大视频平台流传。尤其在关于卡车司机的内容中。
-
-在中国，卡车司机是一个特殊的群体：2024年中国公路货运量418亿吨，占全国总货运量70%以上，与之相对的，是撑起全社会70%货运的司机群体，长期缺乏关注。2017年，清华大学课题组开展卡车司机调研，旨在全面了解这个群体。
-
-五年调研时</p><p><a href="https://www.bilibili.com/video/BV1Fx14zgEPn">查看原文 →</a></p>]]></description>
-        <author><![CDATA[温竣岩]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-11-27): 3 posts]]></title>
-        <link>https://www.bilibili.com/video/BV1bk1szSE9P</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-11-27-a1c5d27b</guid>
-        <pubDate>Fri, 27 Nov 2026 06:38:49 GMT</pubDate>
-        <description><![CDATA[<ul>
-<li><a href="https://www.bilibili.com/video/BV1bk1szSE9P">【中英字幕】26.11.27川普感恩节回答记者提问完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV1Mo1HzCE2q">【中英字幕】26.11.26川普与第一夫人感恩节连线全球美军电话慰问并回答记者提问完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV1dr1HzXEBN">【中英字幕】26.11.26川普在海湖庄园签署行政令现场直播完整版</a></li>
-</ul>]]></description>
-        <author><![CDATA[Mr-Pot]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Grandpagu顾爷：AAAAA盖蒂中心全攻略]]></title>
-        <link>https://www.bilibili.com/video/BV1r81JzWETc</link>
-        <guid isPermaLink="false">bilibili-117683613998756</guid>
-        <pubDate>Fri, 27 Nov 2026 04:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：Grandpagu顾爷</p>
-<p><a href="https://www.bilibili.com/video/BV1r81JzWETc">查看原文 →</a></p>]]></description>
-        <author><![CDATA[Grandpagu顾爷]]></author>
         <category>B站</category>
     </item>
     

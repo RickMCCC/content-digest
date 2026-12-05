@@ -5,27 +5,39 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:51:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:05:57 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月04日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月05日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-04</guid>
-        <pubDate>Fri, 04 Dec 2026 10:51:32 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-05</guid>
+        <pubDate>Sat, 05 Dec 2026 03:05:57 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月04日 10:51 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月05日 03:05 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-04</guid>
-        <pubDate>Fri, 04 Dec 2026 10:51:32 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 17 items</p><p><b>🎮 生活分享流 (life):</b> 27 items</p><p><b>🆕 本次新增:</b> 21 items</p><p><b>📦 数据库总量:</b> 3621 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-05</guid>
+        <pubDate>Sat, 05 Dec 2026 03:05:57 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 17 items</p><p><b>🎮 生活分享流 (life):</b> 34 items</p><p><b>🆕 本次新增:</b> 20 items</p><p><b>📦 数据库总量:</b> 3641 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Anthropic 公开 pretraining loss，含两款未发布模型【AI 早报 2026-12-05】]]></title>
+        <link>https://www.bilibili.com/video/BV1t4k8zsE64</link>
+        <guid isPermaLink="false">bilibili-117731093384103</guid>
+        <pubDate>Sat, 05 Dec 2026 01:31:23 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1t4k8zsE64">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -247,18 +259,6 @@ GitHub 链接：https://github.com/SandAI-org/MAGI-2-preview
 GitHub 链接：https://github.com/elementalsouls/Claude-BugHunter
 </p><p><a href="https://www.bilibili.com/video/BV1pz1tzJE2p">查看原文 →</a></p>]]></description>
         <author><![CDATA[IT咖啡馆]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客：伯恩斯坦看好小米集团,存储之外还有暗线]]></title>
-        <link>https://www.bilibili.com/video/BV13w1bzeEZU</link>
-        <guid isPermaLink="false">bilibili-117688680645864</guid>
-        <pubDate>Fri, 27 Nov 2026 13:43:21 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：华尔街播客</p>
-<p>伯恩斯坦这份三季度点评，可以拆成三条线。短期看存储，DRAM涨价要到2028年上半年前后才可能缓和，小米走势跟存储情绪反着走。中期看汽车，SkyNomad首月锁单超7万辆且多为新客，全年45万辆目标不变。长线看出海和AI，2027年下半年整车进欧洲，AI研发占比已升到三成以上。</p><p><a href="https://www.bilibili.com/video/BV13w1bzeEZU">查看原文 →</a></p>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
         <category>B站</category>
     </item>
     
