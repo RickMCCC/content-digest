@@ -5,27 +5,53 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:05:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:39:22 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月05日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月06日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-05</guid>
-        <pubDate>Sat, 05 Dec 2026 03:05:57 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-06</guid>
+        <pubDate>Sun, 06 Dec 2026 02:39:22 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月05日 03:05 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月06日 02:39 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-05</guid>
-        <pubDate>Sat, 05 Dec 2026 03:05:57 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 17 items</p><p><b>🎮 生活分享流 (life):</b> 34 items</p><p><b>🆕 本次新增:</b> 20 items</p><p><b>📦 数据库总量:</b> 3641 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-06</guid>
+        <pubDate>Sun, 06 Dec 2026 02:39:22 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 14 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 3 items</p><p><b>📦 数据库总量:</b> 3644 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小黛晨读：【参考信息第682期】零元面馆关停；极高发展水平]]></title>
+        <link>https://www.bilibili.com/video/BV1b3kYzAE4w</link>
+        <guid isPermaLink="false">bilibili-117733593253349</guid>
+        <pubDate>Sat, 05 Dec 2026 12:09:16 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小黛晨读</p>
+<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1b3kYzAE4w">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Chris的军事基地：“我 们 选 择 登 月”【如何实现20世纪最疯狂的航天计划？】]]></title>
+        <link>https://www.bilibili.com/video/BV1MSkhzbEq8</link>
+        <guid isPermaLink="false">bilibili-117732133635614</guid>
+        <pubDate>Sat, 05 Dec 2026 07:59:30 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Chris的军事基地</p>
+<p>本期视频感谢@赛博航天基地  的大力协助
+资料来演：NASA 马歇尔航天飞行中心：《马歇尔中心及其项目图解年表，1960—1973》，1962年9月11日肯尼迪视察与土星火箭静态点火条目，NASA TM X-70382
+约翰·F·肯尼迪：《在莱斯大学就美国航天事业发表的演说》（Address at Rice University on the Nation’s Space Effort），1962</p><p><a href="https://www.bilibili.com/video/BV1MSkhzbEq8">查看原文 →</a></p>]]></description>
+        <author><![CDATA[Chris的军事基地]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -111,6 +137,18 @@ Instagram: iamhenryhsu
 
 该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1kok4zTEsY">查看原文 →</a></p>]]></description>
         <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1139】国民党选举惨败 怪不了别人]]></title>
+        <link>https://www.bilibili.com/video/BV1cGksz8EyY</link>
+        <guid isPermaLink="false">bilibili-117727821831761</guid>
+        <pubDate>Fri, 04 Dec 2026 13:16:08 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>1 国民党2026“九合一”选举失败。</p><p><a href="https://www.bilibili.com/video/BV1cGksz8EyY">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
         <category>B站</category>
     </item>
     
@@ -602,157 +640,6 @@ AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1vN1Gz4Evh">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】😎 (? 疑似女孩之夜惩罚🤨) LE SSERAFIM 新加坡巡演wvs直播 261128]]></title>
-        <link>https://www.bilibili.com/video/BV1zR1uzxEzg</link>
-        <guid isPermaLink="false">bilibili-117694133180429</guid>
-        <pubDate>Sat, 28 Nov 2026 12:46:43 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>资源：大癫
-翻译：saki
-时间轴/压制：末末
-
-该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1zR1uzxEzg">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小黛晨读：【参考信息第679期】上学太耽误学习；反邪教大员站国学班]]></title>
-        <link>https://www.bilibili.com/video/BV1HA1TzWE21</link>
-        <guid isPermaLink="false">bilibili-117693864806049</guid>
-        <pubDate>Sat, 28 Nov 2026 12:08:53 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小黛晨读</p>
-<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1HA1TzWE21">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小黛晨读]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小王Albert：下一代智能世界，谁来制定技术规则？]]></title>
-        <link>https://www.bilibili.com/video/BV1T91Kz8EHb</link>
-        <guid isPermaLink="false">bilibili-117693764081849</guid>
-        <pubDate>Sat, 28 Nov 2026 11:25:29 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小王Albert</p>
-<p>一键三连，推荐给更多朋友！</p><p><a href="https://www.bilibili.com/video/BV1T91Kz8EHb">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小王Albert]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 饲养员小谢：玩影之刃被虐哭，才发现老公故意让我打最难BOSS]]></title>
-        <link>https://www.bilibili.com/video/BV1VH1Tz3E3w</link>
-        <guid isPermaLink="false">bilibili-117693395043943</guid>
-        <pubDate>Sat, 28 Nov 2026 10:00:45 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：饲养员小谢</p>
-<p>家人们，我是狗子。保留节目谢宝受难记又回来啦！这期视频其实月初就拍完了，结果一直剪到现在才发。
-最近其实也遇到了一些创作上的瓶颈。全职做视频这几年，随着视频越做越长，素材越来越多，我以前做视频的那套方法好像也逐渐不太管用了。就拿这期来说，光是小谢打BOSS的素材就有十几个小时，而且很多都是重复挑战，每次想到要从头梳理这些素材，调节奏和叙事，就有点不想面对。越拖越焦虑，越焦虑又越不想开始，拖的越久就</p><p><a href="https://www.bilibili.com/video/BV1VH1Tz3E3w">查看原文 →</a></p>]]></description>
-        <author><![CDATA[饲养员小谢]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-11-28): 2 posts]]></title>
-        <link>https://www.bilibili.com/video/BV1s51PzEEMY</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-11-28-a1c5d27b</guid>
-        <pubDate>Sat, 28 Nov 2026 07:00:10 GMT</pubDate>
-        <description><![CDATA[<ul>
-<li><a href="https://www.bilibili.com/video/BV1s51PzEEMY">【中英字幕】彭博财经观察26.11.27完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV1EM1tz6Es5">【中英字幕】彭博财经简报26.11.27完整版</a></li>
-</ul>]]></description>
-        <author><![CDATA[Mr-Pot]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：个人智能体，究竟是一门好生意吗？｜对话Grokbot、Harvey、Creao AI及Pokee AI【Alignment 2026】]]></title>
-        <link>https://www.bilibili.com/video/BV18114zxE3o</link>
-        <guid isPermaLink="false">bilibili-117689586556522</guid>
-        <pubDate>Sat, 28 Nov 2026 04:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>个人智能体，究竟是一门好生意吗？
-
-几周前，马斯克坦言，Grok Bot的运行成本相对于收入而言，已经高得难以持续。一边是快速增长的用户，一边是不断攀升的算力成本。个人智能体（Personal Agent）正在迎来商业模式的第一次大考。
-
-如果未来每个人都拥有一个24小时待命、能够自主执行任务的AI智能体，究竟谁来为持续消耗的算力买单？从面向个人用户到面向企业客户，从通用智能体到垂直领域的专业智能</p><p><a href="https://www.bilibili.com/video/BV18114zxE3o">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Chris的军事基地：前掠翼为何没能成功？【苏-47详解】]]></title>
-        <link>https://www.bilibili.com/video/BV13XyBz4Ep4</link>
-        <guid isPermaLink="false">bilibili-117674923264281</guid>
-        <pubDate>Sat, 28 Nov 2026 04:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：Chris的军事基地</p>
-<p>俄罗斯《生意人报》，《Владимира Путина выставили》，2001年莫斯科航展开幕现场报道
-俄罗斯《独立军事评论》，《Самолеты, радары, комплексы ПВО в изобилии》，2001年莫斯科航展参展统计与现场报道
-俄罗斯航空新闻网 AEX.RU，《МАКС 2001》，航展现场照片档案
-俄罗斯国际文传电讯社，《Sukhoi S-37 Berkut</p><p><a href="https://www.bilibili.com/video/BV13XyBz4Ep4">查看原文 →</a></p>]]></description>
-        <author><![CDATA[Chris的军事基地]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] torazyz：北京vlog♥️近期日常🎾torazyz]]></title>
-        <link>https://www.bilibili.com/video/BV1Cd14zUEQb</link>
-        <guid isPermaLink="false">bilibili-117689200739467</guid>
-        <pubDate>Sat, 28 Nov 2026 02:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：torazyz</p>
-<p>感谢观看
-
-更多内容 欢迎关注 Find me on：
-RED: torazyz
-Instagram: torazyz
-YouTube: Tora Zhang
-Bili: @torazyz    
-
-Henry’s
-RED: HenryHsu
-YouTube: Henry Hsu
-Bili: @iamHenryHsu    
-Instagram: iamhenryhsu
-
-联系我们: contac</p><p><a href="https://www.bilibili.com/video/BV1Cd14zUEQb">查看原文 →</a></p>]]></description>
-        <author><![CDATA[torazyz]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：pi 提交新 PR 拟接入 Google AI Ultra 订阅【AI 早报 2026-11-28】]]></title>
-        <link>https://www.bilibili.com/video/BV1s31PznEqp</link>
-        <guid isPermaLink="false">bilibili-117691448820789</guid>
-        <pubDate>Sat, 28 Nov 2026 01:30:43 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1s31PznEqp">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] IT咖啡馆：Github一周热点140期」视频模型的deepseek时刻，是吹的吗？]]></title>
-        <link>https://www.bilibili.com/video/BV1pz1tzJE2p</link>
-        <guid isPermaLink="false">bilibili-117688999412803</guid>
-        <pubDate>Sat, 28 Nov 2026 01:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：IT咖啡馆</p>
-<p>1、项目名称：MAGI-2 Preview - 超高性价比的新视频生成模型
-GitHub 链接：https://github.com/SandAI-org/MAGI-2-preview
-2、项目名称：Claude-BugHunter - 安全研究的Claude Code技能包
-GitHub 链接：https://github.com/elementalsouls/Claude-BugHunter
-</p><p><a href="https://www.bilibili.com/video/BV1pz1tzJE2p">查看原文 →</a></p>]]></description>
-        <author><![CDATA[IT咖啡馆]]></author>
         <category>B站</category>
     </item>
     
