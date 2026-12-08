@@ -5,27 +5,55 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:52:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:19:33 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月07日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月08日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-07</guid>
-        <pubDate>Mon, 07 Dec 2026 02:52:44 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-08</guid>
+        <pubDate>Tue, 08 Dec 2026 07:19:33 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月07日 02:52 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月08日 07:19 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-07</guid>
-        <pubDate>Mon, 07 Dec 2026 02:52:44 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 13 items</p><p><b>🎮 生活分享流 (life):</b> 31 items</p><p><b>🆕 本次新增:</b> 9 items</p><p><b>📦 数据库总量:</b> 3653 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-08</guid>
+        <pubDate>Tue, 08 Dec 2026 07:19:33 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 10 items</p><p><b>🎮 生活分享流 (life):</b> 31 items</p><p><b>🆕 本次新增:</b> 5 items</p><p><b>📦 数据库总量:</b> 3658 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】LE SSERAFIM回答粉丝来信 | InStyle 261207]]></title>
+        <link>https://www.bilibili.com/video/BV1DPkQzSEVG</link>
+        <guid isPermaLink="false">bilibili-117745203089913</guid>
+        <pubDate>Mon, 07 Dec 2026 13:21:44 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>资源：大癫
+翻译：Wynne
+时间轴/压制：末末
+
+该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1DPkQzSEVG">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小黛晨读：【参考信息第683期】困在鲁BC3986；8亿收地1.7亿出]]></title>
+        <link>https://www.bilibili.com/video/BV1BtkQzPEsD</link>
+        <guid isPermaLink="false">bilibili-117745018536830</guid>
+        <pubDate>Mon, 07 Dec 2026 13:06:15 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小黛晨读</p>
+<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1BtkQzPEsD">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -46,6 +74,23 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】LE SSERAFIM回答粉丝们留下的"离谱"评论 261204]]></title>
+        <link>https://www.bilibili.com/video/BV1aiCgz6EAC</link>
+        <guid isPermaLink="false">bilibili-117739750429159</guid>
+        <pubDate>Sun, 06 Dec 2026 14:13:53 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>资源：大癫
+翻译：chooiaa
+时间轴：魔法糖冰棍
+校对/压制：末末
+
+该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1aiCgz6EAC">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] Mr-Pot (2026-12-06): 2 posts]]></title>
         <link>https://www.bilibili.com/video/BV1FhCTz7EEs</link>
         <guid isPermaLink="false">bilibili-grouped-2026-12-06-a1c5d27b</guid>
@@ -55,6 +100,19 @@
 <li><a href="https://www.bilibili.com/video/BV1w4CNzGEgy">【中英字幕】26.12.05美战争部长赫格塞斯发表演讲阐述川普的军事战略完整版</a></li>
 </ul>]]></description>
         <author><![CDATA[Mr-Pot]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：（生肉）"大家好 我爱你们 "（中字待更） 马尼拉场巡演结束直播 261205]]></title>
+        <link>https://www.bilibili.com/video/BV1RrCTzzEXj</link>
+        <guid isPermaLink="false">bilibili-117737166734265</guid>
+        <pubDate>Sun, 06 Dec 2026 03:14:21 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>wvs
+资源:大癫</p><p><a href="https://www.bilibili.com/video/BV1RrCTzzEXj">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
         <category>B站</category>
     </item>
     
@@ -270,6 +328,18 @@ Instagram: iamhenryhsu
 <p>✍️ 作者：小黛晨读</p>
 <p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1fDkCzLEo3">查看原文 →</a></p>]]></description>
         <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 三木説：郑和下西洋比欧洲早了几十年，为何中国没有走上殖民扩张道路？【三木说】]]></title>
+        <link>https://www.bilibili.com/video/BV1m5kyzfEo9</link>
+        <guid isPermaLink="false">bilibili-117722033691345</guid>
+        <pubDate>Thu, 03 Dec 2026 11:09:40 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：三木説</p>
+<p>本期视频将为大家对比明朝郑和下西洋与欧洲大航海的差异，并解释为什么中国没有走上殖民扩张的道路</p><p><a href="https://www.bilibili.com/video/BV1m5kyzfEo9">查看原文 →</a></p>]]></description>
+        <author><![CDATA[三木説]]></author>
         <category>B站</category>
     </item>
     
@@ -528,121 +598,6 @@ AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV11E1hz8EqH">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 阿周的Eureka：从零开始的经济学①：钱从哪来？｜【经济学模拟器 · 理论篇】]]></title>
-        <link>https://www.bilibili.com/video/BV1xk1RzwE4h</link>
-        <guid isPermaLink="false">bilibili-117706195993693</guid>
-        <pubDate>Mon, 30 Nov 2026 16:06:03 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：阿周的Eureka</p>
-<p>在现代纸币和中央银行出现之前，一个经济体想让「钱」变多，钱能从哪来？
-这期开启新支线《从零开始的经济学》（也是「经济学模拟器」的理论推演篇）：
-从一个只有农夫、工匠小村子开始，推演宏观经济系统的运转与经济思想的演变，作为经济学模拟器的理论参考。
-
-本期推演主线：
-- 最小经济体：农夫、工匠与公共税收如何形成稳态闭环？
-- 重商主义（托马斯·孟，1664）：如何靠出口补贴抢占市场，用 [贸易顺差] </p><p><a href="https://www.bilibili.com/video/BV1xk1RzwE4h">查看原文 →</a></p>]]></description>
-        <author><![CDATA[阿周的Eureka]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】怎么能只选一种追求美呢? | #HMM EP.7 261130]]></title>
-        <link>https://www.bilibili.com/video/BV1Yt1RzrEzx</link>
-        <guid isPermaLink="false">bilibili-117706078559902</guid>
-        <pubDate>Mon, 30 Nov 2026 15:28:19 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>ytb
-🏷️ 第七页
-自己所向往的模样，以及希望有一天能够成为的那种人，允真聊了她心目中“自己所追求的理想模样”。
-在舞台上大胆无畏，在日常生活中随性洒脱。时而刚毅坚韧，时而柔软灵活。这是允真关于希望欣然接纳自己不同面貌，并带着这些多样的特质生活下去的故事。
-你想成为怎样的人呢？尽情描绘那些尚未被定义的、属于自己的“追求美”吧💞
-
-资源：大癫
-翻译：saki
-时间轴/压制：末末
-
-该视频仅供交流学</p><p><a href="https://www.bilibili.com/video/BV1Yt1RzrEzx">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小黛晨读：【参考信息第680期】开机广告“如”取消；中县干部今何在]]></title>
-        <link>https://www.bilibili.com/video/BV1b81XzaEZ7</link>
-        <guid isPermaLink="false">bilibili-117705290025442</guid>
-        <pubDate>Mon, 30 Nov 2026 12:11:42 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小黛晨读</p>
-<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1b81XzaEZ7">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小黛晨读]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 新西兰三妹：黄仁勋聘菁英律师团队！备战国会"谋杀式盘问"！沈逸 三妹]]></title>
-        <link>https://www.bilibili.com/video/BV19r1QzNE1h</link>
-        <guid isPermaLink="false">bilibili-117703679410997</guid>
-        <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：新西兰三妹</p>
-<p><a href="https://www.bilibili.com/video/BV19r1QzNE1h">查看原文 →</a></p>]]></description>
-        <author><![CDATA[新西兰三妹]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 历史调研室：宋庆龄和宋美龄是代表宋家两头下注吗?宋庆龄的一生【历史调研室111】]]></title>
-        <link>https://www.bilibili.com/video/BV1ER1XzLELL</link>
-        <guid isPermaLink="false">bilibili-117705021588318</guid>
-        <pubDate>Mon, 30 Nov 2026 11:14:57 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：历史调研室</p>
-<p>求关注求三连～
-参考资料、视频素材、BGM在视频结尾</p><p><a href="https://www.bilibili.com/video/BV1ER1XzLELL">查看原文 →</a></p>]]></description>
-        <author><![CDATA[历史调研室]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：AI 编程毕业出装？多Agent神器herdr与程序员专用显示器明基RD280UG]]></title>
-        <link>https://www.bilibili.com/video/BV1Lo1DzKEKP</link>
-        <guid isPermaLink="false">bilibili-117704165950887</guid>
-        <pubDate>Mon, 30 Nov 2026 09:30:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1Lo1DzKEKP">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Gemini 订阅负责人回应黑五优惠：需求旺盛，未能扩大范围【AI 早报 2026-11-30】]]></title>
-        <link>https://www.bilibili.com/video/BV1rc1DzCEDE</link>
-        <guid isPermaLink="false">bilibili-117702622446807</guid>
-        <pubDate>Mon, 30 Nov 2026 00:51:07 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1rc1DzCEDE">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：独家对话亚马逊CTO Werner Vogels：全球最大云计算巨头，如何建造下一个AI时代？【101视频播客】]]></title>
-        <link>https://www.bilibili.com/video/BV1We12zvEKc</link>
-        <guid isPermaLink="false">bilibili-117700860843458</guid>
-        <pubDate>Sun, 29 Nov 2026 23:30:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>过去几年，全球科技巨头投入数千亿美元，争夺AI时代的算力主导权。亚马逊预计2026年全年的资本开支将达到2200亿美元，并与Anthropic进一步深化算力合作。然而，巨额投入能否换来长期的商业回报？当所有人都在追逐更强的模型、更快的芯片，全球最大的云计算巨头，又有着怎样的战略考量？
-
-二十多年前，被称为“云计算教父”的亚马逊首席技术官Werner Vogels，在接到亚马逊的邀请时，以为那不过是</p><p><a href="https://www.bilibili.com/video/BV1We12zvEKc">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
         <category>B站</category>
     </item>
     
