@@ -5,27 +5,91 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:19:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:06:18 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月08日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月09日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-08</guid>
-        <pubDate>Tue, 08 Dec 2026 07:19:33 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-09</guid>
+        <pubDate>Wed, 09 Dec 2026 06:06:18 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月08日 07:19 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月09日 06:06 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-08</guid>
-        <pubDate>Tue, 08 Dec 2026 07:19:33 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 10 items</p><p><b>🎮 生活分享流 (life):</b> 31 items</p><p><b>🆕 本次新增:</b> 5 items</p><p><b>📦 数据库总量:</b> 3658 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-09</guid>
+        <pubDate>Wed, 09 Dec 2026 06:06:18 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 14 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 10 items</p><p><b>📦 数据库总量:</b> 3668 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Google 发布 Nano Banana 3：支持图层拆分与透明背景【AI 早报 2026-12-09】]]></title>
+        <link>https://www.bilibili.com/video/BV1ssCaztEq5</link>
+        <guid isPermaLink="false">bilibili-117753809734133</guid>
+        <pubDate>Wed, 09 Dec 2026 01:54:46 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1ssCaztEq5">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：“人往后退一点”：在4000个应用和数亿行代码之间，AI如何进化淘宝？【硅谷101】]]></title>
+        <link>https://www.bilibili.com/video/BV1TfkdzbEiw</link>
+        <guid isPermaLink="false">bilibili-117748424250631</guid>
+        <pubDate>Tue, 08 Dec 2026 03:03:05 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>企业级AI，才刚刚开始。这一期，我们走进淘宝，看看这家电商巨头如何在拥抱AI战略之际，主动“让人退后一步”、接受AI进化。
+
+AI Coding的爆发，让写代码变得日益简单。但软件研发远不只是写代码。一家大型互联网企业，可能拥有数十年沉淀的业务知识、数千个应用系统和数亿行代码，甚至没有一个人能够完整掌握整个技术架构。AI要如何进入这样一个复杂的系统，真正承担研发工作？
+
+如果把AI看作一个刚刚入职</p><p><a href="https://www.bilibili.com/video/BV1TfkdzbEiw">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：阿里发布视频生成模型 HappyWan【AI 早报 2026-12-08】]]></title>
+        <link>https://www.bilibili.com/video/BV1fdkozJEPY</link>
+        <guid isPermaLink="false">bilibili-117748071992287</guid>
+        <pubDate>Tue, 08 Dec 2026 01:32:55 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p>-</p><p><a href="https://www.bilibili.com/video/BV1fdkozJEPY">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：OpenCode 上线 SubQ Savant 1.4，限时免费支持 400 万上下文【AI 早报 2026-12-07】]]></title>
+        <link>https://www.bilibili.com/video/BV1T4CVz5EUB</link>
+        <guid isPermaLink="false">bilibili-117742183122412</guid>
+        <pubDate>Mon, 07 Dec 2026 00:30:56 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1T4CVz5EUB">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Anthropic 与 OpenAI 发布联合声明称发现密码学底层数学弱点【AI 早报 2026-12-06】]]></title>
+        <link>https://www.bilibili.com/video/BV13ACNzZE5K</link>
+        <guid isPermaLink="false">bilibili-117736680197013</guid>
+        <pubDate>Sun, 06 Dec 2026 01:10:59 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV13ACNzZE5K">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -152,18 +216,6 @@ AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV15L1zzvE83">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Anthropic CEO 宣布推迟下一代模型预训练，提出 5 项 AI 立法原则【AI 早报 2026-12-01】]]></title>
-        <link>https://www.bilibili.com/video/BV11E1hz8EqH</link>
-        <guid isPermaLink="false">bilibili-117708460917774</guid>
-        <pubDate>Tue, 01 Dec 2026 01:32:19 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV11E1hz8EqH">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>

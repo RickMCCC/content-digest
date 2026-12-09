@@ -5,27 +5,91 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:19:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:06:18 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月08日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月09日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-08</guid>
-        <pubDate>Tue, 08 Dec 2026 07:19:33 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-09</guid>
+        <pubDate>Wed, 09 Dec 2026 06:06:18 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月08日 07:19 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月09日 06:06 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-08</guid>
-        <pubDate>Tue, 08 Dec 2026 07:19:33 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 10 items</p><p><b>🎮 生活分享流 (life):</b> 31 items</p><p><b>🆕 本次新增:</b> 5 items</p><p><b>📦 数据库总量:</b> 3658 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-09</guid>
+        <pubDate>Wed, 09 Dec 2026 06:06:18 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 14 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 10 items</p><p><b>📦 数据库总量:</b> 3668 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Google 发布 Nano Banana 3：支持图层拆分与透明背景【AI 早报 2026-12-09】]]></title>
+        <link>https://www.bilibili.com/video/BV1ssCaztEq5</link>
+        <guid isPermaLink="false">bilibili-117753809734133</guid>
+        <pubDate>Wed, 09 Dec 2026 01:54:46 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1ssCaztEq5">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1141】废出口退税 补财政缺口]]></title>
+        <link>https://www.bilibili.com/video/BV1JkCFzdEAb</link>
+        <guid isPermaLink="false">bilibili-117750336852269</guid>
+        <pubDate>Tue, 08 Dec 2026 11:14:53 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>2026年底，讨论中国出口退税制度的合理性。</p><p><a href="https://www.bilibili.com/video/BV1JkCFzdEAb">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 学院派Academia：2026年了，为什么我还要写一本关于马克思的书？]]></title>
+        <link>https://www.bilibili.com/video/BV1NKkfzaEek</link>
+        <guid isPermaLink="false">bilibili-117749246335156</guid>
+        <pubDate>Tue, 08 Dec 2026 06:28:47 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：学院派Academia</p>
+<p>马克思在中国，正在成为一个无害的神像。作为中文世界里拥有最多相关书籍的思想家，他的理论和名词脍炙人口，但真当我们遇到裁员、房贷和AI焦虑时，他却是我们最后一个想起的人。原因很简单，由于众所周知的原因，讲马克思的书大多把他架空了——它们要么把他供奉成停在19世纪的神像，要么努力煮出一碗讨好年轻人的鸡汤。也正因此，我要写一本关于我眼中的“真正的马克思”的，直面资本与权力、阶层与阶级，也正面检验马克思在</p><p><a href="https://www.bilibili.com/video/BV1NKkfzaEek">查看原文 →</a></p>]]></description>
+        <author><![CDATA[学院派Academia]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：“人往后退一点”：在4000个应用和数亿行代码之间，AI如何进化淘宝？【硅谷101】]]></title>
+        <link>https://www.bilibili.com/video/BV1TfkdzbEiw</link>
+        <guid isPermaLink="false">bilibili-117748424250631</guid>
+        <pubDate>Tue, 08 Dec 2026 03:03:05 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>企业级AI，才刚刚开始。这一期，我们走进淘宝，看看这家电商巨头如何在拥抱AI战略之际，主动“让人退后一步”、接受AI进化。
+
+AI Coding的爆发，让写代码变得日益简单。但软件研发远不只是写代码。一家大型互联网企业，可能拥有数十年沉淀的业务知识、数千个应用系统和数亿行代码，甚至没有一个人能够完整掌握整个技术架构。AI要如何进入这样一个复杂的系统，真正承担研发工作？
+
+如果把AI看作一个刚刚入职</p><p><a href="https://www.bilibili.com/video/BV1TfkdzbEiw">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：阿里发布视频生成模型 HappyWan【AI 早报 2026-12-08】]]></title>
+        <link>https://www.bilibili.com/video/BV1fdkozJEPY</link>
+        <guid isPermaLink="false">bilibili-117748071992287</guid>
+        <pubDate>Tue, 08 Dec 2026 01:32:55 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p>-</p><p><a href="https://www.bilibili.com/video/BV1fdkozJEPY">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -57,6 +121,18 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] 马督工：从偶然事件到必然结果，大革命失败的内因【马督工带你读懂民国30】]]></title>
+        <link>https://www.bilibili.com/video/BV17xkSzoE3e</link>
+        <guid isPermaLink="false">bilibili-117744129284784</guid>
+        <pubDate>Mon, 07 Dec 2026 10:50:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>本期视频我们将分析大革命前后一些具体事件，通过中层结构来说明轰轰烈烈的大革命是如何走向失败。</p><p><a href="https://www.bilibili.com/video/BV17xkSzoE3e">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] Mr-Pot：【中英字幕】26.12.05彭博专访欧盟副主席卡拉斯]]></title>
         <link>https://www.bilibili.com/video/BV1SPCGzgEMw</link>
         <guid isPermaLink="false">bilibili-117740740284857</guid>
@@ -74,6 +150,18 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] 橘鸦juya：OpenCode 上线 SubQ Savant 1.4，限时免费支持 400 万上下文【AI 早报 2026-12-07】]]></title>
+        <link>https://www.bilibili.com/video/BV1T4CVz5EUB</link>
+        <guid isPermaLink="false">bilibili-117742183122412</guid>
+        <pubDate>Mon, 07 Dec 2026 00:30:56 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1T4CVz5EUB">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 全员i人字幕组：【全i中字】LE SSERAFIM回答粉丝们留下的"离谱"评论 261204]]></title>
         <link>https://www.bilibili.com/video/BV1aiCgz6EAC</link>
         <guid isPermaLink="false">bilibili-117739750429159</guid>
@@ -87,6 +175,19 @@
 
 该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1aiCgz6EAC">查看原文 →</a></p>]]></description>
         <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1140】福建隧道火灾 零元面馆关门]]></title>
+        <link>https://www.bilibili.com/video/BV1tBCMzhEaL</link>
+        <guid isPermaLink="false">bilibili-117738894794426</guid>
+        <pubDate>Sun, 06 Dec 2026 10:41:10 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>1 福建高速隧道火灾
+2 零元面馆关门后续</p><p><a href="https://www.bilibili.com/video/BV1tBCMzhEaL">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
         <category>B站</category>
     </item>
     
@@ -113,6 +214,18 @@
 <p>wvs
 资源:大癫</p><p><a href="https://www.bilibili.com/video/BV1RrCTzzEXj">查看原文 →</a></p>]]></description>
         <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Anthropic 与 OpenAI 发布联合声明称发现密码学底层数学弱点【AI 早报 2026-12-06】]]></title>
+        <link>https://www.bilibili.com/video/BV13ACNzZE5K</link>
+        <guid isPermaLink="false">bilibili-117736680197013</guid>
+        <pubDate>Sun, 06 Dec 2026 01:10:59 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV13ACNzZE5K">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
     
@@ -524,79 +637,6 @@ AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV15L1zzvE83">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：（生肉）有没有人想跟ZUHA一起学关西腔  (中字待更) 261201wvs直播]]></title>
-        <link>https://www.bilibili.com/video/BV1J71ezZE6K</link>
-        <guid isPermaLink="false">bilibili-117711061391907</guid>
-        <pubDate>Tue, 01 Dec 2026 12:33:12 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>wvs
-资源:大癫</p><p><a href="https://www.bilibili.com/video/BV1J71ezZE6K">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：【睡前消息1138】美帝国撤退  1岁婴儿硬扛埃博拉]]></title>
-        <link>https://www.bilibili.com/video/BV1iW1ez9EX8</link>
-        <guid isPermaLink="false">bilibili-117710994349340</guid>
-        <pubDate>Tue, 01 Dec 2026 12:27:15 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>刚果盆地埃博拉疫情分析</p><p><a href="https://www.bilibili.com/video/BV1iW1ez9EX8">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 新西兰三妹：突破党际外交? 金正恩访华 中方首次定性为"国事访问"！郭正亮 三妹]]></title>
-        <link>https://www.bilibili.com/video/BV1Mj1Yz6ERD</link>
-        <guid isPermaLink="false">bilibili-117709316622000</guid>
-        <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：新西兰三妹</p>
-<p><a href="https://www.bilibili.com/video/BV1Mj1Yz6ERD">查看原文 →</a></p>]]></description>
-        <author><![CDATA[新西兰三妹]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小王Albert：一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】]]></title>
-        <link>https://www.bilibili.com/video/BV1181vzBEPD</link>
-        <guid isPermaLink="false">bilibili-117710272861690</guid>
-        <pubDate>Tue, 01 Dec 2026 09:23:57 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小王Albert</p>
-<p>一键三连推荐给更多朋友！</p><p><a href="https://www.bilibili.com/video/BV1181vzBEPD">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小王Albert]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 曼施坦鹦：冷战是怎么爆发的？【曼施坦鹦 新秩序】]]></title>
-        <link>https://www.bilibili.com/video/BV1CM1RzsETC</link>
-        <guid isPermaLink="false">bilibili-117706363771091</guid>
-        <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：曼施坦鹦</p>
-<p>感谢大家的三连和关注~</p><p><a href="https://www.bilibili.com/video/BV1CM1RzsETC">查看原文 →</a></p>]]></description>
-        <author><![CDATA[曼施坦鹦]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Anthropic CEO 宣布推迟下一代模型预训练，提出 5 项 AI 立法原则【AI 早报 2026-12-01】]]></title>
-        <link>https://www.bilibili.com/video/BV11E1hz8EqH</link>
-        <guid isPermaLink="false">bilibili-117708460917774</guid>
-        <pubDate>Tue, 01 Dec 2026 01:32:19 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV11E1hz8EqH">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
