@@ -5,27 +5,143 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:06:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:58:57 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月09日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月10日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-09</guid>
-        <pubDate>Wed, 09 Dec 2026 06:06:18 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-10</guid>
+        <pubDate>Thu, 10 Dec 2026 09:58:57 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月09日 06:06 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月10日 09:58 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-09</guid>
-        <pubDate>Wed, 09 Dec 2026 06:06:18 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 14 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 10 items</p><p><b>📦 数据库总量:</b> 3668 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-10</guid>
+        <pubDate>Thu, 10 Dec 2026 09:58:57 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 12 items</p><p><b>🎮 生活分享流 (life):</b> 35 items</p><p><b>🆕 本次新增:</b> 21 items</p><p><b>📦 数据库总量:</b> 3689 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 学院派Academia：巴菲特去世了：带进坟墓的，还有旧美国的资本野望]]></title>
+        <link>https://www.bilibili.com/video/BV1XTCEzaEH5</link>
+        <guid isPermaLink="false">bilibili-117760654842591</guid>
+        <pubDate>Thu, 10 Dec 2026 09:30:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：学院派Academia</p>
+<p>2026年12月2日，巴菲特去世了。接下来全网大概又会把他包装成华尔街最后一位慈祥老爷爷，但这是对他最大的误读。
+巴菲特从来不温和。他是一个久经考验的资本主义战士——他曾公开承认“富人正在打赢阶级战争”，并把原教旨资本主义的铁律在资本和个人层面都执行到了极致，是人类历史上最后一个古典资本家。
+看懂了他的这个本质，我们才能读懂他那句“永远不要做空美国”的名言。这不是经济学公理，只是一句带着有效期的帝</p><p><a href="https://www.bilibili.com/video/BV1XTCEzaEH5">查看原文 →</a></p>]]></description>
+        <author><![CDATA[学院派Academia]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Mr-Pot (2026-12-10): 5 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1PJCjz2Ex8</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-10-a1c5d27b</guid>
+        <pubDate>Thu, 10 Dec 2026 08:51:02 GMT</pubDate>
+        <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1PJCjz2Ex8">【中英字幕】26.12.09美国务卿鲁比奥年终记者会完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV1FmCLzBEex">【中英字幕】彭博财经观察26.12.09</a></li>
+<li><a href="https://www.bilibili.com/video/BV1AxCrzUECy">【中英字幕】彭博财经简报26.12.09</a></li>
+<li><a href="https://www.bilibili.com/video/BV1chCrzLEnB">【中英字幕】26.12.09川普在白宫主持光明节招待会并发表演讲完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV1FaCrzyEs6">【中英字幕】26.12.09美联储主席沃什主持议息决议新闻发布会完整版</a></li>
+</ul>]]></description>
+        <author><![CDATA[Mr-Pot]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 华尔街播客：SpaceX CFO 上市半年首谈：轨道算力将比地面更便宜，明年新增 10 吉瓦｜富国银行 TMT 峰会 · 中英双语]]></title>
+        <link>https://www.bilibili.com/video/BV1aTCEzYEG2</link>
+        <guid isPermaLink="false">bilibili-117760654969770</guid>
+        <pubDate>Thu, 10 Dec 2026 06:46:19 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：华尔街播客</p>
+<p>富国银行 TMT 峰会 · 对话实录 —— 视频简介
+
+第十届富国银行 TMT 峰会主题对话，SpaceX 首席财务官 Bret Johnsen 上市半年后首次深度分享。
+本期聊到：星舰首次接住二级、明年开始复飞；明年新增 10 吉瓦算力；轨道算力将比地面更便宜；星链 V3 卫星与美国无线网络；与特斯拉终止合并评估后的合作关系。
+
+中英双语字幕，完整版。</p><p><a href="https://www.bilibili.com/video/BV1aTCEzYEG2">查看原文 →</a></p>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 巫师财经：【巫师】娜娜子大跌，AI挤泡沫，谁能最终活下来？]]></title>
+        <link>https://www.bilibili.com/video/BV1hsCLzWE6x</link>
+        <guid isPermaLink="false">bilibili-117759950266052</guid>
+        <pubDate>Thu, 10 Dec 2026 05:40:59 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：巫师财经</p>
+<p><a href="https://www.bilibili.com/video/BV1hsCLzWE6x">查看原文 →</a></p>]]></description>
+        <author><![CDATA[巫师财经]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Google 启动 Google AI Ultra 第三方编程工具接入试点；OpenAI 披露未发布内部模型信息【AI 早报 2026-12-10】]]></title>
+        <link>https://www.bilibili.com/video/BV1xBC6zDEvv</link>
+        <guid isPermaLink="false">bilibili-117759346214121</guid>
+        <pubDate>Thu, 10 Dec 2026 01:16:49 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1xBC6zDEvv">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】LE SSERAFIM 2026 MAMA ⊹ 标志性舞台&红毯造型幕后 ⊹ 261209]]></title>
+        <link>https://www.bilibili.com/video/BV1wpCqzNED8</link>
+        <guid isPermaLink="false">bilibili-117757198734716</guid>
+        <pubDate>Wed, 09 Dec 2026 16:09:47 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>资源：大癫
+翻译：茜茜 SAKI
+时间轴：末末 大癫
+压制：末末
+
+该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1wpCqzNED8">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Mr-Pot (2026-12-09): 5 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1kkCBzgE2f</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-09-a1c5d27b</guid>
+        <pubDate>Wed, 09 Dec 2026 13:41:11 GMT</pubDate>
+        <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1kkCBzgE2f">【中英字幕】CNBC解析：永不休市的股市，暗藏哪些风险？</a></li>
+<li><a href="https://www.bilibili.com/video/BV1HCCBzzESU">【中英字幕】26.12.09普京在克里姆林宫发表演讲完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV1UpCezqEXH">【中英字幕】26.12.08美财长贝森特就美伊战争举行新闻发布会</a></li>
+<li><a href="https://www.bilibili.com/video/BV1FnCvzZEGw">【中英字幕】彭博财经观察26.12.08</a></li>
+<li><a href="https://www.bilibili.com/video/BV14tCezPEfq">【中英字幕】26.12.08南希·佩洛西国会告别演讲完整版</a></li>
+</ul>]]></description>
+        <author><![CDATA[Mr-Pot]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小王Albert：十五五，中国如何把工业优势变成AI优势？]]></title>
+        <link>https://www.bilibili.com/video/BV16NCizoEcW</link>
+        <guid isPermaLink="false">bilibili-117755688784334</guid>
+        <pubDate>Wed, 09 Dec 2026 09:52:44 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小王Albert</p>
+<p>一键三连，推荐给更多朋友！！</p><p><a href="https://www.bilibili.com/video/BV16NCizoEcW">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小王Albert]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -41,6 +157,18 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] 新西兰三妹：时隔7年! 任正非接受纽约时报采访! 让记者传话给特朗普！郭正亮 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV1RTCFzSELD</link>
+        <guid isPermaLink="false">bilibili-117748843743904</guid>
+        <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV1RTCFzSELD">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 马督工：【睡前消息1141】废出口退税 补财政缺口]]></title>
         <link>https://www.bilibili.com/video/BV1JkCFzdEAb</link>
         <guid isPermaLink="false">bilibili-117750336852269</guid>
@@ -49,6 +177,18 @@
 <p>✍️ 作者：马督工</p>
 <p>2026年底，讨论中国出口退税制度的合理性。</p><p><a href="https://www.bilibili.com/video/BV1JkCFzdEAb">查看原文 →</a></p>]]></description>
         <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 全员i人字幕组：【生肉】 "下班" (中字待更)允真直播 261208]]></title>
+        <link>https://www.bilibili.com/video/BV1yGCczKE6H</link>
+        <guid isPermaLink="false">bilibili-117750219544604</guid>
+        <pubDate>Tue, 08 Dec 2026 10:31:50 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：全员i人字幕组</p>
+<p>wvs</p><p><a href="https://www.bilibili.com/video/BV1yGCczKE6H">查看原文 →</a></p>]]></description>
+        <author><![CDATA[全员i人字幕组]]></author>
         <category>B站</category>
     </item>
     
@@ -77,6 +217,20 @@ AI Coding的爆发，让写代码变得日益简单。但软件研发远不只�
 
 如果把AI看作一个刚刚入职</p><p><a href="https://www.bilibili.com/video/BV1TfkdzbEiw">查看原文 →</a></p>]]></description>
         <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Chris的军事基地：登月究竟需要多大的火箭？【土星5号详解】]]></title>
+        <link>https://www.bilibili.com/video/BV1FpkQzBEBq</link>
+        <guid isPermaLink="false">bilibili-117745001826037</guid>
+        <pubDate>Tue, 08 Dec 2026 03:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Chris的军事基地</p>
+<p>本期视频感谢@赛博航天基地  的大力援助！
+资料来源：NASA《Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles》（土星系列运载火箭技术史，SP-4206）
+NASA《Enchanted Rendezvous: John C. Houbolt and the Genesis of the L</p><p><a href="https://www.bilibili.com/video/BV1FpkQzBEBq">查看原文 →</a></p>]]></description>
+        <author><![CDATA[Chris的军事基地]]></author>
         <category>B站</category>
     </item>
     
@@ -117,6 +271,18 @@ AI Coding的爆发，让写代码变得日益简单。但软件研发远不只�
 <p>✍️ 作者：小黛晨读</p>
 <p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1BtkQzPEsD">查看原文 →</a></p>]]></description>
         <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 新西兰三妹：阿里阿巴? 猫王死了吗? 黄仁勋听证会频现无语表情包！沈逸 郭正亮 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV1LNkUzpEz3</link>
+        <guid isPermaLink="false">bilibili-117743206597880</guid>
+        <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV1LNkUzpEz3">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
         <category>B站</category>
     </item>
     
@@ -188,6 +354,18 @@ AI Coding的爆发，让写代码变得日益简单。但软件研发远不只�
 <p>1 福建高速隧道火灾
 2 零元面馆关门后续</p><p><a href="https://www.bilibili.com/video/BV1tBCMzhEaL">查看原文 →</a></p>]]></description>
         <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小王Albert：偏见还是现实？从《何以当归2》聊聊台湾年轻这一代]]></title>
+        <link>https://www.bilibili.com/video/BV1sxCuzbEp2</link>
+        <guid isPermaLink="false">bilibili-117738441867586</guid>
+        <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小王Albert</p>
+<p><a href="https://www.bilibili.com/video/BV1sxCuzbEp2">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小王Albert]]></author>
         <category>B站</category>
     </item>
     
@@ -469,15 +647,18 @@ Instagram: iamhenryhsu
     </item>
     
     <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-12-03): 3 posts]]></title>
+        <title><![CDATA[[B站] Mr-Pot：【中英字幕】彭博财经简报26.12.02]]></title>
         <link>https://www.bilibili.com/video/BV1gGkvzgEC9</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-12-03-a1c5d27b</guid>
+        <guid isPermaLink="false">bilibili-117717034074923</guid>
         <pubDate>Thu, 03 Dec 2026 04:10:15 GMT</pubDate>
-        <description><![CDATA[<ul>
-<li><a href="https://www.bilibili.com/video/BV1gGkvzgEC9">【中英字幕】彭博财经简报26.12.02</a></li>
-<li><a href="https://www.bilibili.com/video/BV13RkqzJE6u">【中英字幕】26.12.02川普参观白宫博物馆完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV1AukizwEti">【中英字幕】26.12.02鲁比奥在北约外长会议回答记者提问完整版</a></li>
-</ul>]]></description>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Mr-Pot</p>
+<p>本期视频标题：黄仁勋听证会致科技股重挫，巴菲特逝世引发市场反思
+
+本期视频要点：
+1、亚洲市场波动：受英伟达负面消息影响，亚洲股市高开低走，韩国半导体股表现相对稳健，美元兑日元突破关键点位。
+2、欧洲能源危机：天然气库存降至十年最低水平，快速消耗推高能源价格，进而对债券市场产生显著冲击并加剧通胀担忧。
+3、英伟达听证风波：美国议员指责黄仁勋在国家安全问题上“故意视而不见”，承认芯片流入东大，导致其</p><p><a href="https://www.bilibili.com/video/BV1gGkvzgEC9">查看原文 →</a></p>]]></description>
         <author><![CDATA[Mr-Pot]]></author>
         <category>B站</category>
     </item>
@@ -495,149 +676,6 @@ Instagram: iamhenryhsu
 美国国家公园管理局：《USS New Jersey (BB-62)》国家史迹名录登记档案
 美国海军历史与遗产司令部：《D</p><p><a href="https://www.bilibili.com/video/BV1f51CzDEGL">查看原文 →</a></p>]]></description>
         <author><![CDATA[Chris的军事基地]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：OpenAI 正式向 ChatGPT Plus 及欧洲用户开放 Dots【AI 早报 2026-12-03】]]></title>
-        <link>https://www.bilibili.com/video/BV14Sk6zJE5D</link>
-        <guid isPermaLink="false">bilibili-117719785538886</guid>
-        <pubDate>Thu, 03 Dec 2026 01:35:48 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV14Sk6zJE5D">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 3Blue1Brown：【官方双语】压缩即智能 part3 ：这个算法改变了我对压缩的认知]]></title>
-        <link>https://www.bilibili.com/video/BV1wvkqzAEAr</link>
-        <guid isPermaLink="false">bilibili-117717554175405</guid>
-        <pubDate>Thu, 03 Dec 2026 01:05:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：3Blue1Brown</p>
-<p>承接上一期，这一期我们来看一下如何利用算术编码、符号概率来实现无损压缩  
-How to compress text to 1 bit per character | Compression is Intelligence Part 3  
-https://youtu.be/qbsb9DpdZ6s  
-翻译 Carbon & Kimi   时间轴 & 后期 Astra   校正 Opus & 字幕</p><p><a href="https://www.bilibili.com/video/BV1wvkqzAEAr">查看原文 →</a></p>]]></description>
-        <author><![CDATA[3Blue1Brown]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：无障碍交流]]></title>
-        <link>https://www.bilibili.com/video/BV1EZkezSEVs</link>
-        <guid isPermaLink="false">bilibili-117717453509033</guid>
-        <pubDate>Wed, 02 Dec 2026 15:41:39 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>-</p><p><a href="https://www.bilibili.com/video/BV1EZkezSEVs">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-12-02): 5 posts]]></title>
-        <link>https://www.bilibili.com/video/BV1ZikvzXEqj</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-12-02-a1c5d27b</guid>
-        <pubDate>Wed, 02 Dec 2026 14:12:41 GMT</pubDate>
-        <description><![CDATA[<ul>
-<li><a href="https://www.bilibili.com/video/BV1ZikvzXEqj">【中英字幕】26.12.01马斯克最新专访完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV16y1zzyEzw">【中英字幕】26.12.01鲁比奥前往北约外长会议前在机场回答记者提问</a></li>
-<li><a href="https://www.bilibili.com/video/BV1za1hzDED2">【中英字幕】彭博财经观察26.11.30</a></li>
-<li><a href="https://www.bilibili.com/video/BV1Ui1CziEoZ">【中英字幕】26.12.01英伟达华盛顿GTC开幕视频：联手SpaceX太空AI算力初露锋芒</a></li>
-<li><a href="https://www.bilibili.com/video/BV1ef1zzNEMv">【中英字幕】26.12.01万斯在阿拉巴马州伯明翰发表演讲完整版</a></li>
-</ul>]]></description>
-        <author><![CDATA[Mr-Pot]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 新西兰三妹：干得漂亮! 轰-6K突现菲律宾外海! 疑似模拟发射导弹！吕礼诗 三妹]]></title>
-        <link>https://www.bilibili.com/video/BV1FS18znEqq</link>
-        <guid isPermaLink="false">bilibili-117708779684183</guid>
-        <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：新西兰三妹</p>
-<p><a href="https://www.bilibili.com/video/BV1FS18znEqq">查看原文 →</a></p>]]></description>
-        <author><![CDATA[新西兰三妹]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 学院派Academia：【世界想象史】《原神》的诸神黄昏：人向神祈祷，神又向谁祈祷]]></title>
-        <link>https://www.bilibili.com/video/BV1KA1CzFEVJ</link>
-        <guid isPermaLink="false">bilibili-117715725456790</guid>
-        <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：学院派Academia</p>
-<p>现代政治有一个最根本的信念：只要把神明赶出这个世界，人就能依靠自己的理性安排一切，科技会无限进步，经济会无限增长。可神明退场之后，那个位置并没有空出来，坐上去的理性与增长，和被赶走的旧神一样，自己也不知道答案。
-《原神》把这则现代的政治预言整个颠倒了过来。提瓦特六年的故事里，几乎没有一位神明是被人类推翻的。祂们在自身的困境里挣扎、怀疑，最终亲手安排了自己的退场。而站在诸神之上的天理，比任何一个凡人</p><p><a href="https://www.bilibili.com/video/BV1KA1CzFEVJ">查看原文 →</a></p>]]></description>
-        <author><![CDATA[学院派Academia]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 量化投资邢不行啊：为什么散户打板死路一条?买涨停板收益来自何方?python量化几千万条交易数据,拆解涨停/烂板,揭开集合竞价最后一跳的秘密 | 量化投资邢不行啊]]></title>
-        <link>https://www.bilibili.com/video/BV12k1CzaEVF</link>
-        <guid isPermaLink="false">bilibili-117715624794165</guid>
-        <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：量化投资邢不行啊</p>
-<p>散户打板，死路一条？
-为何我不建议追涨停？
-涨停板的收益来源是什么？
-怎么我们一买就开始亏钱？
-拆解了上几千万条交易数据，
-发现涨停股集合竞价的秘密。
-
-喜欢视频记得三连，并点个关注～
-
-往期视频精选：
-涨停板策略：BV1Qj411c7r8
-烂板策略：BV1Cz4y1x7Jj
-AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12k1CzaEVF">查看原文 →</a></p>]]></description>
-        <author><![CDATA[量化投资邢不行啊]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小王Albert：倪萍、小王Albert、宋木子、庄宁陪你看《好久不见》第二季]]></title>
-        <link>https://www.bilibili.com/video/BV12z1CzeE6x</link>
-        <guid isPermaLink="false">bilibili-117715591234768</guid>
-        <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小王Albert</p>
-<p><a href="https://www.bilibili.com/video/BV12z1CzeE6x">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小王Albert]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会]]></title>
-        <link>https://www.bilibili.com/video/BV1AA1rzHEZH</link>
-        <guid isPermaLink="false">bilibili-117714953705842</guid>
-        <pubDate>Wed, 02 Dec 2026 05:06:13 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>让机器人替代人类劳动，是具身智能最令人期待的商业故事。但如果运行机器人的算力成本比雇佣一个人还要高，这个故事该如何成立？
-
-在硅谷101 Alignment 2026大会，Skild AI的研究员直言，他并不看好当下热门的世界动作模型（World Action Model）。PrismaX的联合创始人也表达了类似的观点，但两人给出的理由却截然不同，一个关乎模型的泛化能力，一个关乎商业化的经济账。
-</p><p><a href="https://www.bilibili.com/video/BV1AA1rzHEZH">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Amazon 发布其首款自研开放权重模型 Ergo【AI 早报 2026-12-02】]]></title>
-        <link>https://www.bilibili.com/video/BV15L1zzvE83</link>
-        <guid isPermaLink="false">bilibili-117714182015310</guid>
-        <pubDate>Wed, 02 Dec 2026 01:50:37 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV15L1zzvE83">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
     

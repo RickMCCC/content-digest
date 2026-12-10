@@ -5,27 +5,68 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:06:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:58:57 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月09日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月10日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-09</guid>
-        <pubDate>Wed, 09 Dec 2026 06:06:18 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-10</guid>
+        <pubDate>Thu, 10 Dec 2026 09:58:57 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月09日 06:06 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月10日 09:58 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-09</guid>
-        <pubDate>Wed, 09 Dec 2026 06:06:18 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 14 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 10 items</p><p><b>📦 数据库总量:</b> 3668 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-10</guid>
+        <pubDate>Thu, 10 Dec 2026 09:58:57 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 12 items</p><p><b>🎮 生活分享流 (life):</b> 35 items</p><p><b>🆕 本次新增:</b> 21 items</p><p><b>📦 数据库总量:</b> 3689 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 华尔街播客：SpaceX CFO 上市半年首谈：轨道算力将比地面更便宜，明年新增 10 吉瓦｜富国银行 TMT 峰会 · 中英双语]]></title>
+        <link>https://www.bilibili.com/video/BV1aTCEzYEG2</link>
+        <guid isPermaLink="false">bilibili-117760654969770</guid>
+        <pubDate>Thu, 10 Dec 2026 06:46:19 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：华尔街播客</p>
+<p>富国银行 TMT 峰会 · 对话实录 —— 视频简介
+
+第十届富国银行 TMT 峰会主题对话，SpaceX 首席财务官 Bret Johnsen 上市半年后首次深度分享。
+本期聊到：星舰首次接住二级、明年开始复飞；明年新增 10 吉瓦算力；轨道算力将比地面更便宜；星链 V3 卫星与美国无线网络；与特斯拉终止合并评估后的合作关系。
+
+中英双语字幕，完整版。</p><p><a href="https://www.bilibili.com/video/BV1aTCEzYEG2">查看原文 →</a></p>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 巫师财经：【巫师】娜娜子大跌，AI挤泡沫，谁能最终活下来？]]></title>
+        <link>https://www.bilibili.com/video/BV1hsCLzWE6x</link>
+        <guid isPermaLink="false">bilibili-117759950266052</guid>
+        <pubDate>Thu, 10 Dec 2026 05:40:59 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：巫师财经</p>
+<p><a href="https://www.bilibili.com/video/BV1hsCLzWE6x">查看原文 →</a></p>]]></description>
+        <author><![CDATA[巫师财经]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Google 启动 Google AI Ultra 第三方编程工具接入试点；OpenAI 披露未发布内部模型信息【AI 早报 2026-12-10】]]></title>
+        <link>https://www.bilibili.com/video/BV1xBC6zDEvv</link>
+        <guid isPermaLink="false">bilibili-117759346214121</guid>
+        <pubDate>Thu, 10 Dec 2026 01:16:49 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1xBC6zDEvv">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -138,84 +179,6 @@ AI Coding的爆发，让写代码变得日益简单。但软件研发远不只�
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1mbkrzXExm">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：OpenAI 正式向 ChatGPT Plus 及欧洲用户开放 Dots【AI 早报 2026-12-03】]]></title>
-        <link>https://www.bilibili.com/video/BV14Sk6zJE5D</link>
-        <guid isPermaLink="false">bilibili-117719785538886</guid>
-        <pubDate>Thu, 03 Dec 2026 01:35:48 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV14Sk6zJE5D">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 3Blue1Brown：【官方双语】压缩即智能 part3 ：这个算法改变了我对压缩的认知]]></title>
-        <link>https://www.bilibili.com/video/BV1wvkqzAEAr</link>
-        <guid isPermaLink="false">bilibili-117717554175405</guid>
-        <pubDate>Thu, 03 Dec 2026 01:05:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：3Blue1Brown</p>
-<p>承接上一期，这一期我们来看一下如何利用算术编码、符号概率来实现无损压缩  
-How to compress text to 1 bit per character | Compression is Intelligence Part 3  
-https://youtu.be/qbsb9DpdZ6s  
-翻译 Carbon & Kimi   时间轴 & 后期 Astra   校正 Opus & 字幕</p><p><a href="https://www.bilibili.com/video/BV1wvkqzAEAr">查看原文 →</a></p>]]></description>
-        <author><![CDATA[3Blue1Brown]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 量化投资邢不行啊：为什么散户打板死路一条?买涨停板收益来自何方?python量化几千万条交易数据,拆解涨停/烂板,揭开集合竞价最后一跳的秘密 | 量化投资邢不行啊]]></title>
-        <link>https://www.bilibili.com/video/BV12k1CzaEVF</link>
-        <guid isPermaLink="false">bilibili-117715624794165</guid>
-        <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：量化投资邢不行啊</p>
-<p>散户打板，死路一条？
-为何我不建议追涨停？
-涨停板的收益来源是什么？
-怎么我们一买就开始亏钱？
-拆解了上几千万条交易数据，
-发现涨停股集合竞价的秘密。
-
-喜欢视频记得三连，并点个关注～
-
-往期视频精选：
-涨停板策略：BV1Qj411c7r8
-烂板策略：BV1Cz4y1x7Jj
-AI复盘工具：BV1T1sm65Efg</p><p><a href="https://www.bilibili.com/video/BV12k1CzaEVF">查看原文 →</a></p>]]></description>
-        <author><![CDATA[量化投资邢不行啊]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会]]></title>
-        <link>https://www.bilibili.com/video/BV1AA1rzHEZH</link>
-        <guid isPermaLink="false">bilibili-117714953705842</guid>
-        <pubDate>Wed, 02 Dec 2026 05:06:13 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>让机器人替代人类劳动，是具身智能最令人期待的商业故事。但如果运行机器人的算力成本比雇佣一个人还要高，这个故事该如何成立？
-
-在硅谷101 Alignment 2026大会，Skild AI的研究员直言，他并不看好当下热门的世界动作模型（World Action Model）。PrismaX的联合创始人也表达了类似的观点，但两人给出的理由却截然不同，一个关乎模型的泛化能力，一个关乎商业化的经济账。
-</p><p><a href="https://www.bilibili.com/video/BV1AA1rzHEZH">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Amazon 发布其首款自研开放权重模型 Ergo【AI 早报 2026-12-02】]]></title>
-        <link>https://www.bilibili.com/video/BV15L1zzvE83</link>
-        <guid isPermaLink="false">bilibili-117714182015310</guid>
-        <pubDate>Wed, 02 Dec 2026 01:50:37 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV15L1zzvE83">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
