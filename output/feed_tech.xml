@@ -5,27 +5,39 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:58:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:08:32 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月10日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月11日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-10</guid>
-        <pubDate>Thu, 10 Dec 2026 09:58:57 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-11</guid>
+        <pubDate>Fri, 11 Dec 2026 11:08:32 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月10日 09:58 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月11日 11:08 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-10</guid>
-        <pubDate>Thu, 10 Dec 2026 09:58:57 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 12 items</p><p><b>🎮 生活分享流 (life):</b> 35 items</p><p><b>🆕 本次新增:</b> 21 items</p><p><b>📦 数据库总量:</b> 3689 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-11</guid>
+        <pubDate>Fri, 11 Dec 2026 11:08:32 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 11 items</p><p><b>🎮 生活分享流 (life):</b> 33 items</p><p><b>🆕 本次新增:</b> 10 items</p><p><b>📦 数据库总量:</b> 3699 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：千问团队提出 Qwen-SVG，用纯代码统一生成音画【AI 早报 2026-12-11】]]></title>
+        <link>https://www.bilibili.com/video/BV1PXCWzTEes</link>
+        <guid isPermaLink="false">bilibili-117765134355089</guid>
+        <pubDate>Fri, 11 Dec 2026 01:51:58 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1PXCWzTEes">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -156,30 +168,6 @@ AI Coding的爆发，让写代码变得日益简单。但软件研发远不只�
 
 过去两年，硅谷涌现出了一批被称为NeoLabs的新型AI实验室。顶尖的AI研究员、巨额的早期融资、尚未被攻克的科学问题</p><p><a href="https://www.bilibili.com/video/BV1HhkWztEWv">查看原文 →</a></p>]]></description>
         <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：MiniMax 发布旗舰模型 M4【AI 早报 2026-12-04】]]></title>
-        <link>https://www.bilibili.com/video/BV15zkHz5ESU</link>
-        <guid isPermaLink="false">bilibili-117725473014828</guid>
-        <pubDate>Fri, 04 Dec 2026 01:42:31 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV15zkHz5ESU">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：黄仁勋夸过的阿里Qwen，海外按字扣美金，国内装进千问App直接用?]]></title>
-        <link>https://www.bilibili.com/video/BV1mbkrzXExm</link>
-        <guid isPermaLink="false">bilibili-117721698272403</guid>
-        <pubDate>Thu, 03 Dec 2026 10:32:24 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1mbkrzXExm">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
     
