@@ -5,27 +5,40 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:08:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:27:01 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月11日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月12日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-11</guid>
-        <pubDate>Fri, 11 Dec 2026 11:08:32 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-12</guid>
+        <pubDate>Sat, 12 Dec 2026 11:27:01 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月11日 11:08 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月12日 11:27 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-11</guid>
-        <pubDate>Fri, 11 Dec 2026 11:08:32 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 11 items</p><p><b>🎮 生活分享流 (life):</b> 33 items</p><p><b>🆕 本次新增:</b> 10 items</p><p><b>📦 数据库总量:</b> 3699 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-12</guid>
+        <pubDate>Sat, 12 Dec 2026 11:27:01 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 10 items</p><p><b>🎮 生活分享流 (life):</b> 31 items</p><p><b>🆕 本次新增:</b> 7 items</p><p><b>📦 数据库总量:</b> 3706 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 华尔街播客 (2026-12-11): 2 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1R9CszsEqp</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-11-d13e0e33</guid>
+        <pubDate>Fri, 11 Dec 2026 13:00:00 GMT</pubDate>
+        <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1R9CszsEqp">【对话闪迪CEO】大客户追加订单，存储的价值被重新定价</a></li>
+<li><a href="https://www.bilibili.com/video/BV18CCWzVEgX">微软安全负责人：100 万个 AI 智能体、20 万员工，网络安全的规则变了｜富国银行 TMT 峰会 · 中英双语</a></li>
+</ul>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -142,32 +155,6 @@ AI Coding的爆发，让写代码变得日益简单。但软件研发远不只�
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV13ACNzZE5K">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Anthropic 公开 pretraining loss，含两款未发布模型【AI 早报 2026-12-05】]]></title>
-        <link>https://www.bilibili.com/video/BV1t4k8zsE64</link>
-        <guid isPermaLink="false">bilibili-117731093384103</guid>
-        <pubDate>Sat, 05 Dec 2026 01:31:23 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1t4k8zsE64">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101视频播客】]]></title>
-        <link>https://www.bilibili.com/video/BV1HhkWztEWv</link>
-        <guid isPermaLink="false">bilibili-117726127332063</guid>
-        <pubDate>Fri, 04 Dec 2026 04:33:51 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>成立仅4个月，种子轮融资12亿美元。美国时间12月2日，谷歌前首席科学家Jeff Dean创办的AI实验室Discovery Loop，宣布完成新一轮融资。不久前，由Menlo Ventures投资的扩散语言模型公司Inception，也传出了英伟达拟以超过5亿美元收购的消息。
-
-过去两年，硅谷涌现出了一批被称为NeoLabs的新型AI实验室。顶尖的AI研究员、巨额的早期融资、尚未被攻克的科学问题</p><p><a href="https://www.bilibili.com/video/BV1HhkWztEWv">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
         <category>B站</category>
     </item>
     

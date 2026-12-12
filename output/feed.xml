@@ -5,27 +5,90 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:08:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:27:01 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月11日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月12日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-11</guid>
-        <pubDate>Fri, 11 Dec 2026 11:08:32 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-12</guid>
+        <pubDate>Sat, 12 Dec 2026 11:27:01 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月11日 11:08 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月12日 11:27 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-11</guid>
-        <pubDate>Fri, 11 Dec 2026 11:08:32 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 11 items</p><p><b>🎮 生活分享流 (life):</b> 33 items</p><p><b>🆕 本次新增:</b> 10 items</p><p><b>📦 数据库总量:</b> 3699 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-12</guid>
+        <pubDate>Sat, 12 Dec 2026 11:27:01 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 10 items</p><p><b>🎮 生活分享流 (life):</b> 31 items</p><p><b>🆕 本次新增:</b> 7 items</p><p><b>📦 数据库总量:</b> 3706 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] torazyz：购物分享👯‍♀️✨CELINE, KHAITE, ALAIA｜torazyz]]></title>
+        <link>https://www.bilibili.com/video/BV1LJC7zvEFE</link>
+        <guid isPermaLink="false">bilibili-117760839385365</guid>
+        <pubDate>Sat, 12 Dec 2026 02:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：torazyz</p>
+<p>感谢观看
+
+更多内容 欢迎关注 Find me on：
+RED: torazyz
+Instagram: torazyz
+YouTube: Tora Zhang
+Bili: @torazyz  
+
+Henry’s
+RED: HenryHsu
+YouTube: Henry Hsu
+Bili: @iamHenryHsu  
+Instagram: iamhenryhsu
+
+联系我们: contact.to</p><p><a href="https://www.bilibili.com/video/BV1LJC7zvEFE">查看原文 →</a></p>]]></description>
+        <author><![CDATA[torazyz]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小王Albert：非洲的资源富国，还能越挖越穷？【东非07丨莫桑比克】]]></title>
+        <link>https://www.bilibili.com/video/BV14jCtz7EPP</link>
+        <guid isPermaLink="false">bilibili-117767197957959</guid>
+        <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小王Albert</p>
+<p>一键三连推荐给更多朋友！</p><p><a href="https://www.bilibili.com/video/BV14jCtz7EPP">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小王Albert]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 华尔街播客 (2026-12-11): 2 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1R9CszsEqp</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-11-d13e0e33</guid>
+        <pubDate>Fri, 11 Dec 2026 13:00:00 GMT</pubDate>
+        <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1R9CszsEqp">【对话闪迪CEO】大客户追加订单，存储的价值被重新定价</a></li>
+<li><a href="https://www.bilibili.com/video/BV18CCWzVEgX">微软安全负责人：100 万个 AI 智能体、20 万员工，网络安全的规则变了｜富国银行 TMT 峰会 · 中英双语</a></li>
+</ul>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：不朽凡人02丨 长护险来了，别错过【睡前消息1142】]]></title>
+        <link>https://www.bilibili.com/video/BV16UC4ziEPA</link>
+        <guid isPermaLink="false">bilibili-117767567054932</guid>
+        <pubDate>Fri, 11 Dec 2026 12:09:24 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>中国正在推行的长护险制度分析。</p><p><a href="https://www.bilibili.com/video/BV16UC4ziEPA">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -72,6 +135,18 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] Grandpagu顾爷：AAAAA罗森加特收藏馆全攻略]]></title>
+        <link>https://www.bilibili.com/video/BV1yRCvzvE9G</link>
+        <guid isPermaLink="false">bilibili-117755739314587</guid>
+        <pubDate>Fri, 11 Dec 2026 04:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Grandpagu顾爷</p>
+<p><a href="https://www.bilibili.com/video/BV1yRCvzvE9G">查看原文 →</a></p>]]></description>
+        <author><![CDATA[Grandpagu顾爷]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 橘鸦juya：千问团队提出 Qwen-SVG，用纯代码统一生成音画【AI 早报 2026-12-11】]]></title>
         <link>https://www.bilibili.com/video/BV1PXCWzTEes</link>
         <guid isPermaLink="false">bilibili-117765134355089</guid>
@@ -80,6 +155,18 @@
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1PXCWzTEes">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Yunaty日本語：日本人回名古屋老家！带你吃道地名古屋美食、逛日本超市、体验在地生活｜名古屋VLOG]]></title>
+        <link>https://www.bilibili.com/video/BV1VxCJzuErf</link>
+        <guid isPermaLink="false">bilibili-117761678247086</guid>
+        <pubDate>Thu, 10 Dec 2026 11:13:57 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Yunaty日本語</p>
+<p>日本人回名古屋老家！带你吃道地名古屋美食、逛日本超市、体验在地生活｜名古屋VLOG</p><p><a href="https://www.bilibili.com/video/BV1VxCJzuErf">查看原文 →</a></p>]]></description>
+        <author><![CDATA[Yunaty日本語]]></author>
         <category>B站</category>
     </item>
     
@@ -475,7 +562,7 @@ NASA《Enchanted Rendezvous: John C. Houbolt and the Genesis of the L</p><p><a h
     </item>
     
     <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-12-05): 6 posts]]></title>
+        <title><![CDATA[[B站] Mr-Pot (2026-12-05): 5 posts]]></title>
         <link>https://www.bilibili.com/video/BV1ZqkYz5EjX</link>
         <guid isPermaLink="false">bilibili-grouped-2026-12-05-a1c5d27b</guid>
         <pubDate>Sat, 05 Dec 2026 11:16:37 GMT</pubDate>
@@ -485,7 +572,6 @@ NASA《Enchanted Rendezvous: John C. Houbolt and the Genesis of the L</p><p><a h
 <li><a href="https://www.bilibili.com/video/BV1BDkaz2EQV">【中英字幕】《ALL-IN》播客26.12.04完整版：加密货币是否会归零？</a></li>
 <li><a href="https://www.bilibili.com/video/BV1WBkazRE9n">【中英字幕】26.12.04川普在里根国家国防论坛上发表演讲完整版</a></li>
 <li><a href="https://www.bilibili.com/video/BV1kZkbz5EEd">【中英字幕】26.12.04川普在白宫回答记者提问完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV1xek8zSEVR">【中英字幕】26.12.04川普参加台积电美国工厂奠基仪式并发表演讲完整版</a></li>
 </ul>]]></description>
         <author><![CDATA[Mr-Pot]]></author>
         <category>B站</category>
@@ -502,137 +588,6 @@ NASA《Enchanted Rendezvous: John C. Houbolt and the Genesis of the L</p><p><a h
 资料来演：NASA 马歇尔航天飞行中心：《马歇尔中心及其项目图解年表，1960—1973》，1962年9月11日肯尼迪视察与土星火箭静态点火条目，NASA TM X-70382
 约翰·F·肯尼迪：《在莱斯大学就美国航天事业发表的演说》（Address at Rice University on the Nation’s Space Effort），1962</p><p><a href="https://www.bilibili.com/video/BV1MSkhzbEq8">查看原文 →</a></p>]]></description>
         <author><![CDATA[Chris的军事基地]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] torazyz：上海vlog✨AP, GUCCI, B&O｜torazyz]]></title>
-        <link>https://www.bilibili.com/video/BV1vakbzAEb2</link>
-        <guid isPermaLink="false">bilibili-117729550011310</guid>
-        <pubDate>Sat, 05 Dec 2026 02:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：torazyz</p>
-<p>感谢观看
-
-更多内容 欢迎关注 Find me on：
-RED: torazyz
-Instagram: torazyz
-YouTube: Tora Zhang
-Bili: @torazyz    
-
-Henry’s
-RED: HenryHsu
-YouTube: Henry Hsu
-Bili: @iamHenryHsu  
-Instagram: iamhenryhsu
-
-联系我们: contact.</p><p><a href="https://www.bilibili.com/video/BV1vakbzAEb2">查看原文 →</a></p>]]></description>
-        <author><![CDATA[torazyz]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Anthropic 公开 pretraining loss，含两款未发布模型【AI 早报 2026-12-05】]]></title>
-        <link>https://www.bilibili.com/video/BV1t4k8zsE64</link>
-        <guid isPermaLink="false">bilibili-117731093384103</guid>
-        <pubDate>Sat, 05 Dec 2026 01:31:23 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1t4k8zsE64">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【生肉】"kkuradio" 宮脇咲良wvs语音直播(中字待更) 261204]]></title>
-        <link>https://www.bilibili.com/video/BV1Xvk4zHEG5</link>
-        <guid isPermaLink="false">bilibili-117728677468417</guid>
-        <pubDate>Fri, 04 Dec 2026 15:16:10 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>wvs
-资源：末末</p><p><a href="https://www.bilibili.com/video/BV1Xvk4zHEG5">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】从成员羁绊到艺术探索, LE SSERAFIM分享她们的音乐与人生哲学 | LE SSERAFIM专访 260711(补档)]]></title>
-        <link>https://www.bilibili.com/video/BV1kok4zTEsY</link>
-        <guid isPermaLink="false">bilibili-117728509695367</guid>
-        <pubDate>Fri, 04 Dec 2026 14:32:02 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>ytb
-(挂档重补)
-资源：末末
-翻译：Lsv
-时间轴/压制：大癫
-
-该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1kok4zTEsY">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：【睡前消息1139】国民党选举惨败 怪不了别人]]></title>
-        <link>https://www.bilibili.com/video/BV1cGksz8EyY</link>
-        <guid isPermaLink="false">bilibili-117727821831761</guid>
-        <pubDate>Fri, 04 Dec 2026 13:16:08 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>1 国民党2026“九合一”选举失败。</p><p><a href="https://www.bilibili.com/video/BV1cGksz8EyY">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小Lin说：全球怎么同时陷入国债危机了？]]></title>
-        <link>https://www.bilibili.com/video/BV1SVkHzwEPF</link>
-        <guid isPermaLink="false">bilibili-117725825405427</guid>
-        <pubDate>Fri, 04 Dec 2026 09:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小Lin说</p>
-<p><a href="https://www.bilibili.com/video/BV1SVkHzwEPF">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小Lin说]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【圣诞版🎄】LE SSERAFIM Made My Night (Holiday Remix)  Official Visualizer]]></title>
-        <link>https://www.bilibili.com/video/BV1CykpzfEqJ</link>
-        <guid isPermaLink="false">bilibili-117726697758048</guid>
-        <pubDate>Fri, 04 Dec 2026 06:51:53 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>https://youtu.be/fCdz1ffgzWw?si=N4GxwOgNDDYAYWpj</p><p><a href="https://www.bilibili.com/video/BV1CykpzfEqJ">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小王Albert：选举爆冷，国民党忙内斗，民众党忙发育，民进党忙水军【岛岛连线】]]></title>
-        <link>https://www.bilibili.com/video/BV1JvkWzREPw</link>
-        <guid isPermaLink="false">bilibili-117726345436997</guid>
-        <pubDate>Fri, 04 Dec 2026 05:52:20 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小王Albert</p>
-<p>一键三连推荐给更多朋友！</p><p><a href="https://www.bilibili.com/video/BV1JvkWzREPw">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小王Albert]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101视频播客】]]></title>
-        <link>https://www.bilibili.com/video/BV1HhkWztEWv</link>
-        <guid isPermaLink="false">bilibili-117726127332063</guid>
-        <pubDate>Fri, 04 Dec 2026 04:33:51 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>成立仅4个月，种子轮融资12亿美元。美国时间12月2日，谷歌前首席科学家Jeff Dean创办的AI实验室Discovery Loop，宣布完成新一轮融资。不久前，由Menlo Ventures投资的扩散语言模型公司Inception，也传出了英伟达拟以超过5亿美元收购的消息。
-
-过去两年，硅谷涌现出了一批被称为NeoLabs的新型AI实验室。顶尖的AI研究员、巨额的早期融资、尚未被攻克的科学问题</p><p><a href="https://www.bilibili.com/video/BV1HhkWztEWv">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
         <category>B站</category>
     </item>
     
