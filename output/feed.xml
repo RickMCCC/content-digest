@@ -5,35 +5,66 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:20:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:44:00 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月13日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月14日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-13</guid>
-        <pubDate>Sun, 13 Dec 2026 09:20:14 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-14</guid>
+        <pubDate>Mon, 14 Dec 2026 09:44:00 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月13日 09:20 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月14日 09:44 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-13</guid>
-        <pubDate>Sun, 13 Dec 2026 09:20:14 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 9 items</p><p><b>🎮 生活分享流 (life):</b> 34 items</p><p><b>🆕 本次新增:</b> 12 items</p><p><b>📦 数据库总量:</b> 3718 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-14</guid>
+        <pubDate>Mon, 14 Dec 2026 09:44:00 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 13 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 13 items</p><p><b>📦 数据库总量:</b> 3731 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-12-13): 3 posts]]></title>
-        <link>https://www.bilibili.com/video/BV1cvCCznEdo</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-12-13-a1c5d27b</guid>
-        <pubDate>Sun, 13 Dec 2026 06:13:13 GMT</pubDate>
+        <title><![CDATA[[B站] Mr-Pot (2026-12-14): 4 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1RyCXzNEhj</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-14-a1c5d27b</guid>
+        <pubDate>Mon, 14 Dec 2026 08:26:05 GMT</pubDate>
         <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1RyCXzNEhj">【中英字幕】26.12.13川普在佛罗里达会见沙特官员并回答记者提问完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV1mVCDzmESB">【中英字幕】26.12.13川普在迈阿密机场回答记者提问完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV1vqCDzwERp">【中英字幕】26.12.13川普在G20会面沙特王储完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV1LECSzxECF">【中英字幕】NBC《与媒体见面》26.12.13完整版</a></li>
+</ul>]]></description>
+        <author><![CDATA[Mr-Pot]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Google Antigravity 被指高强度写盘，反复重写后台日志【AI 早报 2026-12-14】]]></title>
+        <link>https://www.bilibili.com/video/BV1KBCQznECv</link>
+        <guid isPermaLink="false">bilibili-117781995457397</guid>
+        <pubDate>Mon, 14 Dec 2026 01:15:56 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1KBCQznECv">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Mr-Pot (2026-12-13): 7 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1tcCHzPEvN</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-13-a1c5d27b</guid>
+        <pubDate>Sun, 13 Dec 2026 14:18:15 GMT</pubDate>
+        <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1tcCHzPEvN">【中英字幕】巴伦周刊26.12.09完整版：黄氏闹剧够了吗？考虑博通</a></li>
+<li><a href="https://www.bilibili.com/video/BV1U8ycz2E6t">【中英字幕】PBS《华盛顿周报》26.12.11完整版</a></li>
+<li><a href="https://www.bilibili.com/video/BV1C3CyzdEKp">【中英字幕】26.12.12川普出席陆海军橄榄球赛</a></li>
+<li><a href="https://www.bilibili.com/video/BV1tkCyzeEts">【中英字幕】26.12.12川普在迈阿密回答记者提问完整版</a></li>
 <li><a href="https://www.bilibili.com/video/BV1cvCCznEdo">【中英字幕】26.12.07马斯克最新专访完整版</a></li>
 <li><a href="https://www.bilibili.com/video/BV1DEyMzMEQM">【中英字幕】26.12.12万斯在G20商业圆桌会议上发表演讲完整版</a></li>
 <li><a href="https://www.bilibili.com/video/BV16FyMznEhH">【中英字幕】26.12.12川普在白宫回答记者提问完整版</a></li>
@@ -54,6 +85,18 @@
 NASA《阿波罗8号任务报告》（Apollo 8 Mission Report，1969）
 NASA《阿波罗204事故审查委员会报告》（Report of the Apollo 204 Review Board，1967，阿波罗1号</p><p><a href="https://www.bilibili.com/video/BV1HxCtz3E7o">查看原文 →</a></p>]]></description>
         <author><![CDATA[Chris的军事基地]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和拓展黎曼猜想【AI 早报 2026-12-13】]]></title>
+        <link>https://www.bilibili.com/video/BV1TyyTzaEmm</link>
+        <guid isPermaLink="false">bilibili-117776375153893</guid>
+        <pubDate>Sun, 13 Dec 2026 01:28:18 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p>-</p><p><a href="https://www.bilibili.com/video/BV1TyyTzaEmm">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
     
@@ -99,6 +142,25 @@ NASA《阿波罗204事故审查委员会报告》（Report of the Apollo 204 Rev
     </item>
     
     <item>
+        <title><![CDATA[[B站] IT咖啡馆：「Github一周热点141期」微软的极简 harness、AI 剪切片视频工具、多 Agent 并发编排、跨平台远程桌面和生成式 UI 框架]]></title>
+        <link>https://www.bilibili.com/video/BV18GyPzdEiH</link>
+        <guid isPermaLink="false">bilibili-117772449220188</guid>
+        <pubDate>Sat, 12 Dec 2026 08:48:24 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：IT咖啡馆</p>
+<p>1、项目名称：FreeHand – 微软的极简 harness  
+GitHub 链接：https://github.com/microsoft/FreeHand
+
+2、项目名称：AutoClip – 切片视频的AI 工具  
+GitHub 链接：https://github.com/zhouxiaoka/autoclip
+
+3、项目名称：Orca – 多Agent并发编排工具  
+GitHub </p><p><a href="https://www.bilibili.com/video/BV18GyPzdEiH">查看原文 →</a></p>]]></description>
+        <author><![CDATA[IT咖啡馆]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] torazyz：购物分享👯‍♀️✨CELINE, KHAITE, ALAIA｜torazyz]]></title>
         <link>https://www.bilibili.com/video/BV1LJC7zvEFE</link>
         <guid isPermaLink="false">bilibili-117760839385365</guid>
@@ -125,6 +187,18 @@ Instagram: iamhenryhsu
     </item>
     
     <item>
+        <title><![CDATA[[B站] 橘鸦juya：OpenAI 发布 GPT-6.3 Astra；Codex 用量将重置【AI 早报 2026-12-12】]]></title>
+        <link>https://www.bilibili.com/video/BV1eoCfznEnA</link>
+        <guid isPermaLink="false">bilibili-117770687613700</guid>
+        <pubDate>Sat, 12 Dec 2026 01:16:07 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1eoCfznEnA">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 小王Albert：非洲的资源富国，还能越挖越穷？【东非07丨莫桑比克】]]></title>
         <link>https://www.bilibili.com/video/BV14jCtz7EPP</link>
         <guid isPermaLink="false">bilibili-117767197957959</guid>
@@ -133,6 +207,18 @@ Instagram: iamhenryhsu
 <p>✍️ 作者：小王Albert</p>
 <p>一键三连推荐给更多朋友！</p><p><a href="https://www.bilibili.com/video/BV14jCtz7EPP">查看原文 →</a></p>]]></description>
         <author><![CDATA[小王Albert]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：OpenAI 正式发布 GPT-6.3 Astra，订阅用户 3 倍用量！]]></title>
+        <link>https://www.bilibili.com/video/BV1GqCZzLErS</link>
+        <guid isPermaLink="false">bilibili-117769412543699</guid>
+        <pubDate>Fri, 11 Dec 2026 19:55:24 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1GqCZzLErS">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
     
@@ -537,86 +623,6 @@ NASA《Enchanted Rendezvous: John C. Houbolt and the Genesis of the L</p><p><a h
 2、欧盟起源与价值：二战后建立的国际秩序旨在通过经济整合抑制战争。欧盟代表人员、货物及交流的自由，是欧洲繁荣与和平的基石。
 3、个人经历与信念：出身爱沙尼亚政治世家，曾抗拒从政。父亲教导“职位易逝，人格永存”</p><p><a href="https://www.bilibili.com/video/BV1SPCGzgEMw">查看原文 →</a></p>]]></description>
         <author><![CDATA[Mr-Pot]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：OpenCode 上线 SubQ Savant 1.4，限时免费支持 400 万上下文【AI 早报 2026-12-07】]]></title>
-        <link>https://www.bilibili.com/video/BV1T4CVz5EUB</link>
-        <guid isPermaLink="false">bilibili-117742183122412</guid>
-        <pubDate>Mon, 07 Dec 2026 00:30:56 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1T4CVz5EUB">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】LE SSERAFIM回答粉丝们留下的"离谱"评论 261204]]></title>
-        <link>https://www.bilibili.com/video/BV1aiCgz6EAC</link>
-        <guid isPermaLink="false">bilibili-117739750429159</guid>
-        <pubDate>Sun, 06 Dec 2026 14:13:53 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>资源：大癫
-翻译：chooiaa
-时间轴：魔法糖冰棍
-校对/压制：末末
-
-该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1aiCgz6EAC">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：【睡前消息1140】福建隧道火灾 零元面馆关门]]></title>
-        <link>https://www.bilibili.com/video/BV1tBCMzhEaL</link>
-        <guid isPermaLink="false">bilibili-117738894794426</guid>
-        <pubDate>Sun, 06 Dec 2026 10:41:10 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>1 福建高速隧道火灾
-2 零元面馆关门后续</p><p><a href="https://www.bilibili.com/video/BV1tBCMzhEaL">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小王Albert：偏见还是现实？从《何以当归2》聊聊台湾年轻这一代]]></title>
-        <link>https://www.bilibili.com/video/BV1sxCuzbEp2</link>
-        <guid isPermaLink="false">bilibili-117738441867586</guid>
-        <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小王Albert</p>
-<p><a href="https://www.bilibili.com/video/BV1sxCuzbEp2">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小王Albert]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-12-06): 2 posts]]></title>
-        <link>https://www.bilibili.com/video/BV1FhCTz7EEs</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-12-06-a1c5d27b</guid>
-        <pubDate>Sun, 06 Dec 2026 04:16:19 GMT</pubDate>
-        <description><![CDATA[<ul>
-<li><a href="https://www.bilibili.com/video/BV1FhCTz7EEs">【中英字幕】CNBC解析：Anthropic与SpaceX IPO造富神话及财富不平等隐忧</a></li>
-<li><a href="https://www.bilibili.com/video/BV1w4CNzGEgy">【中英字幕】26.12.05美战争部长赫格塞斯发表演讲阐述川普的军事战略完整版</a></li>
-</ul>]]></description>
-        <author><![CDATA[Mr-Pot]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：（生肉）"大家好 我爱你们 "（中字待更） 马尼拉场巡演结束直播 261205]]></title>
-        <link>https://www.bilibili.com/video/BV1RrCTzzEXj</link>
-        <guid isPermaLink="false">bilibili-117737166734265</guid>
-        <pubDate>Sun, 06 Dec 2026 03:14:21 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>wvs
-资源:大癫</p><p><a href="https://www.bilibili.com/video/BV1RrCTzzEXj">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
         <category>B站</category>
     </item>
     
