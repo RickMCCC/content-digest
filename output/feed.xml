@@ -5,27 +5,90 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:40:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:40:34 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月15日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月16日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-15</guid>
-        <pubDate>Tue, 15 Dec 2026 15:40:39 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-16</guid>
+        <pubDate>Wed, 16 Dec 2026 09:40:34 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月15日 15:40 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月16日 09:40 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-15</guid>
-        <pubDate>Tue, 15 Dec 2026 15:40:39 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 11 items</p><p><b>🎮 生活分享流 (life):</b> 29 items</p><p><b>🆕 本次新增:</b> 13 items</p><p><b>📦 数据库总量:</b> 3744 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-16</guid>
+        <pubDate>Wed, 16 Dec 2026 09:40:34 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 18 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 13 items</p><p><b>📦 数据库总量:</b> 3757 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 量化投资邢不行啊：卖100赚99?大A公司这么暴利?闭眼买有亏钱风险吗?Python量化财务指标,用毛利率买最A股赚钱的股票,可行吗? | 量化投资邢不行啊]]></title>
+        <link>https://www.bilibili.com/video/BV1M1mUzXEna</link>
+        <guid isPermaLink="false">bilibili-117795081688964</guid>
+        <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：量化投资邢不行啊</p>
+<p>玩抢银行模拟器，
+不如大A开公司？
+毛利率高达99%，
+是什么神仙生意？
+买高毛利率的股票，
+会有赚钱的风险吗？
+
+喜欢视频记得三连，并点个关注～
+
+往期视频精选：
+市净率指标：BV12hCLBbE7Z
+市盈率指标：BV12S4y1P76y
+PB-ROE策略：BV1FkL16KEpQ</p><p><a href="https://www.bilibili.com/video/BV1M1mUzXEna">查看原文 →</a></p>]]></description>
+        <author><![CDATA[量化投资邢不行啊]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 华尔街播客：华尔街奇葩研报：从奢品送礼看穿股市暗线]]></title>
+        <link>https://www.bilibili.com/video/BV1mfm1zjEUy</link>
+        <guid isPermaLink="false">bilibili-117794762983042</guid>
+        <pubDate>Wed, 16 Dec 2026 07:19:48 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：华尔街播客</p>
+<p>华尔街大佬年底买包、买家居还是买金饰？
+深度解读 Citrini《女友指数》研报：奢品送礼清单，早暴露了真实资金流向！</p><p><a href="https://www.bilibili.com/video/BV1mfm1zjEUy">查看原文 →</a></p>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026【硅谷101】]]></title>
+        <link>https://www.bilibili.com/video/BV17Wm2zFEjs</link>
+        <guid isPermaLink="false">bilibili-117794494484983</guid>
+        <pubDate>Wed, 16 Dec 2026 06:19:07 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>ChatGPT问世的第四年，AI泡沫破了吗？过去几年，科技巨头们投入数千亿美元购买芯片、建设数据中心。如今，资本市场开始重新审视AI交易：高速增长的算力需求，究竟能否转化为与巨额投入相匹配的商业回报？
+
+这种增长与回报之间的矛盾，在全球最大的云计算厂商身上也有所体现。今年第三季度，亚马逊云科技的营收创下近五年来最快的增速，但亚马逊集团过去12个月的自由现金流却由正转负。与此同时，根据高盛的估算，亚</p><p><a href="https://www.bilibili.com/video/BV17Wm2zFEjs">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 巫师财经：【巫师】中国出口，屠戮全球，年度盘点中企海外成绩]]></title>
+        <link>https://www.bilibili.com/video/BV1PSm2zGE7G</link>
+        <guid isPermaLink="false">bilibili-117794209275437</guid>
+        <pubDate>Wed, 16 Dec 2026 05:00:34 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：巫师财经</p>
+<p><a href="https://www.bilibili.com/video/BV1PSm2zGE7G">查看原文 →</a></p>]]></description>
+        <author><![CDATA[巫师财经]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -46,6 +109,57 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] 华尔街播客 (2026-12-15): 3 posts]]></title>
+        <link>https://www.bilibili.com/video/BV1H1UNzZEvd</link>
+        <guid isPermaLink="false">bilibili-grouped-2026-12-15-d13e0e33</guid>
+        <pubDate>Tue, 15 Dec 2026 13:09:00 GMT</pubDate>
+        <description><![CDATA[<ul>
+<li><a href="https://www.bilibili.com/video/BV1H1UNzZEvd">【对话英伟达物理AI副总裁（下）】机器人将改造百万亿产业</a></li>
+<li><a href="https://www.bilibili.com/video/BV1A1UNzZELr">【对话英伟达开放模型副总裁（中）】智能越便宜，我们用得越多</a></li>
+<li><a href="https://www.bilibili.com/video/BV1axUNz6Efk">【对话英伟达副总裁（上）】算力上太空，智能体系好安全带</a></li>
+</ul>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1144】捏土耳其软柿子 听印尼总统八卦]]></title>
+        <link>https://www.bilibili.com/video/BV1drUKzEE8h</link>
+        <guid isPermaLink="false">bilibili-117790082079427</guid>
+        <pubDate>Tue, 15 Dec 2026 12:15:52 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>1 土耳其当代民族主义神话的来源。
+2 印尼两任总统斗争回顾</p><p><a href="https://www.bilibili.com/video/BV1drUKzEE8h">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 新西兰三妹：不按礼宾按利益! 从G20主桌座位看特朗普的外交优先级！郭正亮 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV1H1UNzoEt6</link>
+        <guid isPermaLink="false">bilibili-117788807005866</guid>
+        <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV1H1UNzoEt6">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 巫师财经：【巫师】花一万六买了台新手机，结果把手机瘾戒了]]></title>
+        <link>https://www.bilibili.com/video/BV1cQCQzrE7Q</link>
+        <guid isPermaLink="false">bilibili-117783924840843</guid>
+        <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：巫师财经</p>
+<p><a href="https://www.bilibili.com/video/BV1cQCQzrE7Q">查看原文 →</a></p>]]></description>
+        <author><![CDATA[巫师财经]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 全员i人字幕组：【全i中字】我究竟是个怎样的人? 允真的坦诚自白 | #HMM EP.8 261214]]></title>
         <link>https://www.bilibili.com/video/BV1BTUczTEYd</link>
         <guid isPermaLink="false">bilibili-117785216684105</guid>
@@ -61,6 +175,20 @@
 这是写给每一个可爱的允真的最后一篇手记
 许允真的有声随笔，Huh's Memo </p><p><a href="https://www.bilibili.com/video/BV1BTUczTEYd">查看原文 →</a></p>]]></description>
         <author><![CDATA[全员i人字幕组]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 华尔街播客：【对话高通执行副总裁】工业客户要的不是芯片，汽车是AI载体]]></title>
+        <link>https://www.bilibili.com/video/BV1M6C9zoEoB</link>
+        <guid isPermaLink="false">bilibili-117784948248856</guid>
+        <pubDate>Mon, 14 Dec 2026 13:42:39 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：华尔街播客</p>
+<p>巴克莱全球科技大会，高通执行副总裁、汽车、工业与嵌入式物联网及机器人业务负责人 Nakul Duggal，对话巴克莱分析师 Tom O'Malley。
+
+本期聊到：为什么不把手机芯片直接装进车里；十年五代汽车芯片与 ADAS 软件栈；L2+ 到 L3 的关键是责任转移；收购 Arduino、PickNik 和 Modular 各补上了什么；机器人的四个基本模块；存储涨价对汽车行业的影响；以及高通接</p><p><a href="https://www.bilibili.com/video/BV1M6C9zoEoB">查看原文 →</a></p>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
         <category>B站</category>
     </item>
     
@@ -90,6 +218,18 @@
 <p>✍️ 作者：小黛晨读</p>
 <p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV16eCRzSEyL">查看原文 →</a></p>]]></description>
         <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 新西兰三妹："这问题一定会被提 我也一定得答"! 李成钢回应中国贸易顺差！沈逸 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV1pKCQzGELa</link>
+        <guid isPermaLink="false">bilibili-117782347776326</guid>
+        <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV1pKCQzGELa">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
         <category>B站</category>
     </item>
     
@@ -139,6 +279,18 @@
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1KBCQznECv">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1143】 媒体的吹牛税   两碗米饭还回去了]]></title>
+        <link>https://www.bilibili.com/video/BV1oUC1zEEef</link>
+        <guid isPermaLink="false">bilibili-117779378215668</guid>
+        <pubDate>Sun, 13 Dec 2026 14:20:57 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p><a href="https://www.bilibili.com/video/BV1oUC1zEEef">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
         <category>B站</category>
     </item>
     
@@ -551,42 +703,6 @@ Instagram: iamhenryhsu
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1ssCaztEq5">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 新西兰三妹：时隔7年! 任正非接受纽约时报采访! 让记者传话给特朗普！郭正亮 三妹]]></title>
-        <link>https://www.bilibili.com/video/BV1RTCFzSELD</link>
-        <guid isPermaLink="false">bilibili-117748843743904</guid>
-        <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：新西兰三妹</p>
-<p><a href="https://www.bilibili.com/video/BV1RTCFzSELD">查看原文 →</a></p>]]></description>
-        <author><![CDATA[新西兰三妹]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：【睡前消息1141】废出口退税 补财政缺口]]></title>
-        <link>https://www.bilibili.com/video/BV1JkCFzdEAb</link>
-        <guid isPermaLink="false">bilibili-117750336852269</guid>
-        <pubDate>Tue, 08 Dec 2026 11:14:53 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>2026年底，讨论中国出口退税制度的合理性。</p><p><a href="https://www.bilibili.com/video/BV1JkCFzdEAb">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【生肉】 "下班" (中字待更)允真直播 261208]]></title>
-        <link>https://www.bilibili.com/video/BV1yGCczKE6H</link>
-        <guid isPermaLink="false">bilibili-117750219544604</guid>
-        <pubDate>Tue, 08 Dec 2026 10:31:50 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>wvs</p><p><a href="https://www.bilibili.com/video/BV1yGCczKE6H">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
         <category>B站</category>
     </item>
     
