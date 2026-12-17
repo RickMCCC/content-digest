@@ -5,27 +5,51 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:40:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:59:17 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月16日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月17日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-16</guid>
-        <pubDate>Wed, 16 Dec 2026 09:40:34 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-17</guid>
+        <pubDate>Thu, 17 Dec 2026 01:59:17 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月16日 09:40 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月17日 01:59 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-16</guid>
-        <pubDate>Wed, 16 Dec 2026 09:40:34 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 18 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 13 items</p><p><b>📦 数据库总量:</b> 3757 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-17</guid>
+        <pubDate>Thu, 17 Dec 2026 01:59:17 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 22 items</p><p><b>🎮 生活分享流 (life):</b> 30 items</p><p><b>🆕 本次新增:</b> 12 items</p><p><b>📦 数据库总量:</b> 3769 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Google 推出网络安全模型 Gemini Titanium【AI 早报 2026-12-17】]]></title>
+        <link>https://www.bilibili.com/video/BV1cumdzhE1V</link>
+        <guid isPermaLink="false">bilibili-117799141769586</guid>
+        <pubDate>Thu, 17 Dec 2026 01:57:19 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1cumdzhE1V">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] IT咖啡馆：能打王者、玩金铲铲？深度体验OpenAI skydive，效果太过震撼，贾维斯上线了]]></title>
+        <link>https://www.bilibili.com/video/BV1mxmSzsEak</link>
+        <guid isPermaLink="false">bilibili-117796457414828</guid>
+        <pubDate>Wed, 16 Dec 2026 14:35:34 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：IT咖啡馆</p>
+<p>OpenAI这次真的是放了个大招，skydive的体验真的太棒了，忍不住分享给大家。</p><p><a href="https://www.bilibili.com/video/BV1mxmSzsEak">查看原文 →</a></p>]]></description>
+        <author><![CDATA[IT咖啡馆]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -92,6 +116,18 @@ PB-ROE策略：BV1FkL16KEpQ</p><p><a href="https://www.bilibili.com/video/BV1M1m
     </item>
     
     <item>
+        <title><![CDATA[[B站] 橘鸦juya：ChatGPT dotmail 向 Plus 用户开放，现可通过 dotmail 向他人收发邮件【AI 早报 2026-12-16】]]></title>
+        <link>https://www.bilibili.com/video/BV1c7U3z3Ezy</link>
+        <guid isPermaLink="false">bilibili-117793504691336</guid>
+        <pubDate>Wed, 16 Dec 2026 02:03:25 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1c7U3z3Ezy">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 华尔街播客 (2026-12-15): 3 posts]]></title>
         <link>https://www.bilibili.com/video/BV1H1UNzZEvd</link>
         <guid isPermaLink="false">bilibili-grouped-2026-12-15-d13e0e33</guid>
@@ -118,6 +154,18 @@ PB-ROE策略：BV1FkL16KEpQ</p><p><a href="https://www.bilibili.com/video/BV1M1m
     </item>
     
     <item>
+        <title><![CDATA[[B站] 橘鸦juya：ChatGPT 本周全面合并 Chat 和 Work；DeepSeek 发布 V4.1-Flash-1214【AI 早报 2026-12-15】]]></title>
+        <link>https://www.bilibili.com/video/BV1MuUPzYETq</link>
+        <guid isPermaLink="false">bilibili-117787783597681</guid>
+        <pubDate>Tue, 15 Dec 2026 01:46:26 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1MuUPzYETq">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 华尔街播客：【对话高通执行副总裁】工业客户要的不是芯片，汽车是AI载体]]></title>
         <link>https://www.bilibili.com/video/BV1M6C9zoEoB</link>
         <guid isPermaLink="false">bilibili-117784948248856</guid>
@@ -128,6 +176,18 @@ PB-ROE策略：BV1FkL16KEpQ</p><p><a href="https://www.bilibili.com/video/BV1M1m
 
 本期聊到：为什么不把手机芯片直接装进车里；十年五代汽车芯片与 ADAS 软件栈；L2+ 到 L3 的关键是责任转移；收购 Arduino、PickNik 和 Modular 各补上了什么；机器人的四个基本模块；存储涨价对汽车行业的影响；以及高通接</p><p><a href="https://www.bilibili.com/video/BV1M6C9zoEoB">查看原文 →</a></p>]]></description>
         <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：突发：DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214]]></title>
+        <link>https://www.bilibili.com/video/BV1fqCRzmE6u</link>
+        <guid isPermaLink="false">bilibili-117784528882728</guid>
+        <pubDate>Mon, 14 Dec 2026 11:59:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1fqCRzmE6u">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
     
@@ -260,18 +320,6 @@ GitHub </p><p><a href="https://www.bilibili.com/video/BV18GyPzdEiH">查看原文
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1xBC6zDEvv">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Google 发布 Nano Banana 3：支持图层拆分与透明背景【AI 早报 2026-12-09】]]></title>
-        <link>https://www.bilibili.com/video/BV1ssCaztEq5</link>
-        <guid isPermaLink="false">bilibili-117753809734133</guid>
-        <pubDate>Wed, 09 Dec 2026 01:54:46 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1ssCaztEq5">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
