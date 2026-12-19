@@ -5,27 +5,81 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:01:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:55:47 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月18日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月19日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-18</guid>
-        <pubDate>Fri, 18 Dec 2026 01:01:17 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-19</guid>
+        <pubDate>Sat, 19 Dec 2026 00:55:47 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月18日 01:01 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月19日 00:55 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-18</guid>
-        <pubDate>Fri, 18 Dec 2026 01:01:17 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 19 items</p><p><b>🎮 生活分享流 (life):</b> 27 items</p><p><b>🆕 本次新增:</b> 1 items</p><p><b>📦 数据库总量:</b> 3770 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-19</guid>
+        <pubDate>Sat, 19 Dec 2026 00:55:47 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 21 items</p><p><b>🎮 生活分享流 (life):</b> 24 items</p><p><b>🆕 本次新增:</b> 6 items</p><p><b>📦 数据库总量:</b> 3776 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：代码不再稀缺：AI如何真正成为一家企业的生产力？｜对话阿里云【101视频播客】]]></title>
+        <link>https://www.bilibili.com/video/BV12rU8ziEoc</link>
+        <guid isPermaLink="false">bilibili-117805047357304</guid>
+        <pubDate>Fri, 18 Dec 2026 03:07:27 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>过去两年，AI Coding是生成式AI产业中最早验证商业价值、实现规模化应用的领域之一。Claude Code的成功助推了Anthropic的商业崛起，国内企业也在加速将AI编程引入生产流程。
+
+但一个有意思的现象是：当AI写代码的效率提升了数倍甚至数十倍，工程师反而变得更忙了，企业的生产力和商业回报却没有同步增长。写代码不再是最大的瓶颈之后，新的瓶颈又在哪里？
+
+与此同时，Coding本身正在</p><p><a href="https://www.bilibili.com/video/BV12rU8ziEoc">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 华尔街播客：【对话奈飞联席CEO】参与度只涨2%，收入却涨了13%]]></title>
+        <link>https://www.bilibili.com/video/BV198mZz9EjU</link>
+        <guid isPermaLink="false">bilibili-117801893239124</guid>
+        <pubDate>Fri, 18 Dec 2026 03:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：华尔街播客</p>
+<p>瑞银全球媒体与通信大会，瑞银分析师对话奈飞联席 CEO Ted Sarandos。
+
+本期聊到：2027 年的优先事项——做“第一个打开、最后退订”的服务；新任首席内容官 Peter Rice 与人才关系；剧集与电影七三开，直播花 5% 的钱只占 1% 的观看却最值钱；《纳尼亚》45 天院线窗口期测试；上半年参与度只涨 2%、收入涨 13%，参与度为何不等于业务健康；与法国 TF1、韩国 SBS </p><p><a href="https://www.bilibili.com/video/BV198mZz9EjU">查看原文 →</a></p>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 橘鸦juya：Anthropic 公开 Claude 参与提出的数百项生物学猜想，资助科学家验证【AI 早报 2026-12-18】]]></title>
+        <link>https://www.bilibili.com/video/BV1nvUhz8E7j</link>
+        <guid isPermaLink="false">bilibili-117804728582201</guid>
+        <pubDate>Fri, 18 Dec 2026 01:34:48 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：橘鸦juya</p>
+<p><a href="https://www.bilibili.com/video/BV1nvUhz8E7j">查看原文 →</a></p>]]></description>
+        <author><![CDATA[橘鸦juya]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 华尔街播客：Anthropic 4.3万智能体规模化实证解密：从军团协作、效率狂飙到“官僚化”新挑战]]></title>
+        <link>https://www.bilibili.com/video/BV1BFmfzPE47</link>
+        <guid isPermaLink="false">bilibili-117801574467890</guid>
+        <pubDate>Thu, 17 Dec 2026 12:10:40 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：华尔街播客</p>
+<p>Anthropic的最新研究报告指出，AI智能体（Agents）在公司内部的运用已实现爆发式增长，其数量和通信频率均大幅超越人类员工。研究发现，通过引入“团队扩展因子（team scaling factor）”，大规模协作的智能体网络能够以极少的高性能算力消耗，成倍提升复杂任务的处理效率。这种协作模式不仅显著加速了公司自身的人工智能研发与软件工程，还在生物医药设计和物理实验室操控等前沿科学领域展现</p><p><a href="https://www.bilibili.com/video/BV1BFmfzPE47">查看原文 →</a></p>]]></description>
+        <author><![CDATA[华尔街播客]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -254,31 +308,6 @@ GitHub </p><p><a href="https://www.bilibili.com/video/BV18GyPzdEiH">查看原文
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1GqCZzLErS">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客 (2026-12-11): 2 posts]]></title>
-        <link>https://www.bilibili.com/video/BV1R9CszsEqp</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-12-11-d13e0e33</guid>
-        <pubDate>Fri, 11 Dec 2026 13:00:00 GMT</pubDate>
-        <description><![CDATA[<ul>
-<li><a href="https://www.bilibili.com/video/BV1R9CszsEqp">【对话闪迪CEO】大客户追加订单，存储的价值被重新定价</a></li>
-<li><a href="https://www.bilibili.com/video/BV18CCWzVEgX">微软安全负责人：100 万个 AI 智能体、20 万员工，网络安全的规则变了｜富国银行 TMT 峰会 · 中英双语</a></li>
-</ul>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：千问团队提出 Qwen-SVG，用纯代码统一生成音画【AI 早报 2026-12-11】]]></title>
-        <link>https://www.bilibili.com/video/BV1PXCWzTEes</link>
-        <guid isPermaLink="false">bilibili-117765134355089</guid>
-        <pubDate>Fri, 11 Dec 2026 01:51:58 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1PXCWzTEes">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
