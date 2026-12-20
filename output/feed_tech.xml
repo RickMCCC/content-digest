@@ -5,27 +5,58 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:55:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:05:04 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月19日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月20日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-19</guid>
-        <pubDate>Sat, 19 Dec 2026 00:55:47 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-20</guid>
+        <pubDate>Sun, 20 Dec 2026 00:05:04 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月19日 00:55 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月20日 00:05 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-19</guid>
-        <pubDate>Sat, 19 Dec 2026 00:55:47 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 21 items</p><p><b>🎮 生活分享流 (life):</b> 24 items</p><p><b>🆕 本次新增:</b> 6 items</p><p><b>📦 数据库总量:</b> 3776 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-20</guid>
+        <pubDate>Sun, 20 Dec 2026 00:05:04 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 20 items</p><p><b>🎮 生活分享流 (life):</b> 23 items</p><p><b>🆕 本次新增:</b> 14 items</p><p><b>📦 数据库总量:</b> 3790 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] IT咖啡馆：「Github一周热点142期」开源版 Skydive、让 AI 少写代码的 Skill、用 Rust 重写的《我的世界》]]></title>
+        <link>https://www.bilibili.com/video/BV1WiUvzLE1o</link>
+        <guid isPermaLink="false">bilibili-117808268575528</guid>
+        <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：IT咖啡馆</p>
+<p>1、项目名称：Freefall – OpenAI Skydive 的开源替代品
+GitHub 链接：https://github.com/walidboulanouar/freefall
+2、项目名称：Decepticon – 多 Agent 协作的红队安全评估框架
+GitHub 链接：https://github.com/BitterSecurity/Decepticon
+3、项目名称：Pony</p><p><a href="https://www.bilibili.com/video/BV1WiUvzLE1o">查看原文 →</a></p>]]></description>
+        <author><![CDATA[IT咖啡馆]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 秋芝2046：AGI来了！GPT-6.3 Astra到底有多离谱？【附提示词】]]></title>
+        <link>https://www.bilibili.com/video/BV1WaUYzgErA</link>
+        <guid isPermaLink="false">bilibili-117807480045652</guid>
+        <pubDate>Fri, 18 Dec 2026 13:20:39 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：秋芝2046</p>
+<p>朋友们，来看什么是AGI！
+自动剪口播、纯文字直出3D长片、复刻黑神话，效果真的太顶了！
+本期的所有案例展示和提示词都整理好了，评论区见～
+感谢铁铁们的三连+关注～</p><p><a href="https://www.bilibili.com/video/BV1WaUYzgErA">查看原文 →</a></p>]]></description>
+        <author><![CDATA[秋芝2046]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -265,49 +296,6 @@ PB-ROE策略：BV1FkL16KEpQ</p><p><a href="https://www.bilibili.com/video/BV1M1m
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p>-</p><p><a href="https://www.bilibili.com/video/BV1TyyTzaEmm">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] IT咖啡馆：「Github一周热点141期」微软的极简 harness、AI 剪切片视频工具、多 Agent 并发编排、跨平台远程桌面和生成式 UI 框架]]></title>
-        <link>https://www.bilibili.com/video/BV18GyPzdEiH</link>
-        <guid isPermaLink="false">bilibili-117772449220188</guid>
-        <pubDate>Sat, 12 Dec 2026 08:48:24 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：IT咖啡馆</p>
-<p>1、项目名称：FreeHand – 微软的极简 harness  
-GitHub 链接：https://github.com/microsoft/FreeHand
-
-2、项目名称：AutoClip – 切片视频的AI 工具  
-GitHub 链接：https://github.com/zhouxiaoka/autoclip
-
-3、项目名称：Orca – 多Agent并发编排工具  
-GitHub </p><p><a href="https://www.bilibili.com/video/BV18GyPzdEiH">查看原文 →</a></p>]]></description>
-        <author><![CDATA[IT咖啡馆]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：OpenAI 发布 GPT-6.3 Astra；Codex 用量将重置【AI 早报 2026-12-12】]]></title>
-        <link>https://www.bilibili.com/video/BV1eoCfznEnA</link>
-        <guid isPermaLink="false">bilibili-117770687613700</guid>
-        <pubDate>Sat, 12 Dec 2026 01:16:07 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1eoCfznEnA">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：OpenAI 正式发布 GPT-6.3 Astra，订阅用户 3 倍用量！]]></title>
-        <link>https://www.bilibili.com/video/BV1GqCZzLErS</link>
-        <guid isPermaLink="false">bilibili-117769412543699</guid>
-        <pubDate>Fri, 11 Dec 2026 19:55:24 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1GqCZzLErS">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
