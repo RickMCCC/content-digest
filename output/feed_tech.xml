@@ -5,25 +5,25 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:48:11 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月23日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月24日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-23</guid>
-        <pubDate>Wed, 23 Dec 2026 01:41:02 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-24</guid>
+        <pubDate>Thu, 24 Dec 2026 01:48:11 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月23日 01:41 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月24日 01:48 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-23</guid>
-        <pubDate>Wed, 23 Dec 2026 01:41:02 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 21 items</p><p><b>🎮 生活分享流 (life):</b> 21 items</p><p><b>🆕 本次新增:</b> 1 items</p><p><b>📦 数据库总量:</b> 3812 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-24</guid>
+        <pubDate>Thu, 24 Dec 2026 01:48:11 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 15 items</p><p><b>🎮 生活分享流 (life):</b> 18 items</p><p><b>🆕 本次新增:</b> 0 items</p><p><b>📦 数据库总量:</b> 3812 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
@@ -222,93 +222,6 @@ GitHub 链接：https://github.com/BitterSecurity/Decepticon
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1cumdzhE1V">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] IT咖啡馆：能打王者、玩金铲铲？深度体验OpenAI skydive，效果太过震撼，贾维斯上线了]]></title>
-        <link>https://www.bilibili.com/video/BV1mxmSzsEak</link>
-        <guid isPermaLink="false">bilibili-117796457414828</guid>
-        <pubDate>Wed, 16 Dec 2026 14:35:34 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：IT咖啡馆</p>
-<p>OpenAI这次真的是放了个大招，skydive的体验真的太棒了，忍不住分享给大家。</p><p><a href="https://www.bilibili.com/video/BV1mxmSzsEak">查看原文 →</a></p>]]></description>
-        <author><![CDATA[IT咖啡馆]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 量化投资邢不行啊：卖100赚99?大A公司这么暴利?闭眼买有亏钱风险吗?Python量化财务指标,用毛利率买最A股赚钱的股票,可行吗? | 量化投资邢不行啊]]></title>
-        <link>https://www.bilibili.com/video/BV1M1mUzXEna</link>
-        <guid isPermaLink="false">bilibili-117795081688964</guid>
-        <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：量化投资邢不行啊</p>
-<p>玩抢银行模拟器，
-不如大A开公司？
-毛利率高达99%，
-是什么神仙生意？
-买高毛利率的股票，
-会有赚钱的风险吗？
-
-喜欢视频记得三连，并点个关注～
-
-往期视频精选：
-市净率指标：BV12hCLBbE7Z
-市盈率指标：BV12S4y1P76y
-PB-ROE策略：BV1FkL16KEpQ</p><p><a href="https://www.bilibili.com/video/BV1M1mUzXEna">查看原文 →</a></p>]]></description>
-        <author><![CDATA[量化投资邢不行啊]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客：华尔街奇葩研报：从奢品送礼看穿股市暗线]]></title>
-        <link>https://www.bilibili.com/video/BV1mfm1zjEUy</link>
-        <guid isPermaLink="false">bilibili-117794762983042</guid>
-        <pubDate>Wed, 16 Dec 2026 07:19:48 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：华尔街播客</p>
-<p>华尔街大佬年底买包、买家居还是买金饰？
-深度解读 Citrini《女友指数》研报：奢品送礼清单，早暴露了真实资金流向！</p><p><a href="https://www.bilibili.com/video/BV1mfm1zjEUy">查看原文 →</a></p>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026【硅谷101】]]></title>
-        <link>https://www.bilibili.com/video/BV17Wm2zFEjs</link>
-        <guid isPermaLink="false">bilibili-117794494484983</guid>
-        <pubDate>Wed, 16 Dec 2026 06:19:07 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>ChatGPT问世的第四年，AI泡沫破了吗？过去几年，科技巨头们投入数千亿美元购买芯片、建设数据中心。如今，资本市场开始重新审视AI交易：高速增长的算力需求，究竟能否转化为与巨额投入相匹配的商业回报？
-
-这种增长与回报之间的矛盾，在全球最大的云计算厂商身上也有所体现。今年第三季度，亚马逊云科技的营收创下近五年来最快的增速，但亚马逊集团过去12个月的自由现金流却由正转负。与此同时，根据高盛的估算，亚</p><p><a href="https://www.bilibili.com/video/BV17Wm2zFEjs">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 巫师财经：【巫师】中国出口，屠戮全球，年度盘点中企海外成绩]]></title>
-        <link>https://www.bilibili.com/video/BV1PSm2zGE7G</link>
-        <guid isPermaLink="false">bilibili-117794209275437</guid>
-        <pubDate>Wed, 16 Dec 2026 05:00:34 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：巫师财经</p>
-<p><a href="https://www.bilibili.com/video/BV1PSm2zGE7G">查看原文 →</a></p>]]></description>
-        <author><![CDATA[巫师财经]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：ChatGPT dotmail 向 Plus 用户开放，现可通过 dotmail 向他人收发邮件【AI 早报 2026-12-16】]]></title>
-        <link>https://www.bilibili.com/video/BV1c7U3z3Ezy</link>
-        <guid isPermaLink="false">bilibili-117793504691336</guid>
-        <pubDate>Wed, 16 Dec 2026 02:03:25 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1c7U3z3Ezy">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
