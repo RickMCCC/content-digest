@@ -5,25 +5,25 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:48:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:39:52 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月24日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月25日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-24</guid>
-        <pubDate>Thu, 24 Dec 2026 01:48:11 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-25</guid>
+        <pubDate>Fri, 25 Dec 2026 01:39:52 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月24日 01:48 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月25日 01:39 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-24</guid>
-        <pubDate>Thu, 24 Dec 2026 01:48:11 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 15 items</p><p><b>🎮 生活分享流 (life):</b> 18 items</p><p><b>🆕 本次新增:</b> 0 items</p><p><b>📦 数据库总量:</b> 3812 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-25</guid>
+        <pubDate>Fri, 25 Dec 2026 01:39:52 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 13 items</p><p><b>🎮 生活分享流 (life):</b> 16 items</p><p><b>🆕 本次新增:</b> 0 items</p><p><b>📦 数据库总量:</b> 3812 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
@@ -198,30 +198,6 @@ GitHub 链接：https://github.com/BitterSecurity/Decepticon
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1nvUhz8E7j">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客：Anthropic 4.3万智能体规模化实证解密：从军团协作、效率狂飙到“官僚化”新挑战]]></title>
-        <link>https://www.bilibili.com/video/BV1BFmfzPE47</link>
-        <guid isPermaLink="false">bilibili-117801574467890</guid>
-        <pubDate>Thu, 17 Dec 2026 12:10:40 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：华尔街播客</p>
-<p>Anthropic的最新研究报告指出，AI智能体（Agents）在公司内部的运用已实现爆发式增长，其数量和通信频率均大幅超越人类员工。研究发现，通过引入“团队扩展因子（team scaling factor）”，大规模协作的智能体网络能够以极少的高性能算力消耗，成倍提升复杂任务的处理效率。这种协作模式不仅显著加速了公司自身的人工智能研发与软件工程，还在生物医药设计和物理实验室操控等前沿科学领域展现</p><p><a href="https://www.bilibili.com/video/BV1BFmfzPE47">查看原文 →</a></p>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Google 推出网络安全模型 Gemini Titanium【AI 早报 2026-12-17】]]></title>
-        <link>https://www.bilibili.com/video/BV1cumdzhE1V</link>
-        <guid isPermaLink="false">bilibili-117799141769586</guid>
-        <pubDate>Thu, 17 Dec 2026 01:57:19 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1cumdzhE1V">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
