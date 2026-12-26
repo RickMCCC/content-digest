@@ -5,27 +5,55 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:39:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:36:19 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月25日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月26日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-25</guid>
-        <pubDate>Fri, 25 Dec 2026 01:39:52 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-26</guid>
+        <pubDate>Sat, 26 Dec 2026 01:36:19 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月25日 01:39 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月26日 01:36 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-25</guid>
-        <pubDate>Fri, 25 Dec 2026 01:39:52 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 13 items</p><p><b>🎮 生活分享流 (life):</b> 16 items</p><p><b>🆕 本次新增:</b> 0 items</p><p><b>📦 数据库总量:</b> 3812 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-26</guid>
+        <pubDate>Sat, 26 Dec 2026 01:36:19 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 10 items</p><p><b>🎮 生活分享流 (life):</b> 14 items</p><p><b>🆕 本次新增:</b> 3 items</p><p><b>📦 数据库总量:</b> 3815 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 硅谷101：实地探访美国数据中心：抗议者到底在反对什么？【101 Explain】]]></title>
+        <link>https://www.bilibili.com/video/BV1LXSTz9ELZ</link>
+        <guid isPermaLink="false">bilibili-117845983763377</guid>
+        <pubDate>Fri, 25 Dec 2026 08:34:28 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：硅谷101</p>
+<p>一边是硅谷史无前例的AI基建浪潮，另一边，却是美国愈演愈烈的数据中心抗议运动。
+
+2026年美国中期选举中，10个州的地方选票上出现了47项与数据中心有关的议案，其中46项的结果都倾向于限制数据中心开发。那些曾经以税收优惠大力吸引数据中心投资的地方政府，也开始转变立场。
+
+这期视频，我们实地走访了亚利桑那州、加州和德州，试图从硅谷之外的视角，理解这场AI基建浪潮。在亚利桑那州，居民区与正在建设的数</p><p><a href="https://www.bilibili.com/video/BV1LXSTz9ELZ">查看原文 →</a></p>]]></description>
+        <author><![CDATA[硅谷101]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小黛晨读：【参考信息第690期】一路造假、要钱不要命；警惕经济寒冬论]]></title>
+        <link>https://www.bilibili.com/video/BV1TKSbziEs2</link>
+        <guid isPermaLink="false">bilibili-117841034608938</guid>
+        <pubDate>Thu, 24 Dec 2026 11:28:13 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小黛晨读</p>
+<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1TKSbziEs2">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -206,6 +234,32 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] torazyz：台北vlog♥️年末陪男友回家｜torazyz]]></title>
+        <link>https://www.bilibili.com/video/BV1AgUaziEtA</link>
+        <guid isPermaLink="false">bilibili-117806557299742</guid>
+        <pubDate>Sun, 20 Dec 2026 02:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：torazyz</p>
+<p>感谢观看！
+
+更多内容 欢迎关注 Find me on：
+RED: torazyz
+Instagram: torazyz
+YouTube: Tora Zhang
+Bili: @torazyz    
+
+Henry’s
+RED: HenryHsu
+YouTube: Henry Hsu
+Bili: @iamHenryHsu    
+Instagram: iamhenryhsu
+
+联系我们: conta</p><p><a href="https://www.bilibili.com/video/BV1AgUaziEtA">查看原文 →</a></p>]]></description>
+        <author><![CDATA[torazyz]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 橘鸦juya：Anthropic 宣布扩大 Claude 的 AI 研究保护措施【AI 早报 2026-12-20】]]></title>
         <link>https://www.bilibili.com/video/BV1SoUJz1EJb</link>
         <guid isPermaLink="false">bilibili-117816002938561</guid>
@@ -321,120 +375,6 @@ GitHub 链接：https://github.com/walidboulanouar/freefall
 GitHub 链接：https://github.com/BitterSecurity/Decepticon
 3、项目名称：Pony</p><p><a href="https://www.bilibili.com/video/BV1WiUvzLE1o">查看原文 →</a></p>]]></description>
         <author><![CDATA[IT咖啡馆]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：【睡前消息1145】消费税小改革 白俄罗斯大问题]]></title>
-        <link>https://www.bilibili.com/video/BV1MNUezmEbA</link>
-        <guid isPermaLink="false">bilibili-117807446497408</guid>
-        <pubDate>Fri, 18 Dec 2026 13:29:04 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>1 中国消费税率和征收方式调整。
-2 老挝钾肥对白俄罗斯的影响。</p><p><a href="https://www.bilibili.com/video/BV1MNUezmEbA">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 秋芝2046：AGI来了！GPT-6.3 Astra到底有多离谱？【附提示词】]]></title>
-        <link>https://www.bilibili.com/video/BV1WaUYzgErA</link>
-        <guid isPermaLink="false">bilibili-117807480045652</guid>
-        <pubDate>Fri, 18 Dec 2026 13:20:39 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：秋芝2046</p>
-<p>朋友们，来看什么是AGI！
-自动剪口播、纯文字直出3D长片、复刻黑神话，效果真的太顶了！
-本期的所有案例展示和提示词都整理好了，评论区见～
-感谢铁铁们的三连+关注～</p><p><a href="https://www.bilibili.com/video/BV1WaUYzgErA">查看原文 →</a></p>]]></description>
-        <author><![CDATA[秋芝2046]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-12-18): 5 posts]]></title>
-        <link>https://www.bilibili.com/video/BV1pWmRzwEdp</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-12-18-a1c5d27b</guid>
-        <pubDate>Fri, 18 Dec 2026 12:15:29 GMT</pubDate>
-        <description><![CDATA[<ul>
-<li><a href="https://www.bilibili.com/video/BV1pWmRzwEdp">【中英字幕】彭博财经观察26.12.16</a></li>
-<li><a href="https://www.bilibili.com/video/BV1QaU8zkEA6">【中英字幕】26.12.17美商务部长卢特尼克参议院听证会开场白</a></li>
-<li><a href="https://www.bilibili.com/video/BV1YgUhz2E3G">【中英字幕】彭博财经观察26.12.17完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV18GUbzqECX">【中英字幕】26.12.17川普G20后最新电话专访完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV1ZLUtz1EQf">【中英字幕】彭博财经简报26.12.17完整版</a></li>
-</ul>]]></description>
-        <author><![CDATA[Mr-Pot]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 鹿头军师：三年困难时期与经济封锁，中国怎么买回救命粮？【解读中国经济27】]]></title>
-        <link>https://www.bilibili.com/video/BV1GzUezsE12</link>
-        <guid isPermaLink="false">bilibili-117806741917838</guid>
-        <pubDate>Fri, 18 Dec 2026 10:23:14 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：鹿头军师</p>
-<p>1959年~1961年，大跃进运动造成的后果有多严重？吃进口粮是修正主义？中国因为赌气和面子，不愿意跟苏联买粮食？本期视频讲的是，在粮食问题无比急迫的情况下，中国是如何突破国内左倾和西方经济封锁，跟资本主义国家进口粮食的，希望各位观众老爷多多点赞投币支持！</p><p><a href="https://www.bilibili.com/video/BV1GzUezsE12">查看原文 →</a></p>]]></description>
-        <author><![CDATA[鹿头军师]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 学院派Academia：白银之城哲学详解：蒸汽朋克与暗黑童话的一体两面]]></title>
-        <link>https://www.bilibili.com/video/BV1nzmfzqEvN</link>
-        <guid isPermaLink="false">bilibili-117801473806706</guid>
-        <pubDate>Fri, 18 Dec 2026 09:30:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：学院派Academia</p>
-<p>为什么人类科技进步最快的时代，往往也是神秘主义最盛行的时代？
-
-1888年的伦敦，电灯正在取代煤气灯，科学家却热衷于研究亡灵，秘密结社与降神会风靡一时。从牛顿的炼金术，到福尔摩斯与黄金黎明会，再到蒸汽朋克和暗黑童话，我们发现，理性与神秘从来不是对立的两端。现代文明越试图计算和掌控世界，就越会制造对未知的渴望。
-
-《白银之城》将这场持续百年的思想冲突，浓缩进一座由液态白银驱动的维多利亚都市。当机器与</p><p><a href="https://www.bilibili.com/video/BV1nzmfzqEvN">查看原文 →</a></p>]]></description>
-        <author><![CDATA[学院派Academia]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：代码不再稀缺：AI如何真正成为一家企业的生产力？｜对话阿里云【101视频播客】]]></title>
-        <link>https://www.bilibili.com/video/BV12rU8ziEoc</link>
-        <guid isPermaLink="false">bilibili-117805047357304</guid>
-        <pubDate>Fri, 18 Dec 2026 03:07:27 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>过去两年，AI Coding是生成式AI产业中最早验证商业价值、实现规模化应用的领域之一。Claude Code的成功助推了Anthropic的商业崛起，国内企业也在加速将AI编程引入生产流程。
-
-但一个有意思的现象是：当AI写代码的效率提升了数倍甚至数十倍，工程师反而变得更忙了，企业的生产力和商业回报却没有同步增长。写代码不再是最大的瓶颈之后，新的瓶颈又在哪里？
-
-与此同时，Coding本身正在</p><p><a href="https://www.bilibili.com/video/BV12rU8ziEoc">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 华尔街播客：【对话奈飞联席CEO】参与度只涨2%，收入却涨了13%]]></title>
-        <link>https://www.bilibili.com/video/BV198mZz9EjU</link>
-        <guid isPermaLink="false">bilibili-117801893239124</guid>
-        <pubDate>Fri, 18 Dec 2026 03:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：华尔街播客</p>
-<p>瑞银全球媒体与通信大会，瑞银分析师对话奈飞联席 CEO Ted Sarandos。
-
-本期聊到：2027 年的优先事项——做“第一个打开、最后退订”的服务；新任首席内容官 Peter Rice 与人才关系；剧集与电影七三开，直播花 5% 的钱只占 1% 的观看却最值钱；《纳尼亚》45 天院线窗口期测试；上半年参与度只涨 2%、收入涨 13%，参与度为何不等于业务健康；与法国 TF1、韩国 SBS </p><p><a href="https://www.bilibili.com/video/BV198mZz9EjU">查看原文 →</a></p>]]></description>
-        <author><![CDATA[华尔街播客]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Anthropic 公开 Claude 参与提出的数百项生物学猜想，资助科学家验证【AI 早报 2026-12-18】]]></title>
-        <link>https://www.bilibili.com/video/BV1nvUhz8E7j</link>
-        <guid isPermaLink="false">bilibili-117804728582201</guid>
-        <pubDate>Fri, 18 Dec 2026 01:34:48 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1nvUhz8E7j">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
     
