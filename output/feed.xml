@@ -5,25 +5,25 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:06:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:35:56 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月27日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月28日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-27</guid>
-        <pubDate>Sun, 27 Dec 2026 01:06:42 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-28</guid>
+        <pubDate>Mon, 28 Dec 2026 01:35:56 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月27日 01:06 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月28日 01:35 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-27</guid>
-        <pubDate>Sun, 27 Dec 2026 01:06:42 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 7 items</p><p><b>🎮 生活分享流 (life):</b> 14 items</p><p><b>🆕 本次新增:</b> 4 items</p><p><b>📦 数据库总量:</b> 3819 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-28</guid>
+        <pubDate>Mon, 28 Dec 2026 01:35:56 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 7 items</p><p><b>🎮 生活分享流 (life):</b> 10 items</p><p><b>🆕 本次新增:</b> 1 items</p><p><b>📦 数据库总量:</b> 3820 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
@@ -49,6 +49,22 @@
 <p>✍️ 作者：小黛晨读</p>
 <p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1vtS7zDExK">查看原文 →</a></p>]]></description>
         <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] IT咖啡馆：「Github一周热点143期」谷歌开源 3D 数字人模型、Anthropic 自己做了一门编程语言、用代码做动画的 Skill]]></title>
+        <link>https://www.bilibili.com/video/BV11dSgzEEtt</link>
+        <guid isPermaLink="false">bilibili-117848013801730</guid>
+        <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：IT咖啡馆</p>
+<p>1、项目名称：GNM – 谷歌开源的 3D 数字人模型
+2、项目名称：Rattle – Anthropic 推出的新编程语言
+3、项目名称：Cinetic – 让 AI 用代码做动画的 Skill
+4、项目名称：Anarlog – 可以离线使用的 AI 会议笔记
+5、项目名称：Argus – 现代化的 Windows 任务管理器</p><p><a href="https://www.bilibili.com/video/BV11dSgzEEtt">查看原文 →</a></p>]]></description>
+        <author><![CDATA[IT咖啡馆]]></author>
         <category>B站</category>
     </item>
     
@@ -230,92 +246,6 @@
 2、共和党参议员斯科特表态：参议院银行委员会主席蒂姆·斯科特指出这是国家安全警报，强调需通过查阅邮件和短信等文件查明真相，并质疑政府内部人员是否尽职，呼吁重建公众信任。
 </p><p><a href="https://www.bilibili.com/video/BV1LuUdzsEnp">查看原文 →</a></p>]]></description>
         <author><![CDATA[Mr-Pot]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】抱着必出神图的决心🫨最新找镜头游戏全cut (尝鲜) | 261220 LE SSERAFIM京瓷巨蛋D2]]></title>
-        <link>https://www.bilibili.com/video/BV1rnUsz1ECy</link>
-        <guid isPermaLink="false">bilibili-117819291272692</guid>
-        <pubDate>Sun, 20 Dec 2026 15:21:17 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>abema
-资源：Yorkie 大癫
-翻译：SAKI
-时间轴/压制：大癫
-
-该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV1rnUsz1ECy">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 全员i人字幕组：【全i中字】PUREFLOW 再见👋  'PUREFLOW' 最后一场巡演结束WVS直播 261220]]></title>
-        <link>https://www.bilibili.com/video/BV182UszZExM</link>
-        <guid isPermaLink="false">bilibili-117819006065101</guid>
-        <pubDate>Sun, 20 Dec 2026 14:10:24 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：全员i人字幕组</p>
-<p>WVS
-资源/时间轴：大癫
-翻译：SAKI
-
-
-该视频仅供交流学习，禁二改二传引战和商用，转载请注明出处。</p><p><a href="https://www.bilibili.com/video/BV182UszZExM">查看原文 →</a></p>]]></description>
-        <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Mr-Pot (2026-12-20): 3 posts]]></title>
-        <link>https://www.bilibili.com/video/BV1z1UWzzEi6</link>
-        <guid isPermaLink="false">bilibili-grouped-2026-12-20-a1c5d27b</guid>
-        <pubDate>Sun, 20 Dec 2026 11:22:42 GMT</pubDate>
-        <description><![CDATA[<ul>
-<li><a href="https://www.bilibili.com/video/BV1z1UWzzEi6">【中英字幕】PBS《华盛顿周报》26.12.18完整版</a></li>
-<li><a href="https://www.bilibili.com/video/BV1jJmdz9Euk">【中英字幕】巴伦周刊26.12.16完整版：2026年跑赢大盘的投资主题与自由现金流策略</a></li>
-<li><a href="https://www.bilibili.com/video/BV1rKUzzHEoM">【中英字幕】《ALL-IN》播客26.12.18完整版：卢特尼克救了英伟达？</a></li>
-</ul>]]></description>
-        <author><![CDATA[Mr-Pot]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] torazyz：台北vlog♥️年末陪男友回家｜torazyz]]></title>
-        <link>https://www.bilibili.com/video/BV1AgUaziEtA</link>
-        <guid isPermaLink="false">bilibili-117806557299742</guid>
-        <pubDate>Sun, 20 Dec 2026 02:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：torazyz</p>
-<p>感谢观看！
-
-更多内容 欢迎关注 Find me on：
-RED: torazyz
-Instagram: torazyz
-YouTube: Tora Zhang
-Bili: @torazyz    
-
-Henry’s
-RED: HenryHsu
-YouTube: Henry Hsu
-Bili: @iamHenryHsu    
-Instagram: iamhenryhsu
-
-联系我们: conta</p><p><a href="https://www.bilibili.com/video/BV1AgUaziEtA">查看原文 →</a></p>]]></description>
-        <author><![CDATA[torazyz]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Anthropic 宣布扩大 Claude 的 AI 研究保护措施【AI 早报 2026-12-20】]]></title>
-        <link>https://www.bilibili.com/video/BV1SoUJz1EJb</link>
-        <guid isPermaLink="false">bilibili-117816002938561</guid>
-        <pubDate>Sun, 20 Dec 2026 01:25:58 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1SoUJz1EJb">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
     

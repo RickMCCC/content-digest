@@ -5,27 +5,43 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:06:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:35:56 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月27日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月28日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-27</guid>
-        <pubDate>Sun, 27 Dec 2026 01:06:42 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-28</guid>
+        <pubDate>Mon, 28 Dec 2026 01:35:56 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月27日 01:06 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月28日 01:35 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-27</guid>
-        <pubDate>Sun, 27 Dec 2026 01:06:42 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 7 items</p><p><b>🎮 生活分享流 (life):</b> 14 items</p><p><b>🆕 本次新增:</b> 4 items</p><p><b>📦 数据库总量:</b> 3819 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-28</guid>
+        <pubDate>Mon, 28 Dec 2026 01:35:56 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 7 items</p><p><b>🎮 生活分享流 (life):</b> 10 items</p><p><b>🆕 本次新增:</b> 1 items</p><p><b>📦 数据库总量:</b> 3820 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] IT咖啡馆：「Github一周热点143期」谷歌开源 3D 数字人模型、Anthropic 自己做了一门编程语言、用代码做动画的 Skill]]></title>
+        <link>https://www.bilibili.com/video/BV11dSgzEEtt</link>
+        <guid isPermaLink="false">bilibili-117848013801730</guid>
+        <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：IT咖啡馆</p>
+<p>1、项目名称：GNM – 谷歌开源的 3D 数字人模型
+2、项目名称：Rattle – Anthropic 推出的新编程语言
+3、项目名称：Cinetic – 让 AI 用代码做动画的 Skill
+4、项目名称：Anarlog – 可以离线使用的 AI 会议笔记
+5、项目名称：Argus – 现代化的 Windows 任务管理器</p><p><a href="https://www.bilibili.com/video/BV11dSgzEEtt">查看原文 →</a></p>]]></description>
+        <author><![CDATA[IT咖啡馆]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -103,18 +119,6 @@
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1kzUZzrEW1">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：Anthropic 宣布扩大 Claude 的 AI 研究保护措施【AI 早报 2026-12-20】]]></title>
-        <link>https://www.bilibili.com/video/BV1SoUJz1EJb</link>
-        <guid isPermaLink="false">bilibili-117816002938561</guid>
-        <pubDate>Sun, 20 Dec 2026 01:25:58 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1SoUJz1EJb">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
