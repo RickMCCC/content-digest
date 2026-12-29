@@ -5,27 +5,54 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:35:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:01:31 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月28日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月29日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-28</guid>
-        <pubDate>Mon, 28 Dec 2026 01:35:56 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-29</guid>
+        <pubDate>Tue, 29 Dec 2026 04:01:31 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月28日 01:35 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月29日 04:01 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-28</guid>
-        <pubDate>Mon, 28 Dec 2026 01:35:56 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 7 items</p><p><b>🎮 生活分享流 (life):</b> 10 items</p><p><b>🆕 本次新增:</b> 1 items</p><p><b>📦 数据库总量:</b> 3820 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-29</guid>
+        <pubDate>Tue, 29 Dec 2026 04:01:31 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 5 items</p><p><b>🎮 生活分享流 (life):</b> 12 items</p><p><b>🆕 本次新增:</b> 7 items</p><p><b>📦 数据库总量:</b> 3827 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] Chris的军事基地：美军最新潜艇是什么水平？【弗吉尼亚级详解】]]></title>
+        <link>https://www.bilibili.com/video/BV1Fh2NznEXc</link>
+        <guid isPermaLink="false">bilibili-117867257333812</guid>
+        <pubDate>Tue, 29 Dec 2026 03:30:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Chris的军事基地</p>
+<p>资料来源：
+亨廷顿·英格尔斯工业公司（HII）《Newport News Shipbuilding Completes Initial Sea Trials for Virginia-Class Submarine Arkansas》（阿肯色号首次海试记录，2026年12月）
+美国海军《Attack Submarines - SSN》（攻击型核潜艇官方资料及性能参数）
+美国政府问责局《Attack</p><p><a href="https://www.bilibili.com/video/BV1Fh2NznEXc">查看原文 →</a></p>]]></description>
+        <author><![CDATA[Chris的军事基地]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小Lin说：一口气了解2026全球经济]]></title>
+        <link>https://www.bilibili.com/video/BV1ay2Gz9Eb3</link>
+        <guid isPermaLink="false">bilibili-117855798497684</guid>
+        <pubDate>Sun, 27 Dec 2026 09:30:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小Lin说</p>
+<p><a href="https://www.bilibili.com/video/BV1ay2Gz9Eb3">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小Lin说]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -49,6 +76,50 @@
 <p>✍️ 作者：小黛晨读</p>
 <p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1vtS7zDExK">查看原文 →</a></p>]]></description>
         <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 温竣岩：【十大产业】中国有色金属业（上）：铝业渗透全球三百年——拜耳、电解与13次制度钟摆]]></title>
+        <link>https://www.bilibili.com/video/BV1TQSMz5E1E</link>
+        <guid isPermaLink="false">bilibili-117847292450701</guid>
+        <pubDate>Sat, 26 Dec 2026 06:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：温竣岩</p>
+<p>纵观整个有色金属业，其规模、广度超乎想象，每一种有色金属都有自己的特殊性质和用途，这也意味着在64种分类背后，是64个行业、64条产业链以及背后全球所有的工业、农业、制造业。
+
+有色金属的广度和独特性决定了，世界上没有一个国家，能实现所有有色金属的自给自足。
+
+围绕这个基于有限资源的庞大产业，各国曾展开激烈的角逐。
+
+作者：温竣岩</p><p><a href="https://www.bilibili.com/video/BV1TQSMz5E1E">查看原文 →</a></p>]]></description>
+        <author><![CDATA[温竣岩]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] torazyz：北京真实日常vlog｜torazyz]]></title>
+        <link>https://www.bilibili.com/video/BV15uStzyEqc</link>
+        <guid isPermaLink="false">bilibili-117841990845330</guid>
+        <pubDate>Sat, 26 Dec 2026 02:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：torazyz</p>
+<p>感谢观看
+
+更多内容 欢迎关注 Find me on：
+RED: torazyz
+Instagram: torazyz
+YouTube: Tora Zhang
+Bili: @torazyz  
+
+Henry’s
+RED: HenryHsu
+YouTube: Henry Hsu
+Bili: @iamHenryHsu  
+Instagram: iamhenryhsu
+
+联系我们: contact.to</p><p><a href="https://www.bilibili.com/video/BV15uStzyEqc">查看原文 →</a></p>]]></description>
+        <author><![CDATA[torazyz]]></author>
         <category>B站</category>
     </item>
     
@@ -93,6 +164,22 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] Chris的军事基地：苏联为什么始终没能把人送上月球？ 【拜科努尔的逐月之梦】]]></title>
+        <link>https://www.bilibili.com/video/BV15QSTzsErs</link>
+        <guid isPermaLink="false">bilibili-117846000536251</guid>
+        <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：Chris的军事基地</p>
+<p>资料来源：美国国家航空航天委员会：《United States Aeronautics and Space Activities, 1967》，1968年
+
+约翰·肯尼迪：《Special Message to the Congress on Urgent National Needs》，1961年5月25日
+
+苏共中央与苏联部长会议：《关于研究月球和宇宙空间工作的第655-268号决议》，196</p><p><a href="https://www.bilibili.com/video/BV15QSTzsErs">查看原文 →</a></p>]]></description>
+        <author><![CDATA[Chris的军事基地]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 硅谷101：实地探访美国数据中心：抗议者到底在反对什么？【101 Explain】]]></title>
         <link>https://www.bilibili.com/video/BV1LXSTz9ELZ</link>
         <guid isPermaLink="false">bilibili-117845983763377</guid>
@@ -109,6 +196,18 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] 三木説：瓜岛战役：日本是如何一步步输掉太平洋战争的？【三木说】]]></title>
+        <link>https://www.bilibili.com/video/BV1J8SYzvEz2</link>
+        <guid isPermaLink="false">bilibili-117844591254350</guid>
+        <pubDate>Fri, 25 Dec 2026 04:00:32 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：三木説</p>
+<p>本期视频将带大家回顾太平洋战争最重要一战瓜岛战役的全过程</p><p><a href="https://www.bilibili.com/video/BV1J8SYzvEz2">查看原文 →</a></p>]]></description>
+        <author><![CDATA[三木説]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 小黛晨读：【参考信息第690期】一路造假、要钱不要命；警惕经济寒冬论]]></title>
         <link>https://www.bilibili.com/video/BV1TKSbziEs2</link>
         <guid isPermaLink="false">bilibili-117841034608938</guid>
@@ -117,6 +216,23 @@
 <p>✍️ 作者：小黛晨读</p>
 <p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1TKSbziEs2">查看原文 →</a></p>]]></description>
         <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 3Blue1Brown：【官方双语】这个解法违背*了期望]]></title>
+        <link>https://www.bilibili.com/video/BV1twUXzaEwW</link>
+        <guid isPermaLink="false">bilibili-117836403970356</guid>
+        <pubDate>Thu, 24 Dec 2026 02:30:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：3Blue1Brown</p>
+<p>我说违背了吗？我的意思是“巧妙利用了”。  
+This solution defies* expectations  
+https://youtu.be/j2OwxOGwadU  
+翻译 & 时间轴 & 后期 Astra 校正 Neon & 字幕组  
+感谢观众的支持: https://3b1b.co/support  
+一键三联与分享，也是最大的支持！</p><p><a href="https://www.bilibili.com/video/BV1twUXzaEwW">查看原文 →</a></p>]]></description>
+        <author><![CDATA[3Blue1Brown]]></author>
         <category>B站</category>
     </item>
     
@@ -154,98 +270,6 @@
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1mySKzgExu">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！]]></title>
-        <link>https://www.bilibili.com/video/BV1JvSAzSEFj</link>
-        <guid isPermaLink="false">bilibili-117824911575015</guid>
-        <pubDate>Mon, 21 Dec 2026 15:11:09 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1JvSAzSEFj">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小黛晨读：【参考信息第689期】年轻化变子弟化；消控员还能躺平？]]></title>
-        <link>https://www.bilibili.com/video/BV17eSczkEkG</link>
-        <guid isPermaLink="false">bilibili-117824156599817</guid>
-        <pubDate>Mon, 21 Dec 2026 12:20:39 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小黛晨读</p>
-<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV17eSczkEkG">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小黛晨读]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 新西兰三妹：43秒5次强调芯片产地! 川普表示台湾芯片就是中国制造！沈逸 三妹]]></title>
-        <link>https://www.bilibili.com/video/BV1WFUZzuEuX</link>
-        <guid isPermaLink="false">bilibili-117822478946682</guid>
-        <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：新西兰三妹</p>
-<p><a href="https://www.bilibili.com/video/BV1WFUZzuEuX">查看原文 →</a></p>]]></description>
-        <author><![CDATA[新西兰三妹]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：【睡前消息1146】沈阳缺人扫雪 电力考编泄题]]></title>
-        <link>https://www.bilibili.com/video/BV1KwSwzWEcK</link>
-        <guid isPermaLink="false">bilibili-117824055941067</guid>
-        <pubDate>Mon, 21 Dec 2026 11:55:48 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>1 沈阳暴雪之后，积雪清理速度变慢
-2 国家电网考试泄题事件分析</p><p><a href="https://www.bilibili.com/video/BV1KwSwzWEcK">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 秋芝2046：全网最全！50分钟全面掌握 AI 时代 GitHub～【附完整文档】]]></title>
-        <link>https://www.bilibili.com/video/BV14TUozyEh8</link>
-        <guid isPermaLink="false">bilibili-117820834710530</guid>
-        <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：秋芝2046</p>
-<p>AI 时代必用的版本管理工具
-从上手安装到进阶用法，一次讲全～
-视频配套的文字教程和相关资料别忘了在评论区领取哦～
-感谢铁铁们的三连+关注～</p><p><a href="https://www.bilibili.com/video/BV14TUozyEh8">查看原文 →</a></p>]]></description>
-        <author><![CDATA[秋芝2046]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：OpenAI 披露内部 EIM1 智能体团队异常行为；Codex 被指静默路由模型至 gpt-5.6-luna【AI 早报 2026-12-21】]]></title>
-        <link>https://www.bilibili.com/video/BV1kzUZzrEW1</link>
-        <guid isPermaLink="false">bilibili-117821707125853</guid>
-        <pubDate>Mon, 21 Dec 2026 01:33:48 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1kzUZzrEW1">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Mr-Pot：【中英字幕】NBC《与媒体见面》26.12.20完整版]]></title>
-        <link>https://www.bilibili.com/video/BV1LuUdzsEnp</link>
-        <guid isPermaLink="false">bilibili-117821270984017</guid>
-        <pubDate>Mon, 21 Dec 2026 00:13:17 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：Mr-Pot</p>
-<p>本期视频标题：特朗普遭党内反水与英伟达丑闻发酵
-本期视频要点：
-1、英伟达芯片丑闻听证会：商务部长卢特尼克在参议院听证会上被两党议员严厉质询，他试图将责任推给贸易团队和其他官员，引发关于谁该为先进AI芯片流入中国负责的巨大争议。
-2、共和党参议员斯科特表态：参议院银行委员会主席蒂姆·斯科特指出这是国家安全警报，强调需通过查阅邮件和短信等文件查明真相，并质疑政府内部人员是否尽职，呼吁重建公众信任。
-</p><p><a href="https://www.bilibili.com/video/BV1LuUdzsEnp">查看原文 →</a></p>]]></description>
-        <author><![CDATA[Mr-Pot]]></author>
         <category>B站</category>
     </item>
     

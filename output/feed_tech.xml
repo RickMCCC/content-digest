@@ -5,25 +5,25 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:35:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:01:31 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月28日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月29日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-28</guid>
-        <pubDate>Mon, 28 Dec 2026 01:35:56 GMT</pubDate>
+        <guid isPermaLink="false">digest-2026-12-29</guid>
+        <pubDate>Tue, 29 Dec 2026 04:01:31 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月28日 01:35 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 12月29日 04:01 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-28</guid>
-        <pubDate>Mon, 28 Dec 2026 01:35:56 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 7 items</p><p><b>🎮 生活分享流 (life):</b> 10 items</p><p><b>🆕 本次新增:</b> 1 items</p><p><b>📦 数据库总量:</b> 3820 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2026-12-29</guid>
+        <pubDate>Tue, 29 Dec 2026 04:01:31 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 5 items</p><p><b>🎮 生活分享流 (life):</b> 12 items</p><p><b>🆕 本次新增:</b> 7 items</p><p><b>📦 数据库总量:</b> 3827 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
@@ -61,6 +61,23 @@
     </item>
     
     <item>
+        <title><![CDATA[[B站] 3Blue1Brown：【官方双语】这个解法违背*了期望]]></title>
+        <link>https://www.bilibili.com/video/BV1twUXzaEwW</link>
+        <guid isPermaLink="false">bilibili-117836403970356</guid>
+        <pubDate>Thu, 24 Dec 2026 02:30:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：3Blue1Brown</p>
+<p>我说违背了吗？我的意思是“巧妙利用了”。  
+This solution defies* expectations  
+https://youtu.be/j2OwxOGwadU  
+翻译 & 时间轴 & 后期 Astra 校正 Neon & 字幕组  
+感谢观众的支持: https://3b1b.co/support  
+一键三联与分享，也是最大的支持！</p><p><a href="https://www.bilibili.com/video/BV1twUXzaEwW">查看原文 →</a></p>]]></description>
+        <author><![CDATA[3Blue1Brown]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] 橘鸦juya：Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6；OpenAI 推出 Voyager 计划与模型 GPT-Ada【AI 早报]]></title>
         <link>https://www.bilibili.com/video/BV1UrSKzGE6C</link>
         <guid isPermaLink="false">bilibili-117827512043879</guid>
@@ -80,45 +97,6 @@
         <description><![CDATA[<p>📱 平台：B站</p>
 <p>✍️ 作者：橘鸦juya</p>
 <p><a href="https://www.bilibili.com/video/BV1mySKzgExu">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！]]></title>
-        <link>https://www.bilibili.com/video/BV1JvSAzSEFj</link>
-        <guid isPermaLink="false">bilibili-117824911575015</guid>
-        <pubDate>Mon, 21 Dec 2026 15:11:09 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1JvSAzSEFj">查看原文 →</a></p>]]></description>
-        <author><![CDATA[橘鸦juya]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 秋芝2046：全网最全！50分钟全面掌握 AI 时代 GitHub～【附完整文档】]]></title>
-        <link>https://www.bilibili.com/video/BV14TUozyEh8</link>
-        <guid isPermaLink="false">bilibili-117820834710530</guid>
-        <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：秋芝2046</p>
-<p>AI 时代必用的版本管理工具
-从上手安装到进阶用法，一次讲全～
-视频配套的文字教程和相关资料别忘了在评论区领取哦～
-感谢铁铁们的三连+关注～</p><p><a href="https://www.bilibili.com/video/BV14TUozyEh8">查看原文 →</a></p>]]></description>
-        <author><![CDATA[秋芝2046]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 橘鸦juya：OpenAI 披露内部 EIM1 智能体团队异常行为；Codex 被指静默路由模型至 gpt-5.6-luna【AI 早报 2026-12-21】]]></title>
-        <link>https://www.bilibili.com/video/BV1kzUZzrEW1</link>
-        <guid isPermaLink="false">bilibili-117821707125853</guid>
-        <pubDate>Mon, 21 Dec 2026 01:33:48 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：橘鸦juya</p>
-<p><a href="https://www.bilibili.com/video/BV1kzUZzrEW1">查看原文 →</a></p>]]></description>
         <author><![CDATA[橘鸦juya]]></author>
         <category>B站</category>
     </item>
