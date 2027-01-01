@@ -5,8 +5,44 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>生活/娱乐/艺术 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:56:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:07:14 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_life.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：峰谷之间 记住中国（二）——2027新年特辑]]></title>
+        <link>https://www.bilibili.com/video/BV1QU2xztEUe</link>
+        <guid isPermaLink="false">bilibili-117881652123148</guid>
+        <pubDate>Fri, 01 Jan 2027 00:30:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>1986-2027，马督工亲身体验的中国经济史。</p><p><a href="https://www.bilibili.com/video/BV1QU2xztEUe">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1151】2026年度汉字：舛]]></title>
+        <link>https://www.bilibili.com/video/BV1rU2szzEFJ</link>
+        <guid isPermaLink="false">bilibili-117880360344072</guid>
+        <pubDate>Thu, 31 Dec 2026 13:40:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>例行年度汉字</p><p><a href="https://www.bilibili.com/video/BV1rU2szzEFJ">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1150】2026年终回顾（二）]]></title>
+        <link>https://www.bilibili.com/video/BV1Ep2MzpEwe</link>
+        <guid isPermaLink="false">bilibili-117869673193462</guid>
+        <pubDate>Tue, 29 Dec 2026 13:01:12 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>年终盘点又来了。</p><p><a href="https://www.bilibili.com/video/BV1Ep2MzpEwe">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
     
     <item>
         <title><![CDATA[[B站] Chris的军事基地：美军最新潜艇是什么水平？【弗吉尼亚级详解】]]></title>
@@ -20,6 +56,42 @@
 美国海军《Attack Submarines - SSN》（攻击型核潜艇官方资料及性能参数）
 美国政府问责局《Attack</p><p><a href="https://www.bilibili.com/video/BV1Fh2NznEXc">查看原文 →</a></p>]]></description>
         <author><![CDATA[Chris的军事基地]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小黛晨读：【参考信息第692期】河南麦当劳风波；三批经济寒冬论]]></title>
+        <link>https://www.bilibili.com/video/BV1ZU2FzaETW</link>
+        <guid isPermaLink="false">bilibili-117863633387598</guid>
+        <pubDate>Mon, 28 Dec 2026 11:14:43 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小黛晨读</p>
+<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1ZU2FzaETW">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小黛晨读]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：峰谷之间 记住中国（一）——2027新年特辑]]></title>
+        <link>https://www.bilibili.com/video/BV1ju1ZzHETk</link>
+        <guid isPermaLink="false">bilibili-117863499174156</guid>
+        <pubDate>Mon, 28 Dec 2026 10:52:01 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>1986-2027，马督工亲身体验的中国经济史。</p><p><a href="https://www.bilibili.com/video/BV1ju1ZzHETk">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 马督工：【睡前消息1149】2026年终回顾 （一）]]></title>
+        <link>https://www.bilibili.com/video/BV1LS2EzyEKS</link>
+        <guid isPermaLink="false">bilibili-117858315014459</guid>
+        <pubDate>Sun, 27 Dec 2026 12:59:09 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：马督工</p>
+<p>年终盘点来了。</p><p><a href="https://www.bilibili.com/video/BV1LS2EzyEKS">查看原文 →</a></p>]]></description>
+        <author><![CDATA[马督工]]></author>
         <category>B站</category>
     </item>
     
@@ -152,18 +224,6 @@ Instagram: iamhenryhsu
 <p>✍️ 作者：三木説</p>
 <p>本期视频将带大家回顾太平洋战争最重要一战瓜岛战役的全过程</p><p><a href="https://www.bilibili.com/video/BV1J8SYzvEz2">查看原文 →</a></p>]]></description>
         <author><![CDATA[三木説]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 小黛晨读：【参考信息第690期】一路造假、要钱不要命；警惕经济寒冬论]]></title>
-        <link>https://www.bilibili.com/video/BV1TKSbziEs2</link>
-        <guid isPermaLink="false">bilibili-117841034608938</guid>
-        <pubDate>Thu, 24 Dec 2026 11:28:13 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：小黛晨读</p>
-<p>继续分享马督工睡前消息编辑部关注的新闻</p><p><a href="https://www.bilibili.com/video/BV1TKSbziEs2">查看原文 →</a></p>]]></description>
-        <author><![CDATA[小黛晨读]]></author>
         <category>B站</category>
     </item>
     

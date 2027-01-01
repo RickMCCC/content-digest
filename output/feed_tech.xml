@@ -5,27 +5,51 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>AI/科技/财经 内容聚合</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:56:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:07:14 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed_tech.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 12月31日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 01月01日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-31</guid>
-        <pubDate>Thu, 31 Dec 2026 01:56:52 GMT</pubDate>
+        <guid isPermaLink="false">digest-2027-01-01</guid>
+        <pubDate>Fri, 01 Jan 2027 02:07:14 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 12月31日 01:56 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 01月01日 02:07 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2026-12-31</guid>
-        <pubDate>Thu, 31 Dec 2026 01:56:52 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 3 items</p><p><b>🎮 生活分享流 (life):</b> 11 items</p><p><b>🆕 本次新增:</b> 0 items</p><p><b>📦 数据库总量:</b> 3827 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2027-01-01</guid>
+        <pubDate>Fri, 01 Jan 2027 02:07:14 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 3 items</p><p><b>🎮 生活分享流 (life):</b> 16 items</p><p><b>🆕 本次新增:</b> 9 items</p><p><b>📦 数据库总量:</b> 3836 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 量化投资邢不行啊：测了7200个策略后,我找到了散户破产根源?龙头战法都是骗人的?在A股,追风口热门,不如买冷门等涨赚钱? | 量化投资邢不行啊]]></title>
+        <link>https://www.bilibili.com/video/BV1nH2yzfEm3</link>
+        <guid isPermaLink="false">bilibili-117874421145156</guid>
+        <pubDate>Wed, 30 Dec 2026 09:05:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：量化投资邢不行啊</p>
+<p>A股真的是强者恒强吗？
+为何龙头战法反而失效？
+回测了7200个量化策略，
+我找到了散户破产根源。
+大A追热门行业的风口，
+不如买冷门等补涨赚钱？
+
+喜欢视频记得三连，并点个关注～
+
+往期视频精选：
+Alpha101：BV1ocUQzVEM6
+热门股策略：BV1y94y1L7b2
+冷门股策略：BV16dmxBoE9Q</p><p><a href="https://www.bilibili.com/video/BV1nH2yzfEm3">查看原文 →</a></p>]]></description>
+        <author><![CDATA[量化投资邢不行啊]]></author>
+        <category>B站</category>
     </item>
     
     <item>
@@ -57,23 +81,6 @@
 
 这期视频，我们实地走访了亚利桑那州、加州和德州，试图从硅谷之外的视角，理解这场AI基建浪潮。在亚利桑那州，居民区与正在建设的数</p><p><a href="https://www.bilibili.com/video/BV1LXSTz9ELZ">查看原文 →</a></p>]]></description>
         <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 3Blue1Brown：【官方双语】这个解法违背*了期望]]></title>
-        <link>https://www.bilibili.com/video/BV1twUXzaEwW</link>
-        <guid isPermaLink="false">bilibili-117836403970356</guid>
-        <pubDate>Thu, 24 Dec 2026 02:30:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：3Blue1Brown</p>
-<p>我说违背了吗？我的意思是“巧妙利用了”。  
-This solution defies* expectations  
-https://youtu.be/j2OwxOGwadU  
-翻译 & 时间轴 & 后期 Astra 校正 Neon & 字幕组  
-感谢观众的支持: https://3b1b.co/support  
-一键三联与分享，也是最大的支持！</p><p><a href="https://www.bilibili.com/video/BV1twUXzaEwW">查看原文 →</a></p>]]></description>
-        <author><![CDATA[3Blue1Brown]]></author>
         <category>B站</category>
     </item>
     
