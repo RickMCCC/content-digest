@@ -5,25 +5,25 @@
     <link>https://github.com/RickMCCC/content-digest</link>
     <description>跨平台订阅内容 + AI 每日摘要</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:07:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:15:03 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/RickMCCC/content-digest/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-        <title><![CDATA[⚠️ 本地 Runner 离线 | 01月01日]]></title>
+        <title><![CDATA[⚠️ 本地 Runner 离线 | 01月02日]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2027-01-01</guid>
-        <pubDate>Fri, 01 Jan 2027 02:07:14 GMT</pubDate>
+        <guid isPermaLink="false">digest-2027-01-02</guid>
+        <pubDate>Sat, 02 Jan 2027 02:15:03 GMT</pubDate>
         <description><![CDATA[<p style='color:#e67e22;font-weight:bold;'>⚠️ 本地 Runner 离线，今日仅包含 B站更新。小红书、知乎、RSS 源暂不可用。</p><p style='color:#888;font-size:12px;'>请检查本地 PC 是否开机且网络正常，恢复后将自动补全。</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
     
     <item>
-        <title><![CDATA[📊 运行日志 | 01月01日 02:07 UTC]]></title>
+        <title><![CDATA[📊 运行日志 | 01月02日 02:15 UTC]]></title>
         <link>https://github.com/RickMCCC/content-digest</link>
-        <guid isPermaLink="false">digest-2027-01-01</guid>
-        <pubDate>Fri, 01 Jan 2027 02:07:14 GMT</pubDate>
-        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 3 items</p><p><b>🎮 生活分享流 (life):</b> 16 items</p><p><b>🆕 本次新增:</b> 9 items</p><p><b>📦 数据库总量:</b> 3836 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
+        <guid isPermaLink="false">digest-2027-01-02</guid>
+        <pubDate>Sat, 02 Jan 2027 02:15:03 GMT</pubDate>
+        <description><![CDATA[<p><b>🏃 Runner 状态:</b> ⚠️ 本地离线 · GitHub Actions 兜底</p><p><b>📡 技术资讯流 (tech):</b> 2 items</p><p><b>🎮 生活分享流 (life):</b> 18 items</p><p><b>🆕 本次新增:</b> 7 items</p><p><b>📦 数据库总量:</b> 3843 items</p><hr><p style='color:#888;font-size:11px;'>本地 Runner: 离线/未运行 | GitHub Actions: 兜底模式</p>]]></description>
         <author><![CDATA[AI Digest Bot]]></author>
         <category>AI日报</category>
     </item>
@@ -49,6 +49,30 @@
 <p>✍️ 作者：马督工</p>
 <p>例行年度汉字</p><p><a href="https://www.bilibili.com/video/BV1rU2szzEFJ">查看原文 →</a></p>]]></description>
         <author><![CDATA[马督工]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小王Albert：一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】]]></title>
+        <link>https://www.bilibili.com/video/BV1aK2UzxEdd</link>
+        <guid isPermaLink="false">bilibili-117878347013741</guid>
+        <pubDate>Thu, 31 Dec 2026 01:40:44 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小王Albert</p>
+<p>一键三连推荐给更多朋友！</p><p><a href="https://www.bilibili.com/video/BV1aK2UzxEdd">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小王Albert]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 新西兰三妹：王毅谴责美国空袭古巴 预告将让一切强权霸凌破产！介文汲 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV19Q2rzrEcX</link>
+        <guid isPermaLink="false">bilibili-117873850779270</guid>
+        <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV19Q2rzrEcX">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
         <category>B站</category>
     </item>
     
@@ -89,6 +113,18 @@ Alpha101：BV1ocUQzVEM6
     </item>
     
     <item>
+        <title><![CDATA[[B站] 新西兰三妹：美军轰炸哈瓦那! 古巴怒宣与美断交! 将驱逐全数美外交官！郭正亮 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV1Fo2KzHESj</link>
+        <guid isPermaLink="false">bilibili-117868196796019</guid>
+        <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV1Fo2KzHESj">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
         <title><![CDATA[[B站] Chris的军事基地：美军最新潜艇是什么水平？【弗吉尼亚级详解】]]></title>
         <link>https://www.bilibili.com/video/BV1Fh2NznEXc</link>
         <guid isPermaLink="false">bilibili-117867257333812</guid>
@@ -100,6 +136,18 @@ Alpha101：BV1ocUQzVEM6
 美国海军《Attack Submarines - SSN》（攻击型核潜艇官方资料及性能参数）
 美国政府问责局《Attack</p><p><a href="https://www.bilibili.com/video/BV1Fh2NznEXc">查看原文 →</a></p>]]></description>
         <author><![CDATA[Chris的军事基地]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 新西兰三妹：突发: 川普拒绝签署AI晶片出口法案！沈逸 三妹]]></title>
+        <link>https://www.bilibili.com/video/BV1CB2pzBETg</link>
+        <guid isPermaLink="false">bilibili-117862257723003</guid>
+        <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：新西兰三妹</p>
+<p><a href="https://www.bilibili.com/video/BV1CB2pzBETg">查看原文 →</a></p>]]></description>
+        <author><![CDATA[新西兰三妹]]></author>
         <category>B站</category>
     </item>
     
@@ -148,6 +196,18 @@ Alpha101：BV1ocUQzVEM6
 <p>✍️ 作者：小Lin说</p>
 <p><a href="https://www.bilibili.com/video/BV1ay2Gz9Eb3">查看原文 →</a></p>]]></description>
         <author><![CDATA[小Lin说]]></author>
+        <category>B站</category>
+    </item>
+    
+    <item>
+        <title><![CDATA[[B站] 小王Albert：翻开孙中山的三民主义，看到的全是2026的世界]]></title>
+        <link>https://www.bilibili.com/video/BV1deSJzsEAH</link>
+        <guid isPermaLink="false">bilibili-117853147700688</guid>
+        <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+        <description><![CDATA[<p>📱 平台：B站</p>
+<p>✍️ 作者：小王Albert</p>
+<p>一键三连，推荐给更多的朋友！！！！</p><p><a href="https://www.bilibili.com/video/BV1deSJzsEAH">查看原文 →</a></p>]]></description>
+        <author><![CDATA[小王Albert]]></author>
         <category>B站</category>
     </item>
     
@@ -244,62 +304,6 @@ Instagram: iamhenryhsu
 <p>✍️ 作者：全员i人字幕组</p>
 <p>wvs</p><p><a href="https://www.bilibili.com/video/BV1V2SGzPEFr">查看原文 →</a></p>]]></description>
         <author><![CDATA[全员i人字幕组]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 马督工：【睡前消息1148】定做一个斯大林 解释俄乌战争]]></title>
-        <link>https://www.bilibili.com/video/BV1JUSuzNEqP</link>
-        <guid isPermaLink="false">bilibili-117846872954603</guid>
-        <pubDate>Fri, 25 Dec 2026 12:31:14 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：马督工</p>
-<p>俄剧斯大林观后感</p><p><a href="https://www.bilibili.com/video/BV1JUSuzNEqP">查看原文 →</a></p>]]></description>
-        <author><![CDATA[马督工]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] Chris的军事基地：苏联为什么始终没能把人送上月球？ 【拜科努尔的逐月之梦】]]></title>
-        <link>https://www.bilibili.com/video/BV15QSTzsErs</link>
-        <guid isPermaLink="false">bilibili-117846000536251</guid>
-        <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：Chris的军事基地</p>
-<p>资料来源：美国国家航空航天委员会：《United States Aeronautics and Space Activities, 1967》，1968年
-
-约翰·肯尼迪：《Special Message to the Congress on Urgent National Needs》，1961年5月25日
-
-苏共中央与苏联部长会议：《关于研究月球和宇宙空间工作的第655-268号决议》，196</p><p><a href="https://www.bilibili.com/video/BV15QSTzsErs">查看原文 →</a></p>]]></description>
-        <author><![CDATA[Chris的军事基地]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 硅谷101：实地探访美国数据中心：抗议者到底在反对什么？【101 Explain】]]></title>
-        <link>https://www.bilibili.com/video/BV1LXSTz9ELZ</link>
-        <guid isPermaLink="false">bilibili-117845983763377</guid>
-        <pubDate>Fri, 25 Dec 2026 08:34:28 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：硅谷101</p>
-<p>一边是硅谷史无前例的AI基建浪潮，另一边，却是美国愈演愈烈的数据中心抗议运动。
-
-2026年美国中期选举中，10个州的地方选票上出现了47项与数据中心有关的议案，其中46项的结果都倾向于限制数据中心开发。那些曾经以税收优惠大力吸引数据中心投资的地方政府，也开始转变立场。
-
-这期视频，我们实地走访了亚利桑那州、加州和德州，试图从硅谷之外的视角，理解这场AI基建浪潮。在亚利桑那州，居民区与正在建设的数</p><p><a href="https://www.bilibili.com/video/BV1LXSTz9ELZ">查看原文 →</a></p>]]></description>
-        <author><![CDATA[硅谷101]]></author>
-        <category>B站</category>
-    </item>
-    
-    <item>
-        <title><![CDATA[[B站] 三木説：瓜岛战役：日本是如何一步步输掉太平洋战争的？【三木说】]]></title>
-        <link>https://www.bilibili.com/video/BV1J8SYzvEz2</link>
-        <guid isPermaLink="false">bilibili-117844591254350</guid>
-        <pubDate>Fri, 25 Dec 2026 04:00:32 GMT</pubDate>
-        <description><![CDATA[<p>📱 平台：B站</p>
-<p>✍️ 作者：三木説</p>
-<p>本期视频将带大家回顾太平洋战争最重要一战瓜岛战役的全过程</p><p><a href="https://www.bilibili.com/video/BV1J8SYzvEz2">查看原文 →</a></p>]]></description>
-        <author><![CDATA[三木説]]></author>
         <category>B站</category>
     </item>
     
